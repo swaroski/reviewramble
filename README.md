@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Submit a tool](https://img.shields.io/badge/Suggest-an_AI_tool-blue)](https://www.reviewramble.com/submit-tool) [![Link checks](https://github.com/swaroski/reviewramble/actions/workflows/link-check.yml/badge.svg)](https://github.com/swaroski/reviewramble/actions/workflows/link-check.yml)
 
-Rated entries link to full ReviewRamble reviews covering pricing, strengths, limitations, and sources. Unrated community submissions link directly to the upstream project and are identified as such. Ratings are out of 5. Updated 2026-11-11.
+Rated entries link to full ReviewRamble reviews covering pricing, strengths, limitations, and sources. Unrated additions link directly to the upstream project and have not received an independent ReviewRamble rating. Ratings are out of 5. Directory snapshot: 2026-11-11; additional repository listings: 2026-12-13.
 
 **Want to suggest an AI tool, model, MCP server, or GitHub project? [Submit it to ReviewRamble](https://www.reviewramble.com/submit-tool) for consideration.**
 
@@ -60,7 +60,7 @@ Rated entries link to full ReviewRamble reviews covering pricing, strengths, lim
   - [Communication](#mcp-servers-communication)
   - [Payments & commerce](#mcp-servers-payments--commerce)
   - [Reference](#mcp-servers-reference)
-- [GitHub Repos](#github-repos) (254)
+- [GitHub Repos](#github-repos) (258)
   - [Run models locally](#github-repos-run-models-locally)
   - [Agent frameworks](#github-repos-agent-frameworks)
   - [RAG & data](#github-repos-rag--data)
@@ -738,6 +738,9 @@ Browse all: [https://www.reviewramble.com/github-repos](https://www.reviewramble
 - [Dodaios](https://www.reviewramble.com/github-repos/dodaios) (3.5/5): Local agent OS for the desktop: coding-agent panes, voice, computer use and a memory wiki, on any model or subscription. [Website](https://github.com/Dodaios/Dodaios)
 - [smolagents](https://www.reviewramble.com/github-repos/smolagents) (3.5/5): Hugging Face's minimal Python library for agents that act by writing and running code instead of JSON tool calls. [Website](https://github.com/huggingface/smolagents)
 - [Magentic-UI (MagenticLite)](https://www.reviewramble.com/github-repos/magentic-ui) (3.4/5): Microsoft Research's experimental local agent for browser and file tasks, rebuilt as MagenticLite around its own 14B and 9B models. [Website](https://github.com/microsoft/magentic-ui)
+- [LangGraph BigTool](https://github.com/langchain-ai/langgraph-bigtool) (unrated): LangGraph extension for building agents with large tool catalogs.
+- [ToolScope](https://github.com/ilya-kolchinsky/ToolScope) (unrated): Tool-selection project designed to scale agents to thousands of tools without retraining.
+- [Callbus](https://github.com/yasinyaman/callbus) (unrated): Tool retrieval for LLM agents with hundreds of available tools.
 
 ### GitHub Repos: RAG & data
 
@@ -953,6 +956,7 @@ Browse all: [https://www.reviewramble.com/github-repos](https://www.reviewramble
 - [mindwalk](https://www.reviewramble.com/github-repos/mindwalk) (3.6/5): Local Go tool that replays Claude Code, Codex and pi sessions as light moving across a 3D map of your repository. [Website](https://github.com/cosmtrek/mindwalk)
 - [rtk (Rust Token Killer)](https://www.reviewramble.com/github-repos/rtk) (3.4/5): Rust CLI proxy whose hook rewrites agent shell commands to compress their output; a JetBrains benchmark found no bill savings. [Website](https://github.com/rtk-ai/rtk)
 - [Agent Reach](https://www.reviewramble.com/github-repos/agent-reach) (3.2/5): CLI and agent skill that lets coding agents read X, Reddit, YouTube, Bilibili and XiaoHongShu through your logins, not paid APIs. [Website](https://github.com/Panniantong/Agent-Reach)
+- [Gortex](https://github.com/zzet/gortex) (unrated): Local graph-based code intelligence for AI agents and IDEs, accessible through CLI, MCP and API.
 
 ### GitHub Repos: Learning resources
 
