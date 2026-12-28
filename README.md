@@ -184,6 +184,7 @@ Browse all: [https://www.reviewramble.com/tools](https://www.reviewramble.com/to
 - [Higgsfield](https://www.reviewramble.com/tools/higgsfield) (3.8/5): Fast-growing creator studio that bundles 30+ video and image models with camera presets, character tools and an agent. [Website](https://higgsfield.ai)
 - [invideo AI](https://www.reviewramble.com/tools/invideo) (3.8/5): Prompt-to-video agent that writes, voices and edits whole videos, with Seedance and Nano Banana built in and a timeline editor. [Website](https://invideo.io)
 - [Pika](https://www.reviewramble.com/tools/pika) (3.7/5): A video studio and API that resells Seedance, Kling and Veo alongside its own Pika 2.5, on one credit balance. [Website](https://pika.art)
+- [NENE Video](https://nene.video) - Browser-native AI motion graphics and programmatic 60fps video studio with no login required to preview.
 
 ### AI Tools: Audio & voice
 
