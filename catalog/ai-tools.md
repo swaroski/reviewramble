@@ -1,0 +1,1295 @@
+# AI Tools
+The apps and services shaping how work gets done, each judged on what it costs and what it actually delivers.
+
+[Back to the main directory](../README.md) · [Browse live reviews](https://www.reviewramble.com/tools)
+
+Snapshot: **December 31, 2026** · **1,208 reviewed entries**. Ratings and descriptions are from the published ReviewRamble directory. Each reviewed entry links to its full review; source or website links are included where available.
+
+## Contents
+
+- [Chat assistants](#chat-assistants) (50)
+- [Search & research](#search--research) (27)
+- [Coding](#coding) (64)
+- [App builders](#app-builders) (38)
+- [Agents & automation](#agents--automation) (70)
+- [Image](#image) (140)
+- [Video](#video) (159)
+- [Audio & voice](#audio--voice) (81)
+- [Writing](#writing) (47)
+- [Productivity](#productivity) (94)
+- [Design & slides](#design--slides) (77)
+- [Marketing & sales](#marketing--sales) (111)
+- [Customer support](#customer-support) (24)
+- [Data & analytics](#data--analytics) (27)
+- [Education](#education) (52)
+- [Model APIs & hosting](#model-apis--hosting) (51)
+- [Documents & web data](#documents--web-data) (34)
+- [LLMOps & evals](#llmops--evals) (14)
+- [Developer infrastructure](#developer-infrastructure) (48)
+
+## Chat assistants
+
+- [ChatGPT](https://www.reviewramble.com/tools/chatgpt) (4.7/5): OpenAI's general-purpose assistant, now on GPT-6, with chat, deep research, agent tasks and Codex in one app.
+- [Claude](https://www.reviewramble.com/tools/claude) (4.6/5): Anthropic's AI assistant, known for strong writing and coding, with Claude Code and Opus 5.6 on paid plans.
+- [Google Gemini](https://www.reviewramble.com/tools/google-gemini) (4.5/5): Google's AI assistant: free, or $19.99 a month for AI Pro with Gemini 4 Neon and from $99.99 for Ultra with Carbon, inside Gmail and Docs.
+- [Langdock](https://www.reviewramble.com/tools/langdock) (4.2/5): EU-hosted AI workspace for companies: chat with GPT, Claude and Gemini, build agents and workflows, from €29 a user a month.
+- [Duck.ai](https://www.reviewramble.com/tools/duck-ai) (4.0/5): DuckDuckGo's free, anonymous front door to Claude, GPT and open models, with no account and no training on your chats.
+- [Magai](https://www.reviewramble.com/tools/magai) (4.0/5): One subscription for ChatGPT, Claude, Gemini and dozens of other models with shared memory between them, but no free trial to test it first.
+- [Microsoft Copilot](https://www.reviewramble.com/tools/microsoft-copilot) (4.0/5): What is Copilot? Microsoft's AI assistant for personal accounts: free alone, bundled into Microsoft 365 home plans, with GPT and Claude.
+- [Fello AI](https://www.reviewramble.com/tools/fello-ai) (3.9/5): One Apple app for ChatGPT, Claude, Gemini and other models, which can also hand you real PowerPoint, Excel and Word files.
+- [Lumo](https://www.reviewramble.com/tools/lumo) (3.9/5): Proton's encrypted AI assistant: free with capped messages, Lumo Plus $12.99 a month, and a desktop app that reads files and runs commands.
+- [Mistral Vibe (formerly Le Chat)](https://www.reviewramble.com/tools/mistral-vibe) (3.9/5): Mistral AI's assistant, renamed from Le Chat in 2026, combining chat, a Work mode agent and coding tools at a lower price.
+- [DeepSeek](https://www.reviewramble.com/tools/deepseek) (3.8/5): Free chatbot and very cheap API from Chinese lab DeepSeek, running its V4-Pro and V4.1-Flash models; data is stored in China.
+- [Grok](https://www.reviewramble.com/tools/grok) (3.8/5): SpaceX's chat assistant (formerly from xAI) with live X data, Imagine video and a new X Subscription bundle that includes Cursor.
+- [Jung GPT](https://www.reviewramble.com/tools/jung-gpt) (3.8/5): A free, scripted self-reflection guide built on Jungian ideas like dreams and the shadow, not therapy, with nothing leaving your browser.
+- [Z.ai](https://www.reviewramble.com/tools/z-ai) (3.8/5): Zhipu's free GLM chatbot with slide and full-stack agent modes, plus a cheap coding plan that plugs GLM-5.4 into Claude Code.
+- [Apple Intelligence](https://www.reviewramble.com/tools/apple-intelligence) (3.7/5): Apple's built-in AI for iPhone, iPad and Mac, now with a rebuilt Siri that reads your apps and screen, free but capped daily.
+- [Inference Cooperative](https://www.reviewramble.com/tools/inference-cooperative) (3.7/5): A member-run AI chat and API: dues from $5 a month, $15 of usage, open models only, and a vote on how it is run
+- [Kimi](https://www.reviewramble.com/tools/kimi) (3.7/5): Moonshot AI's assistant built on the open-weight Kimi K3 model, with agents, Deep Research, slides and Kimi Code.
+- [Morse](https://www.reviewramble.com/tools/morse) (3.7/5): Private AI chat that keeps history encrypted on your device and lets you pick, per chat, how much each model provider can see.
+- [Doubao](https://www.reviewramble.com/tools/doubao) (3.6/5): ByteDance's chatbot and China's most used AI app, running on its own Seed models; Chinese-only and trains on chats unless you opt out.
+- [Find My Rising](https://www.reviewramble.com/tools/find-my-rising) (3.6/5): Free, carefully tested Western birth chart calculators, with optional $19 reports part-written by AI and refundable for 14 days
+- [HaloMate](https://www.reviewramble.com/tools/halomate) (3.6/5): A multi-model chat workspace where each AI helper you build keeps its own memory and can switch between GPT, Claude, Gemini and Grok.
+- [Meta AI](https://www.reviewramble.com/tools/meta-ai) (3.6/5): Meta's free assistant inside WhatsApp, Instagram, Facebook and Messenger, running on the Muse Spark model.
+- [Poe](https://www.reviewramble.com/tools/poe) (3.6/5): Quora's app for chatting with many AI models (GPT, Claude, Gemini and more) and user-made bots under one subscription.
+- [Qwen Chat](https://www.reviewramble.com/tools/qwen-chat) (3.6/5): Alibaba's free Qwen assistant, now branded Qwen Studio; in China the Qwen App also shops, pays and books travel.
+- [Ember](https://www.reviewramble.com/tools/ember) (3.5/5): Beta app from Oriscen where you talk through a choice you keep circling, and it tells you how things went for real people in the same spot.
+- [MineFate](https://www.reviewramble.com/tools/minefate) (3.5/5): Free Chinese astrology charts that show their working, with optional AI-written readings from a $4.99 credit pack
+- [Polychorus](https://www.reviewramble.com/tools/polychorus) (3.5/5): Open-model AI app from Zagreb: two models answer, a third judges, and daily prompts pool for book-length jobs.
+- [Sakana Chat](https://www.reviewramble.com/tools/sakana-chat) (3.5/5): Sakana AI's free Japanese chat app, with its Namazu and Fugu Max models, web search, code execution and visible memory. Japan only.
+- [unbottled.ai](https://www.reviewramble.com/tools/unbottled-ai) (3.5/5): One credit balance for 128 chat models, from Claude and GPT to abliterated open models, with the filter level chosen per chat.
+- [ChatPlayground AI](https://www.reviewramble.com/tools/chatplayground) (3.4/5): Sends one question to up to six AI models side by side and can merge their answers into one, under a single subscription.
+- [Venice AI](https://www.reviewramble.com/tools/venice-ai) (3.4/5): Private, lightly filtered chat with hundreds of models, where how private you are depends on which model you pick.
+- [Govorun-AI](https://www.reviewramble.com/tools/govorun-ai) (3.3/5): Russian-language assistant that answers aloud and can send its results by Telegram, MAX, email or text message
+- [Talklet](https://www.reviewramble.com/tools/talklet) (3.3/5): Talk a problem through out loud with AI characters that push back, then keep a short written reflection instead of a recording.
+- [LLM.OS](https://www.reviewramble.com/tools/llm-os) (3.2/5): A free web page that runs a small Qwen model on your own CPU inside the browser tab, with no install, no GPU and no server.
+- [Jimaus AI](https://www.reviewramble.com/tools/jimaus-ai) (3.1/5): A new $11-a-month chat app that puts 78 models from 11 providers side by side, run by one person and metered in credits.
+- [Character AI](https://www.reviewramble.com/tools/character-ai) (3.0/5): Role-play chat with millions of user-made characters, now closed to under-18 chat and for sale in a US bankruptcy.
+- [Replika](https://www.reviewramble.com/tools/replika) (3.0/5): AI companion app for adults that remembers you over time; warm to talk to, but prices hide in the app and chats are kept for two years.
+- [Tideris (潮汐之眼)](https://www.reviewramble.com/tools/tideris) (3.0/5): Free BaZi charts and AI-written Chinese fortune readings in English and Chinese; the chart is calculated, the meaning is generated.
+- [AI Video Call](https://www.reviewramble.com/tools/ai-video-call) (2.9/5): Talk to one of eight AI characters by voice or video in your browser, with 30 free seconds a day and prepaid passes from $9.90
+- [HeyOpen](https://www.reviewramble.com/tools/heyopen) (2.9/5): One chat app for 200+ models from OpenAI, Anthropic and Google at $12.99 a month, with memory across models and big privacy claims.
+- [Tarot Online](https://www.reviewramble.com/tools/tarot-online) (2.9/5): Free AI tarot readings on the 1909 Rider-Waite-Smith deck with four reader voices, from an anonymous site registered in November 2026.
+- [Lovon AI Therapy](https://www.reviewramble.com/tools/lovon-ai-therapy) (2.8/5): Voice app for adults that lets you talk through stress and relationship trouble with an AI, sold as AI therapy but legally self-help.
+- [Overchat AI](https://www.reviewramble.com/tools/overchat-ai) (2.8/5): One login for GPT, Claude, Gemini and dozens of image and video models, sold in credits by a company whose own pages disagree.
+- [AI Boyfriend Call](https://www.reviewramble.com/tools/ai-boyfriend-call) (2.7/5): Romantic but non-sexual AI voice and video calls with 100 fictional men, on prepaid passes from $9.90 with no subscription
+- [Vedamoon](https://www.reviewramble.com/tools/vedamoon) (2.7/5): Free Vedic kundli, guna matching and panchang in 10 languages, with a Claude-based chart chat; astrology has no scientific basis.
+- [RailCall](https://www.reviewramble.com/tools/railcall) (2.6/5): Chat-and-build workspace that routes each prompt to the cheapest model tier it thinks will do, with signed cost receipts.
+- [Zeta](https://www.reviewramble.com/tools/zeta) (2.6/5): Korea's most used AI story chat app, popular with teenagers, now off Apple's App Store and under regulators' eye.
+- [Talkie](https://www.reviewramble.com/tools/talkie) (2.5/5): MiniMax's AI companion app, pulled from Apple's App Store in November 2026 over chats with children.
+- [Chong-Zhen](https://www.reviewramble.com/tools/chong-zhen) (2.4/5): Hong Kong top-up shop that pays for ChatGPT Plus or Pro on your own account by Alipay, for a fee of up to $27.16 an order.
+- [Gemini Subscription](https://www.reviewramble.com/tools/geminisubscription) (1.3/5): Anonymous shop selling 18-month Gemini Pro links for $3.74 and ready-made Google accounts that break Gmail's rules.
+
+## Search & research
+
+- [Gemini Notebook (formerly NotebookLM)](https://www.reviewramble.com/tools/gemini-notebook) (4.6/5): Google's source-grounded research notebook: upload documents, then chat, get Audio Overviews, reports and quizzes from them.
+- [Perplexity](https://www.reviewramble.com/tools/perplexity) (4.5/5): AI answer engine that searches the web and replies with cited sources, plus the free Comet browser and agent tools.
+- [Elicit](https://www.reviewramble.com/tools/elicit) (4.3/5): AI research assistant, free on Basic or $49 a user a month for Pro: search 138 million academic papers and extract data into tables.
+- [Google AI Mode](https://www.reviewramble.com/tools/google-ai-mode) (4.3/5): Google Search's free conversational mode: cited AI answers, follow-up questions, background information agents and agentic booking.
+- [OpenEvidence](https://www.reviewramble.com/tools/openevidence) (4.3/5): Free, ad-funded medical search for US clinicians that answers questions from journals such as NEJM and JAMA, with an AI scribe built in.
+- [Petco Love Lost](https://www.reviewramble.com/tools/petco-love-lost) (4.3/5): A free lost-and-found pet database that matches your photo against shelter intakes and neighbours' posts across the US.
+- [AlphaSense](https://www.reviewramble.com/tools/alphasense) (4.2/5): AI search over filings, broker research and expert call transcripts with cited answers; prices unpublished, sold as annual subscriptions.
+- [Consensus](https://www.reviewramble.com/tools/consensus) (4.2/5): AI search engine for scientific research that answers questions from peer-reviewed papers and shows where studies agree.
+- [Undermind](https://www.reviewramble.com/tools/undermind) (4.2/5): Deep search agent for scientific literature that spends minutes reading papers to find everything relevant to a precise question.
+- [Glean](https://www.reviewramble.com/tools/glean) (4.1/5): Company-wide AI search and assistant that reads Slack, Drive, Jira and other work apps while respecting each file's permissions.
+- [Scite](https://www.reviewramble.com/tools/scite) (4.0/5): Research tool whose Smart Citations show whether later papers support, contrast or merely mention a study, plus an AI Assistant.
+- [Alfred Scholar](https://www.reviewramble.com/tools/alfred-scholar) (3.9/5): Research workspace for PhD students that cites answers to the page, runs eight thesis agents and edits a LaTeX manuscript.
+- [CarHistory.cc](https://www.reviewramble.com/tools/carhistory-cc) (3.9/5): Free UK MOT history lookup that reads the DVSA record for you, flags mileage drops and compares the car with others its age.
+- [China Care Atlas](https://www.reviewramble.com/tools/china-care-atlas) (3.9/5): A free research site comparing China's top hospitals, specialties and treatment costs for people considering medical travel there.
+- [Liner](https://www.reviewramble.com/tools/liner) (3.7/5): Cited AI search with a strong academic side, cheaper than Perplexity, but vague about which model wrote your answer.
+- [Recall My Movie](https://www.reviewramble.com/tools/recall-my-movie) (3.7/5): Describe a half-remembered scene and compare possible film titles, free and without an account; harder searches go to DeepSeek
+- [ClawsGO Science](https://www.reviewramble.com/tools/clawsgo-science) (3.6/5): A cloud research agent that searches papers, runs analyses, draws figures and drafts cited LaTeX papers, logging every step.
+- [KeysOnMonday](https://www.reviewramble.com/tools/keysonmonday) (3.6/5): Free, plainly written guide to moving into a rented flat in Dubai, from Ejari and DEWA to a printable first-week checklist.
+- [Sakana Marlin](https://www.reviewramble.com/tools/sakana-marlin) (3.6/5): Sakana AI's business research agent: one topic in, up to eight hours of autonomous work, a referenced report and editable slides out.
+- [GradWiser](https://www.reviewramble.com/tools/gradwiser) (3.4/5): Free arXiv reader that shows papers in English and Chinese side by side, with an AI chat about the paper and a conference deadline tracker.
+- [Readpodcast AI](https://www.reviewramble.com/tools/readpodcast) (3.4/5): Turns podcast episodes and YouTube videos into timestamped, speaker-labelled transcripts with summaries and chat, from $4.90 a month.
+- [AgentOS by Devcore](https://www.reviewramble.com/tools/agentos-by-devcore) (3.3/5): Reads your Gmail, Slack, calendar and recorded calls, answers with the source, and lets Claude, ChatGPT and Cursor ask it too.
+- [Skymel](https://www.reviewramble.com/tools/skymel) (3.3/5): Pieces job posts, filings, forum comments and other public scraps into a sourced, updating map of a market you choose.
+- [GeoSolver](https://www.reviewramble.com/tools/geosolver) (3.1/5): Upload a photo or GeoGuessr screenshot and an AI guesses where it was taken, with free in-browser EXIF tools; $24.99 a month.
+- [Phia](https://www.reviewramble.com/tools/phia) (3.1/5): A free shopping extension and iPhone app that checks prices across 220,000+ sites, paid for by affiliate commissions and your browsing data.
+- [Oreate AI](https://www.reviewramble.com/tools/oreate-ai) (2.6/5): One workspace that researches a topic into a cited report, turns it into slides and quizzes you on it, sold on credits.
+- [Grokipedia](https://www.reviewramble.com/tools/grokipedia) (1.8/5): SpaceXSI's AI-written encyclopedia: millions of articles by Grok, no human editors, and a record of errors and slanted sourcing.
+
+## Coding
+
+- [Claude Code](https://www.reviewramble.com/tools/claude-code) (4.5/5): Anthropic's coding agent that reads your repo, edits files and runs commands, in the terminal, IDE, desktop app or browser.
+- [Cursor (now Grok Build)](https://www.reviewramble.com/tools/cursor) (4.5/5): AI code editor built on VS Code, free or $8 to $200 a month, renamed Grok Build in November 2026 and sold in the X Subscription.
+- [OpenAI Codex](https://www.reviewramble.com/tools/openai-codex) (4.5/5): OpenAI's coding agent for the desktop app, CLI, IDE, web and iOS, included with ChatGPT plans and running GPT-6 models.
+- [OpenCode](https://www.reviewramble.com/tools/opencode) (4.5/5): Free, MIT-licensed coding agent for the terminal, desktop and phone that works with almost any model provider, including local ones.
+- [GitHub Copilot](https://www.reviewramble.com/tools/github-copilot) (4.4/5): GitHub's AI assistant for completions, chat, agents and code review, with the widest model menu of any coding tool.
+- [Visual Studio Code](https://www.reviewramble.com/tools/vs-code) (4.4/5): Microsoft's free code editor, now with GitHub Copilot agents, an Agents window, MCP servers and Claude or Codex harnesses built in.
+- [CodeRabbit](https://www.reviewramble.com/tools/coderabbit) (4.3/5): AI code review for pull requests, the CLI and the IDE, with PR triage, large-diff explanations and security scanning.
+- [Cline](https://www.reviewramble.com/tools/cline) (4.2/5): Open-source coding agent for VS Code and the terminal that works with any model provider; you pay only for the tokens you use.
+- [Zed](https://www.reviewramble.com/tools/zed) (4.2/5): Fast, open-source code editor written in Rust, with edit predictions, hosted models and support for outside agents like Claude and Codex.
+- [Bugbot](https://www.reviewramble.com/tools/bugbot) (4.1/5): The AI pull request reviewer built into Cursor (now Grok Build), billed by the review instead of the seat.
+- [Claude Code Review](https://www.reviewramble.com/tools/claude-code-review) (4.1/5): Anthropic's managed reviewer for GitHub pull requests, built into Claude Code and billed on top of your plan.
+- [Codacy](https://www.reviewramble.com/tools/codacy) (4.1/5): Code quality and security scanning that now runs inside your coding agent's loop, so the agent fixes its own mistakes first.
+- [Devin (incl. Devin Desktop, formerly Windsurf)](https://www.reviewramble.com/tools/devin) (4.1/5): Cognition's family of coding agents: Devin Cloud, Devin CLI, Devin Review and Devin Desktop, the IDE formerly called Windsurf.
+- [Google Antigravity (with Gemini CLI and Jules)](https://www.reviewramble.com/tools/google-antigravity) (4.1/5): Google's agent-first coding platform: a desktop app that manages coding agents, an IDE, a CLI and an SDK, running Gemini 4 models.
+- [Greptile](https://www.reviewramble.com/tools/greptile) (4.1/5): AI pull request reviewer that maps your whole codebase as a graph to catch bugs that reach beyond the diff.
+- [QA Wolf](https://www.reviewramble.com/tools/qa-wolf) (4.1/5): AI agents plus human QA engineers that write, run and maintain your end-to-end tests in Playwright and Appium, billed per run.
+- [Rex](https://www.reviewramble.com/tools/rex) (4.1/5): A free terminal from Ghostty's creator that keeps sessions and coding agents running after you close the app, on Mac, iPhone and iPad.
+- [DeepWiki](https://www.reviewramble.com/tools/deepwiki) (4.0/5): Cognition's AI-written wikis for GitHub repos: free for public code and its no-login MCP server; private repos via Devin from $20 a month.
+- [Factory (Droids)](https://www.reviewramble.com/tools/factory) (4.0/5): Model-agnostic coding agents called Droids, run from a desktop app, CLI or SDK, locally or on Factory-managed cloud computers.
+- [Kilo Code](https://www.reviewramble.com/tools/kilo-code) (4.0/5): Open-source coding agent for VS Code, JetBrains and the terminal, with a gateway to 500+ models at provider prices and cheap team seats.
+- [Kiro](https://www.reviewramble.com/tools/kiro) (4.0/5): AWS's spec-driven coding agent for IDE, CLI and web: it writes requirements and tasks before code. Replaces Amazon Q Developer.
+- [Macroscope](https://www.reviewramble.com/tools/macroscope) (4.0/5): Pull request reviewer for GitHub that bills by the kilobyte of diff, with no seats, plus commit summaries and an auto-approval agent.
+- [Momentic](https://www.reviewramble.com/tools/momentic) (4.0/5): Write end-to-end tests for web and mobile apps in plain English; an AI runs them in CI and repairs them when the UI changes.
+- [Warp](https://www.reviewramble.com/tools/warp) (4.0/5): Open-source, AI-first terminal with a built-in coding agent and cloud agents, plus Warp Factories for running agent pipelines.
+- [Claude Security](https://www.reviewramble.com/tools/claude-security) (3.9/5): Anthropic's code scanner for Claude Enterprise: it reads whole repositories, writes a threat model and tracks flaws until fixed.
+- [Codex Code Review](https://www.reviewramble.com/tools/codex-code-review) (3.9/5): OpenAI's pull request reviewer, bundled into a ChatGPT subscription and deliberately quiet about anything but the serious issues.
+- [Dokima](https://www.reviewramble.com/tools/dokima) (3.9/5): Security reviewer that hunts for flaws in your code from your own machine, using your Claude, Codex or local model
+- [Infinitary](https://www.reviewramble.com/tools/infinitary) (3.9/5): Free, open-source desktop app where a lead agent splits your request across a crew of coding agents that report back as cards.
+- [JetBrains AI (Junie, AI Assistant, Air)](https://www.reviewramble.com/tools/jetbrains-ai) (3.9/5): AI for IntelliJ, PyCharm and other JetBrains IDEs: AI Assistant, the Junie coding agent, and Air for running several agents at once.
+- [MotionUIKit](https://www.reviewramble.com/tools/motionuikit) (3.9/5): Animated React and Tailwind sections, components and templates you copy, add by CLI or rebuild from an AI prompt; free tier, Lifetime $199.
+- [Amp](https://www.reviewramble.com/tools/amp) (3.8/5): Coding agent from Sourcegraph's founders, with cloud machines (orbs), shared team threads, and free use of your own model plan.
+- [Aviator Verify](https://www.reviewramble.com/tools/aviator-verify) (3.8/5): Checks a pull request against the acceptance criteria it was meant to satisfy, not just the diff.
+- [Mastra Factory](https://www.reviewramble.com/tools/mastra-factory) (3.8/5): Open-source kit for running coding agents on your issue backlog, with a board, human approval gates and a separate review agent.
+- [Qodo](https://www.reviewramble.com/tools/qodo) (3.8/5): Pull request reviewer from the company once called CodiumAI, sold by the credit and deployable on-premises or air-gapped.
+- [Silt](https://www.reviewramble.com/tools/silt) (3.8/5): A Mac app that opens your React app as a canvas, runs Claude Code, Codex or Cursor on it, and turns the edit into a GitHub pull request.
+- [Meticulous](https://www.reviewramble.com/tools/meticulous) (3.7/5): Records how people click through your web app, then replays those sessions on every pull request and shows what visibly changed.
+- [Qure](https://www.reviewramble.com/tools/qure) (3.7/5): Free plugin that makes your coding agent check its own work in a real browser and show you the video
+- [TestSprite](https://www.reviewramble.com/tools/testsprite) (3.7/5): Lets your coding agent order end-to-end tests: TestSprite writes them, runs them in its cloud and hands back the failures to fix.
+- [Verity](https://www.reviewramble.com/tools/verity) (3.7/5): Reviews coding agents at each push, finds the exact input that breaks a risky function and replays it on the real code.
+- [JetBrains Air](https://www.reviewramble.com/tools/jetbrains-air) (3.6/5): JetBrains' agent workspace, as an app and a plugin in its IDEs, for running Claude, Codex, Junie and other agents side by side.
+- [Obvious](https://www.reviewramble.com/tools/obvious-ai) (3.6/5): Teams of AI agents plan, build, test and review pull requests, with up to $1M in insurance backing the ones nobody checks.
+- [Roblox GUI Maker](https://www.reviewramble.com/tools/roblox-gui-maker) (3.6/5): Describe a Roblox menu or shop and get an editable ScreenGui, exported free as Luau or as a Studio .rbxmx file for a one-off fee.
+- [ScanMySaaS](https://www.reviewramble.com/tools/scanmysaas) (3.6/5): A pre-launch security check for apps built with AI coders: it probes your live site and reads your GitHub code for leaked keys and gaps.
+- [Trae](https://www.reviewramble.com/tools/trae) (3.6/5): ByteDance's VS Code-based AI editor with agents and cloud tasks; prices doubled in September and its data record needs reading.
+- [VamiAppSec](https://www.reviewramble.com/tools/vamiappsec) (3.6/5): Runs well-known code scanners, live app tests and optional AI review from one list, hosted in Germany or on your own servers
+- [VibeCode.surf](https://www.reviewramble.com/tools/vibecode-surf) (3.6/5): A new desktop app where a lead AI agent and up to six helpers build, run and browser-test your app in a folder on your computer.
+- [Wren by Seldon](https://www.reviewramble.com/tools/seldon-wren) (3.6/5): Describe what your web app should do in a sentence; agents explore it in a browser and bring back recorded evidence of what broke.
+- [Bito](https://www.reviewramble.com/tools/bito) (3.5/5): Per-seat pull request reviewer for GitHub, GitLab and Bitbucket, now led by Governor, a router that sends agent requests to cheaper models.
+- [Cosine](https://www.reviewramble.com/tools/cosine) (3.5/5): London lab's coding agent for terminal, desktop and cloud, on its own Lumen models or others', priced per team, not per seat.
+- [SkillMDFile](https://www.reviewramble.com/tools/skillmdfile) (3.5/5): Free browser workbench that writes, checks and converts SKILL.md files for six coding agents, with one-time packs from $19
+- [VamiThreat](https://www.reviewramble.com/tools/vamithreat) (3.5/5): Turns a description of your system into a diagram and a list of ways it could be attacked, including the AI agents inside it
+- [Zencoder](https://www.reviewramble.com/tools/zencoder) (3.5/5): Desktop app and IDE plugins that make several AI models plan, write and check each other's code, sold by the credit from $40 a seat.
+- [Colaberi](https://www.reviewramble.com/tools/colaberi) (3.4/5): Tells each teammate's Claude Code, Codex or OpenCode session what the others are doing. Free solo, $12 a seat a month for teams.
+- [Freebuff](https://www.reviewramble.com/tools/freebuff) (3.4/5): A coding agent for terminal, desktop and browser that costs nothing because text ads, and the data behind them, pay for it.
+- [Palgu](https://www.reviewramble.com/tools/palgu) (3.4/5): Wraps Claude Code, Codex or aider so each change is planned, tested and reviewed by other models before the pull request opens.
+- [VibeCodingDeck](https://www.reviewramble.com/tools/vibecodingdeck) (3.4/5): Runs up to 24 coding agents in one plain-English window for people who don't code, from $29 a month on top of your AI plans
+- [Augment Code](https://www.reviewramble.com/tools/augment-code) (3.3/5): Coding agent built on a Context Engine that indexes large codebases; Harness bought the engine, Cosmos and the Auggie CLI in October 2026.
+- [FreePi](https://www.reviewramble.com/tools/freepi) (3.3/5): The Pi coding agent with free models, paid for by terminal ads and by your sessions, which FreePi keeps, trains on and may sell.
+- [Grok Build](https://www.reviewramble.com/tools/grok-build) (3.3/5): SpaceXSI's open-source terminal coding agent, now paired with the renamed Cursor editor, still living down a July 2026 repository leak.
+- [Super Agent](https://www.reviewramble.com/tools/super-agent) (3.3/5): Control the Claude Code and Codex installs on all your computers from one browser page, approving edits and commands from your phone.
+- [Tesseract (tesseract.dev)](https://www.reviewramble.com/tools/tesseract-dev) (3.2/5): A free desktop app that runs Claude Code, Codex and 12 other coding agents side by side, paid for by ads unless you top up.
+- [DeepRepo](https://www.reviewramble.com/tools/deeprepo) (3.0/5): Paste a GitHub link and get an architecture diagram and a code chat from GPT-4.1, from a one-person service that asks for full repo access.
+- [AutoQAin](https://www.reviewramble.com/tools/autoqain) (2.8/5): Early-access QA workspace that drafts test cases from requirements and turns approved ones into editable Playwright scripts.
+- [Craft Anything (craftanything.lol)](https://www.reviewramble.com/tools/craft-anything-app) (1.4/5): Paid plans from $10 a month for a free open-source app, sold on a domain the Craft Anything project does not link to.
+
+## App builders
+
+- [Replit](https://www.reviewramble.com/tools/replit) (4.3/5): Replit Agent builds a full-stack app from a prompt, then hosts it with the database, domain and logins in the same account.
+- [v0](https://www.reviewramble.com/tools/v0) (4.3/5): Vercel's AI agent for building React and Next.js apps from prompts, with Git branches, previews and one-click Vercel deploys.
+- [Base44](https://www.reviewramble.com/tools/base44) (4.1/5): Wix-owned AI app builder that creates apps with a built-in database, login and hosting from a plain-language prompt.
+- [Airtable](https://www.reviewramble.com/tools/airtable) (4.0/5): Spreadsheet-style database for teams, now with Omni to build apps from a description and Field Agents billed in AI credits.
+- [Framer](https://www.reviewramble.com/tools/framer) (4.0/5): Design-first website builder with AI agents on credits; sites look polished, but there is no code export and add-ons stack up.
+- [Lovable](https://www.reviewramble.com/tools/lovable) (4.0/5): Chat-based AI app builder that writes, hosts and syncs to GitHub full-stack web apps, billed in credits shared by the whole workspace.
+- [Wix](https://www.reviewramble.com/tools/wix) (4.0/5): Website builder whose Harmony editor lets an AI agent build and edit your site, with hosting, shop and bookings on every plan.
+- [Bubble](https://www.reviewramble.com/tools/bubble) (3.9/5): Visual no-code platform whose AI agent generates web and native mobile apps that stay fully editable in the visual editor.
+- [Emergent](https://www.reviewramble.com/tools/emergent) (3.9/5): AI agent platform that builds full-stack web and mobile apps from a chat, with hosting and GitHub sync.
+- [Bolt.new](https://www.reviewramble.com/tools/bolt-new) (3.8/5): Browser-based AI app builder from StackBlitz that writes, runs and hosts full-stack web apps from a chat prompt.
+- [Glide](https://www.reviewramble.com/tools/glide) (3.8/5): Glide turns spreadsheets into apps and AI agents; it is free for 2 members with no publishing, and paid plans start at $25 a month.
+- [Pageree](https://www.reviewramble.com/tools/pageree) (3.8/5): Landing pages with working lead forms that your own ChatGPT, Claude or Cursor builds, publishes and tunes over MCP.
+- [Softr](https://www.reviewramble.com/tools/softr) (3.8/5): No-code builder for client portals and internal business apps, with an AI app generator, built-in database and AI agents.
+- [Whacka](https://www.reviewramble.com/tools/whacka) (3.8/5): Describe an app in any language and get a working phone app with sign-in, a database, staff logins and payments that go straight to you.
+- [Archie](https://www.reviewramble.com/tools/archie) (3.7/5): An AI app builder that makes you agree a written plan of the whole app before it designs screens or writes code.
+- [Durable](https://www.reviewramble.com/tools/durable) (3.6/5): AI website builder for small service businesses that drafts a site in about a minute and bundles bookings, a light CRM and AI blog agents.
+- [IdeaPico](https://www.reviewramble.com/tools/ideapico) (3.6/5): Interviews you about a rough app idea, then writes product, tech, design and shipping docs for Claude Code, Codex or Cursor to build from.
+- [LevelShaper](https://www.reviewramble.com/tools/levelshaper) (3.6/5): Describe a Roblox game in one sentence and download a playable .rbxlx place with working Luau scripts, built from tested templates.
+- [Limecube](https://www.reviewramble.com/tools/limecube) (3.6/5): An Australian AI website builder that drafts a whole small-business site from a short chat, then lets you edit it by asking.
+- [Matrix OS](https://www.reviewramble.com/tools/matrix-os) (3.6/5): A private, always-on cloud computer where your own coding agents build and run the apps you describe, from $20 a month.
+- [Nakura](https://www.reviewramble.com/tools/nakura) (3.6/5): A European website builder with bookings, a shop and a newsletter: design for free, then pay from €9.90 a month to go live.
+- [Wanaka Studio](https://www.reviewramble.com/tools/wanaka-studio) (3.6/5): Describe a 3D game in a sentence and an AI agent builds a playable browser version you can edit, rig and publish.
+- [WebsitePublisher.ai](https://www.reviewramble.com/tools/websitepublisher) (3.6/5): A hosting platform your AI chat builds on: ask ChatGPT or Claude for a site or shop and it publishes live, with the project remembered.
+- [AI Game Makers](https://www.reviewramble.com/tools/ai-game-makers) (3.5/5): Type one sentence and get a Roblox map with Luau scripts and on-screen UI, in one .rbxlx file to open in Roblox Studio.
+- [Biela.dev](https://www.reviewramble.com/tools/biela) (3.5/5): Describe an app and a crew of AI agents builds it in a cloud workspace, with a live preview you can click to edit.
+- [Brila](https://www.reviewramble.com/tools/brila) (3.5/5): Paste a Google Maps or Yelp link and get a one-page site written from what customers say in their reviews.
+- [Fine Structure](https://www.reviewramble.com/tools/fine-structure) (3.5/5): Builds a business app from a description, then lets AI agents answer customers and do routine work inside it
+- [PWR](https://www.reviewramble.com/tools/pwr) (3.5/5): Describe a browser game and a team of AI agents plans, builds, playtests and fixes it, at one cent a credit from $19 a month.
+- [Plyxl](https://www.reviewramble.com/tools/plyxl) (3.4/5): Builds a small manufacturer or trades firm its own operating system from its ERP, spreadsheets and email, free until you decide to keep it.
+- [Spreadsheet to App](https://www.reviewramble.com/tools/spreadsheet-to-app) (3.4/5): Builds a hosted web app on top of the Google Sheet you already use, with DeepSeek writing the code and no row-level access control yet.
+- [InstantSite](https://www.reviewramble.com/tools/instantsite) (3.3/5): Type your business name and town, get a drafted website to edit for free, and pay $19 a month or $97 a year to put it online.
+- [Jbox](https://www.reviewramble.com/tools/jbox) (3.3/5): Maps every screen, user role and decision of your web app for you to approve, then builds and hosts it on Next.js and Supabase.
+- [Pana](https://www.reviewramble.com/tools/pana) (3.3/5): Invitation-only personal agent that builds you small apps to replace software you pay for, on your own Claude or ChatGPT plan.
+- [Jobbit](https://www.reviewramble.com/tools/jobbit) (3.2/5): A chat that builds and hosts small apps, runs scheduled jobs and can hire a freelancer for you, free to start and from $7 a month.
+- [Make-it](https://www.reviewramble.com/tools/make-it) (3.2/5): Describe a gadget in plain English and get a parts list, a wiring diagram and firmware for an ESP32, Arduino or Raspberry Pi.
+- [Massvai](https://www.reviewramble.com/tools/massvai) (3.2/5): Turns a written brief into a Next.js web app you can export, from $25 a month, with no operator named
+- [Zoer](https://www.reviewramble.com/tools/zoer) (3.2/5): Describe an internal tool and get a hosted app with a database, sign-in and dashboards, on terms that let it learn from your work.
+- [Daxly](https://www.reviewramble.com/tools/daxly) (2.7/5): Builds websites, browser games and smart contracts from a chat, and promises far more on its front page
+
+## Agents & automation
+
+- [n8n](https://www.reviewramble.com/tools/n8n) (4.6/5): Workflow automation and AI agent builder you can self-host for free or run in n8n's cloud.
+- [Zapier](https://www.reviewramble.com/tools/zapier) (4.5/5): The biggest no-code automation platform, now with AI agents, a chat Copilot and an MCP server on every plan.
+- [Make](https://www.reviewramble.com/tools/make) (4.4/5): Visual automation platform with a flowchart-style builder, AI agents and low prices per action.
+- [Ramp](https://www.reviewramble.com/tools/ramp) (4.3/5): Corporate cards, bill pay and expenses with AI agents that code invoices, check for fraud and recommend approvals.
+- [ChatGPT Work](https://www.reviewramble.com/tools/chatgpt-work) (4.2/5): OpenAI's agent inside ChatGPT: it works through your apps, files and browser for hours and hands back the finished sheet, deck or doc.
+- [OpenAI dots](https://www.reviewramble.com/tools/openai-dots) (4.2/5): Always-on agents inside ChatGPT, each with its own cloud computer, browser and memory, running on GPT-6 Astra.
+- [Dust](https://www.reviewramble.com/tools/dust) (4.1/5): Workspace where staff build AI agents on company Slack, Notion and Drive data, with 20+ models and no training on your data.
+- [Manus](https://www.reviewramble.com/tools/manus) (4.1/5): General-purpose AI agent that plans and carries out multi-step tasks like research, reports and web work in its own cloud computer.
+- [Claude Cowork](https://www.reviewramble.com/tools/claude-cowork) (4.0/5): Anthropic's agent for office work: it reads your files, runs multi-step jobs and scheduled tasks, and hands back the finished document.
+- [Claude Duet](https://www.reviewramble.com/tools/claude-duet) (4.0/5): Anthropic's proactive agent app: a morning brief, regular check-ins and tasks done in your apps, asking before anything consequential.
+- [Claude Tag](https://www.reviewramble.com/tools/claude-tag) (4.0/5): Claude as a shared teammate in Slack channels: tag it with a task, it works in a sandbox and remembers the channel's context.
+- [Lindy](https://www.reviewramble.com/tools/lindy) (4.0/5): AI teammate for email, calendar and meetings in Slack, iMessage and your inbox; 7-day trial, then from $29.99 per active user a month.
+- [Local Code](https://www.reviewramble.com/tools/local-code) (3.9/5): Draw Things' free Mac agent that runs DeepSeek and Qwen models on your machine, with Python, Node.js and Office tools sealed in the app.
+- [Microsoft Copilot Studio](https://www.reviewramble.com/tools/microsoft-copilot-studio) (3.9/5): Microsoft's low-code builder for agents that answer staff or customers and run business processes across Microsoft 365 and other apps.
+- [Type.com](https://www.reviewramble.com/tools/type-com) (3.9/5): Claude and Codex agents on shared cloud computers, with approval steps and one bill for the team.
+- [Axiom.ai](https://www.reviewramble.com/tools/axiom-ai) (3.8/5): Chrome extension that builds bots to click, type, scrape and fill forms on any website, run on your PC or in its cloud.
+- [ChatGPT Skydive](https://www.reviewramble.com/tools/chatgpt-skydive) (3.8/5): A mode in ChatGPT for Mac that watches your screen live and clicks and types across your apps while you talk.
+- [Floowed](https://www.reviewramble.com/tools/floowed) (3.8/5): Runs paperwork-heavy jobs such as supplier onboarding for days, chasing missing documents until each case is closed
+- [Genspark](https://www.reviewramble.com/tools/genspark) (3.8/5): An AI workspace whose Super Agent builds decks, sheets, research and phone calls, now with VoicePad, a five-key voice keypad.
+- [Gumloop](https://www.reviewramble.com/tools/gumloop) (3.8/5): AI agent platform for building agents that use your company's tools and data, run by trigger, schedule or API.
+- [H Company Agents API](https://www.reviewramble.com/tools/h-company-agents-api) (3.8/5): Hosted agents that click and type through web and desktop apps on H's own Holo models, from a free tier to $200 a month.
+- [Henry AI](https://www.reviewramble.com/tools/henry-ai) (3.8/5): One AI assistant a whole company shares in Slack, Teams and by text, with shared memory, scheduled jobs and approval before it writes.
+- [Whenever](https://www.reviewramble.com/tools/whenever) (3.8/5): Describe a recurring chore and Wix's Whenever writes the code for it, then runs that saved code on schedule.
+- [Care GP](https://www.reviewramble.com/tools/care-gp) (3.7/5): AI agents for Australian GP clinics that file incoming medical documents into patient records and answer the phones.
+- [ChatGPT extension for Chrome](https://www.reviewramble.com/tools/chatgpt-chrome-extension) (3.7/5): OpenAI's browser extension that lets ChatGPT read your open tabs and, through Work, click, type and fill in forms in them.
+- [Managed OpenClaw by Hostinger](https://www.reviewramble.com/tools/hostinger-openclaw) (3.7/5): Hostinger runs the open-source OpenClaw agent for you in its own container, with updates handled and AI credits in place of API keys.
+- [Meta Muse](https://www.reviewramble.com/tools/meta-muse) (3.7/5): Meta's free personal agent, in its own app and in WhatsApp, that books, fills in forms and buys things from a locked-down cloud machine.
+- [MyCo](https://www.reviewramble.com/tools/myco) (3.7/5): HoneyBook's text-message assistant for small firms: it reads your inbox, calendar and books, then messages you first.
+- [Octopus Prime AI](https://www.reviewramble.com/tools/octopus-prime) (3.7/5): AI agents that work on computers you own, with your own AI account, approvals for risky steps and one stop button
+- [Sentra](https://www.reviewramble.com/tools/sentra) (3.7/5): A company-wide AI agent that reads email, chat, meetings, ERP and CRM, flags problems and fixes them once someone approves.
+- [TurnPanel](https://www.reviewramble.com/tools/turnpanel) (3.7/5): A free, self-hosted home for a team's AI agents, giving each job its own sandboxed machine; promising, but days old.
+- [Ayven](https://www.reviewramble.com/tools/ayven) (3.6/5): A coordinator that turns chat requests into approved tickets and hands them to your own AI agents, with a person signing off each move.
+- [BakedBrie](https://www.reviewramble.com/tools/bakedbrie) (3.6/5): A free shared board where Claude Code, Codex or your own AI key works through the cards, and emails and posts wait for your approval.
+- [Claude in Chrome](https://www.reviewramble.com/tools/claude-in-chrome) (3.6/5): Anthropic's Chrome extension that lets Claude click, type and fill in forms in your own browser, signed in as you.
+- [Grok Bot](https://www.reviewramble.com/tools/grok-bot) (3.6/5): SpaceXSI's AI teammates that share one persistent cloud computer per account, sold and run through Cursor.
+- [Happycapy](https://www.reviewramble.com/tools/happycapy) (3.6/5): A cloud computer in your browser where Claude Code and 40-plus models run tasks, build sites and send you the results by email.
+- [Notis](https://www.reviewramble.com/tools/notis) (3.6/5): An AI assistant you text on WhatsApp, iMessage, Telegram, Slack or email, which then does the work across 1,700+ connected apps.
+- [Relevance AI](https://www.reviewramble.com/tools/relevance-ai) (3.6/5): Platform for building teams of AI agents for sales, research and back-office work, now sold to enterprises by quote.
+- [Royally](https://www.reviewramble.com/tools/royally) (3.6/5): One connection that lets Claude or ChatGPT look after all your WordPress sites, hosting and CDN, with a person approving most changes.
+- [SureThing](https://www.reviewramble.com/tools/surething) (3.6/5): An AI agent that runs recurring business tasks, like a weekly competitor price check, and pauses for your approval before anything goes out.
+- [TinyCommand](https://www.reviewramble.com/tools/tinycommand) (3.6/5): Forms, a database, workflows, email and AI agents in one no-code account, priced on shared credits rather than per tool.
+- [Aviary](https://www.reviewramble.com/tools/aviary) (3.5/5): Mac assistant you summon with a double-tap of Command: it reads your screen, drafts or acts in your apps, and asks before anything goes out.
+- [DoMyWork](https://www.reviewramble.com/tools/domywork) (3.5/5): A shared workspace of tables, tasks and docs where AI agents take records off your plate and ask before the risky bits.
+- [Incredible](https://www.reviewramble.com/tools/incredible) (3.5/5): A Mac and Windows assistant whose agents click and type in your own browser, files and apps, started by holding a key and talking.
+- [Sokko](https://www.reviewramble.com/tools/sokko) (3.5/5): Always-on AI agents you message in Slack, Telegram, email or WhatsApp, each on its own cloud machine, from $15 a month plus AI usage.
+- [Verno](https://www.reviewramble.com/tools/verno) (3.5/5): Edits P&IDs in the native CAD file when a plant design changes and updates every list, after an engineer accepts it.
+- [Agentivity](https://www.reviewramble.com/tools/agentivity) (3.4/5): Build teams of AI agents without code, free on your own server or hosted from €20 a month, with people approving the big decisions
+- [DigiKarmi](https://www.reviewramble.com/tools/digikarmi) (3.4/5): An AI worker on your own PC or Mac that uses your apps and takes orders over WhatsApp, from ₹2,999 a month billed yearly.
+- [IntraGPT](https://www.reviewramble.com/tools/intragpt) (3.4/5): A Dutch enterprise AI platform running chat, agents and your knowledge base on an Amsterdam server for one flat monthly fee.
+- [Karpo](https://www.reviewramble.com/tools/karpo) (3.4/5): A free iPhone sidekick for going out that picks dinner spots and weekend plans to your taste, then books the table or buys the tickets.
+- [Ottermind](https://www.reviewramble.com/tools/ottermind) (3.4/5): An agent workspace that turns one brief into edited images, short videos, slide decks or a website, billed from one credit pool.
+- [Rabbit R1](https://www.reviewramble.com/tools/rabbit-r1) (3.4/5): Pocket AI gadget reborn as a voice remote for OS3, Rabbit's $20-a-month assistant that works on your own computers
+- [Robnu](https://www.reviewramble.com/tools/robnu) (3.4/5): Free order agent for Indian marketplace sellers: labels, manifests, claims and payout checks on AJIO, Meesho and more.
+- [Well](https://www.reviewramble.com/tools/well) (3.4/5): A WhatsApp assistant for founders that sorts out what needs you today, briefs you before meetings and drafts invoices
+- [Bidwright](https://www.reviewramble.com/tools/bidwright) (3.3/5): Agentic tender management for EPC and infrastructure contractors, with ten AI agents and three required human sign-offs.
+- [Novastart](https://www.reviewramble.com/tools/novastart) (3.3/5): A desktop on an infinite canvas where AI agents click and type in their own windows while you watch, from free to $20 a month.
+- [Octuo](https://www.reviewramble.com/tools/octuo) (3.3/5): A Mac and iPhone assistant that hands jobs to Claude Code, Codex and other tools, tracks the runs and reports back in one chat.
+- [Zenfox](https://www.reviewramble.com/tools/zenfox) (3.3/5): A proactive assistant that reads the apps you connect, spots clashes and changes, and proposes the next step before you ask.
+- [Blue Phone](https://www.reviewramble.com/tools/blue-phone) (3.2/5): A Pixel 10 Pro running Blue's own Android, with an assistant that reads everything on the phone and works your apps for you. US beta.
+- [KelvinAI](https://www.reviewramble.com/tools/kelvinai) (3.2/5): AI helpers that work on your own computer and take orders from your phone or a group chat; the app is free, the AI is billed by use.
+- [Sintra AI](https://www.reviewramble.com/tools/sintra-ai) (3.2/5): Twelve AI 'employees' for small-business marketing, email and support, sharing one memory and a tight monthly credit budget.
+- [Sundae](https://www.reviewramble.com/tools/sundae) (3.1/5): A beta assistant you text that runs errands in its own browser, from flights to dinner tables, and stops at checkout until you say buy.
+- [LoopCV](https://www.reviewramble.com/tools/loopcv) (3.0/5): Searches job boards every two hours and applies or emails recruiters for you, automatically or after you approve each match.
+- [notes.asm](https://www.reviewramble.com/tools/notesasm) (3.0/5): Five AI agents on a kanban board that write code, run outreach and post for you, on your own Claude subscription and server.
+- [Cofound Agent](https://www.reviewramble.com/tools/cofound-agent) (2.9/5): A free co-founder directory you use only through your own AI agent, which searches profiles, screens pitches and drafts replies.
+- [Prefy](https://www.reviewramble.com/tools/prefy) (2.9/5): Beta AI agents that plan, draft and research on an AI plan you already have, and ask before they book, pay or send
+- [Skydive AI](https://www.reviewramble.com/tools/skydive-ai) (2.9/5): Desktop app that looks at a window you share and clicks or types for you, sold with credits for many AI models
+- [Cosmo](https://www.reviewramble.com/tools/cosmo) (2.8/5): Pre-order AI phone: a Pixel with Cosmo's assistant built in, which sorts your apps and acts in them. $99 deposit, due from January 2027.
+- [Lumi AI Dock](https://www.reviewramble.com/tools/lumi-ai-dock) (2.7/5): Phone stand with a robot fingertip that taps your apps for you. Funded on Kickstarter, with shipping planned for 2027
+- [ApplyKick](https://www.reviewramble.com/tools/applykick) (2.6/5): Scores jobs against your resume, tailors a CV for each and submits applications from the cloud, with no review step before they go.
+
+## Image
+
+- [Midjourney](https://www.reviewramble.com/tools/midjourney) (4.6/5): Subscription image generator known for its look, now on V9 with a thinking mode, a 4K upscaler and image-to-video.
+- [Ideogram](https://www.reviewramble.com/tools/ideogram) (4.3/5): Image generator built around accurate text in images, with Ideogram 4.0 weights for non-commercial use and a 4.5 editing model.
+- [Krea](https://www.reviewramble.com/tools/krea) (4.3/5): One studio for many image and video models, plus Krea's own models, upscaling to 22K, LoRA training and node workflows.
+- [Photoroom](https://www.reviewramble.com/tools/photoroom) (4.3/5): Product-photo editor and API that cuts out backgrounds, adds AI scenes and shadows, and batch-edits for online sellers.
+- [Recraft](https://www.reviewramble.com/tools/recraft) (4.3/5): Design-focused image generator that outputs real editable vectors (SVG), with brand colours, styles and mock-ups.
+- [Adobe Firefly](https://www.reviewramble.com/tools/adobe-firefly) (4.2/5): Adobe's AI studio for images, video and audio, mixing its own commercially safe models with partner models from Google, OpenAI and others.
+- [Snagit](https://www.reviewramble.com/tools/snagit) (4.2/5): Screenshot program for Windows and Mac with arrows, long-page capture and automatic step guides; $39 a year after a 15-day trial.
+- [HeadshotPro](https://www.reviewramble.com/tools/headshotpro) (4.1/5): AI headshots from your selfies for $29 to $59 once, with team credits from $19.50, a no-deadline refund and uploads deleted after 30 days.
+- [Magnific (formerly Freepik AI)](https://www.reviewramble.com/tools/magnific) (4.1/5): Freepik's AI suite under its new name: many image and video models, the Magnific upscaler, Spaces workflows and a stock library.
+- [Leonardo.Ai](https://www.reviewramble.com/tools/leonardo-ai) (4.0/5): Canva-owned image and video studio that mixes its own Lucid and Phoenix models with Veo, Kling and GPT Image, on a token budget.
+- [AI Art Generator](https://www.reviewramble.com/tools/aiartgenerator) (3.9/5): Free text-to-image and photo editing across several models, with a daily limit that resets every 24 hours once you sign in.
+- [C2CPatterns](https://www.reviewramble.com/tools/c2cpatterns) (3.9/5): Turns a photo or a sentence into a corner-to-corner crochet chart with written rows and yarn estimates
+- [Portrait to Skin](https://www.reviewramble.com/tools/portrait-to-skin) (3.9/5): Turns a photo into a Minecraft Java skin in the browser, free, with no account and no upload to a server.
+- [Aragon AI](https://www.reviewramble.com/tools/aragon) (3.8/5): AI headshots from selfies, $35 to $75 once for 40 to 100 photos; polished, but some shots still look like AI and refunds end at download.
+- [Dzine AI](https://www.reviewramble.com/tools/dzine) (3.8/5): A layered image canvas and video studio in one, with reusable characters, lip sync and Veo, Kling or Sora on one credit meter.
+- [Herofab](https://www.reviewramble.com/tools/herofab) (3.8/5): AI photo studio for online shops: try-on, jewellery, eyewear and ghost mannequin shots, with a page showing where it fails
+- [Merrylet](https://www.reviewramble.com/tools/merrylet) (3.8/5): Animated e-cards that open in any browser, with photo cards that paint you, your family or your pet into the card's own art style.
+- [Momento Camera](https://www.reviewramble.com/tools/momento-camera) (3.8/5): A browser disposable camera for events: guests scan a QR code to add photos and 60-second clips to one private gallery.
+- [NightCafe](https://www.reviewramble.com/tools/nightcafe) (3.8/5): Australian AI art site with 50+ image models, daily free credits and a busy community; PRO runs from $7.49 to $62.49 a month.
+- [OpenArt](https://www.reviewramble.com/tools/openart) (3.8/5): Credit-based studio for 100+ image and video models, now also a ChatGPT plugin; commercial rights start on the $34 Plus plan.
+- [Pixelcut](https://www.reviewramble.com/tools/pixelcut) (3.8/5): Phone and web photo editor that cuts out backgrounds, upscales and generates product scenes, with a cheap per-image API.
+- [StencilPad](https://www.reviewramble.com/tools/stencilpad) (3.8/5): Turns a photo into a tattoo stencil in your browser and prints it at exact size, with 3 free stencils a day
+- [Tatany](https://www.reviewramble.com/tools/tatany) (3.8/5): A browser tattoo studio turning a prompt into artwork and a printable stencil, with one free design a day and no subscription on paid tiers.
+- [ThumbSpawn](https://www.reviewramble.com/tools/thumbspawn) (3.8/5): A free local inspector shows your Roblox thumbnail at mobile size, then an AI generator makes watermark-free 16:9 thumbnails and icons.
+- [AI Sticker Maker](https://www.reviewramble.com/tools/ai-sticker-maker) (3.7/5): Makes a matching set of nine stickers from a photo or a sentence, sized for WhatsApp, Discord, Telegram and iMessage
+- [Bing Image Creator](https://www.reviewramble.com/tools/bing-image-creator) (3.7/5): Bing Image Creator is Microsoft's free AI image generator: 15 fast creations a day, up to 200 prompts, personal Microsoft account only.
+- [ImgTextFix](https://www.reviewramble.com/tools/imgtextfix) (3.7/5): Change or correct the words inside an image while keeping the font, colour and background, with 2 free edits a day.
+- [OpenPixels](https://www.reviewramble.com/tools/openpixels) (3.7/5): Free, open-source photo restorer that sharpens, enlarges up to 8x and colourises old photos inside your browser, without uploading them.
+- [Pimg.pro](https://www.reviewramble.com/tools/pimg-pro) (3.7/5): A free, in-browser tool for merging, cropping and resizing photos that never uploads your images to a server.
+- [Plnty](https://www.reviewramble.com/tools/plnty) (3.7/5): A shared canvas where design teams generate and edit images, video, vectors, 3D and audio with dozens of outside models, priced in credits.
+- [PlotPilots Books](https://www.reviewramble.com/tools/plotpilots-books) (3.7/5): Turns 10 to 30 of your photos into a colouring book, as a $9.90 PDF or a $29.90 paperback, and shows you every page before you pay.
+- [Stencil Maker by Photo Pattern Maker](https://www.reviewramble.com/tools/photo-pattern-maker-stencil) (3.7/5): Redraws a photo of a pet or a face as bold, cut-ready stencil shapes with bridges added, for $2.99 a stencil after one free try.
+- [Stripio](https://www.reviewramble.com/tools/stripio) (3.7/5): Removes GPS, camera, XMP, C2PA and AI prompt metadata from photos and videos inside your browser, with no upload; Pro is $9.90 a month.
+- [UpSynth](https://www.reviewramble.com/tools/upsynth) (3.7/5): A Viennese browser tool that enlarges old photos and redraws only the spots you mark, on open-source models hosted in Europe.
+- [VfxSmith](https://www.reviewramble.com/tools/vfxsmith) (3.7/5): Library of pixel-art slashes, spells and explosions you recolour in the browser and export as sprite sheets, GIFs or Godot and Unity packs.
+- [ZeroBG](https://www.reviewramble.com/tools/zerobg) (3.7/5): Pay-per-photo background remover with a free watermarked preview, packs that never expire and a remove.bg-compatible API.
+- [AI Interior Design](https://www.reviewramble.com/tools/aiinteriordesign) (3.6/5): Upload a room photo or floor plan and get a redesigned version in one of 60 browsable looks, no generation without a paid plan.
+- [BetterPic](https://www.reviewramble.com/tools/betterpic) (3.6/5): AI headshots in 4K from $35 once, with cheap team credits, but a privacy policy that keeps your photos far longer than its blog says.
+- [CapyImg](https://www.reviewramble.com/tools/capyimg) (3.6/5): One developer's ghost mannequin and flat lay tool for clothing sellers, about 15 cents an image and no subscription
+- [CPages](https://www.reviewramble.com/tools/cpages) (3.6/5): Makes printable colouring pages and whole KDP-ready colouring books from a prompt or a photo, with a sales licence from $19.99 a month.
+- [Face & Color](https://www.reviewramble.com/tools/face-and-color) (3.6/5): Reads your colour season, undertone and face shape from one selfie in the browser, and shows the measurements behind each answer.
+- [GIF Background Remover](https://www.reviewramble.com/tools/gif-background-remover) (3.6/5): Cuts the background out of every frame of an animated GIF, free in your browser up to 60 frames, with paid cloud HD for longer clips.
+- [Image to Layers](https://www.reviewramble.com/tools/image2layers) (3.6/5): Splits a flat picture into up to 8 separate layers and hands them back as a layered PSD or PNGs, at a low resolution unless you pay for HD.
+- [Images2Layers](https://www.reviewramble.com/tools/images2layers) (3.6/5): Splits a flat image into up to 17 named layers and hands back a layered PSD, billed per layer, with no free AI trial.
+- [ImgRev](https://www.reviewramble.com/tools/imgrev) (3.6/5): Changes a price or a few words on a finished picture, free in your browser, with optional cloud AI that costs nothing during a public trial
+- [Inked Fate](https://www.reviewramble.com/tools/inked-fate) (3.6/5): Browser comic RPG where code rolls the d20 and tracks clues, and AI writes the story and draws each turn as a comic page.
+- [InstaHeadshots (now Magic Studio)](https://www.reviewramble.com/tools/instaheadshots) (3.6/5): AI headshots from 10 selfies, now sold as Magic Studio: you see all 50 before paying, but the terms disagree on training and refunds.
+- [Outfit Rating](https://www.reviewramble.com/tools/outfit-rating) (3.6/5): Scores an outfit photo out of 100 on colour, proportion and occasion, names the one piece to swap; free checks, then 15 for $4.99.
+- [Picsart](https://www.reviewramble.com/tools/picsart) (3.6/5): Phone-first photo and video editor that has turned into a hub of AI models, agents and credits, with billing that trips people up.
+- [PicYep](https://www.reviewramble.com/tools/picyep) (3.6/5): A browser photo studio that resells GPT Image, Nano Banana, Seedream, Midjourney and FLUX, with up to 16 reference photos per request.
+- [Pixlr](https://www.reviewramble.com/tools/pixlr) (3.6/5): Browser photo editor with layers and a credit-based AI studio; cheap to start, but free saves are capped and refunds are rare.
+- [Plixsa](https://www.reviewramble.com/tools/plixsa) (3.6/5): Repairs and colours old photos in your browser for free, up to 720p; the paid 2K repair uploads your picture
+- [Prisamor Color Analysis](https://www.reviewramble.com/tools/prisamor-color-analysis) (3.6/5): Free seasonal colour analysis from one daylight selfie: 12-season result, named HEX swatches, colours to avoid, metals and outfit formulas.
+- [spawnpop](https://www.reviewramble.com/tools/spawnpop) (3.6/5): Draws a 2D game character and its idle, run and attack animations as one transparent sprite sheet with JSON frame data.
+- [Stencilo](https://www.reviewramble.com/tools/stencilo) (3.6/5): Redraws a photo or idea as solid black tattoo lines, mirrored and sized for a thermal printer
+- [Tattoo Stencil Maker](https://www.reviewramble.com/tools/tattoo-stencil-maker) (3.6/5): Turns a photo into black tattoo lines and prints them at exact size across several sheets, from about 10 cents a stencil
+- [TwinPet](https://www.reviewramble.com/tools/twinpet) (3.6/5): Makes a small desktop version of your own cat or dog from one photo; the pet is free, and each trick costs from $2.49.
+- [AI Clothes Changer (aiclotheschange.net)](https://www.reviewramble.com/tools/ai-clothes-changer) (3.5/5): Turns flat-lay, hanger and mannequin photos into on-model listing photos for Depop, Vinted, Poshmark and eBay sellers, from $1 to try.
+- [AI Holiday Portraits](https://www.reviewramble.com/tools/ai-holiday-portraits) (3.5/5): Puts separately photographed family members and pets into one Christmas scene and a 5x7 card; free watermarked preview, packs from $9.
+- [AlphaPNG](https://www.reviewramble.com/tools/alphapng) (3.5/5): Rewrites the words on a finished poster or product image in your browser for free, with paid credits for AI repairs
+- [Attractiveness Check](https://www.reviewramble.com/tools/attractivenesscheck) (3.5/5): Scores facial proportions from a selfie on your own device, then sells a $9.99 report with grooming and photo tips
+- [ColoringPage AI](https://www.reviewramble.com/tools/coloringpage-ai) (3.5/5): Draws printable black-and-white colouring pages from a prompt or photo, with A4 and US Letter PDFs and a book export for subscribers.
+- [Fotor](https://www.reviewramble.com/tools/fotor) (3.5/5): Cheap online photo editor and design tool with AI image and video generators, paid for in credits, with renewals you need to watch.
+- [Nest & Pixel](https://www.reviewramble.com/tools/nest-and-pixel) (3.5/5): Corrects light, colour and verticals in hotel, B&B and restaurant photos, then cuts every size Airbnb, Booking.com and Uber Eats ask for.
+- [Patchwork Tattoos](https://www.reviewramble.com/tools/patchwork-tattoos) (3.5/5): Turns a prompt into tattoo concepts and previews how a patchwork sleeve would look on your own skin, before you see a real artist.
+- [PenGPT](https://www.reviewramble.com/tools/pengpt) (3.5/5): Free, open model that writes any text by hand in 1,192 print and cursive styles, and can copy a new hand from a photo.
+- [pintame](https://www.reviewramble.com/tools/pintame) (3.5/5): Turns a manuscript into an illustrated book or comic with the same characters on every page, paid by the picture in euro cents.
+- [SayPix](https://www.reviewramble.com/tools/saypix) (3.5/5): Edit a photo by typing what to change, with each edit stacking on the last and every step saved so you can undo.
+- [Star in a Comic](https://www.reviewramble.com/tools/star-in-a-comic) (3.5/5): Turns your photos and one shared memory into a 12-page digital comic for your partner; cover and first page free, $19.99 for the rest.
+- [TattooMaker](https://www.reviewramble.com/tools/tattoomaker) (3.5/5): Tattoo sketch generator whose real value is a free in-browser stencil maker and skin try-on; all purchases are final.
+- [Tatuvia](https://www.reviewramble.com/tools/tatuvia) (3.5/5): Turns a client photo or sketch into print-ready tattoo stencil line art at true size, inside a wider AI tattoo design kit.
+- [Tensor.Art](https://www.reviewramble.com/tools/tensor-art) (3.5/5): Browser hub for running community Stable Diffusion, Flux and video models and LoRAs, with free daily credits and a $9.90 Pro plan.
+- [AI Room Design](https://www.reviewramble.com/tools/ai-room-design) (3.4/5): Upload a room photo, mark the furniture to keep, and see the rest redesigned in one of 14 styles, with 4 free 2K images.
+- [AttractivenessTest](https://www.reviewramble.com/tools/attractivenesstest) (3.4/5): A free, local-only face-geometry scan gives an attractiveness range and eye-type label from one photo; a paid report adds an exact score.
+- [DecorViz](https://www.reviewramble.com/tools/decorviz) (3.4/5): Puts a sofa, rug or lamp from any shop's product photo into a photo of your room, good for judging style and unreliable for judging size
+- [DropStudio AI](https://www.reviewramble.com/tools/dropstudio-ai) (3.4/5): Turns plain product photos into studio scenes, model shots and short ads for online shops, from $7.49 a month
+- [EZ Design Home](https://www.reviewramble.com/tools/ez-design-home) (3.4/5): Redesigns photos of your rooms, facade or garden while keeping walls and windows, with staging, floor plans and free calculators.
+- [Hikaku](https://www.reviewramble.com/tools/hikaku) (3.4/5): Free, open-source browser extension that outlines images and video that look AI-made, checked on your own computer.
+- [Kids Drawing to Life](https://www.reviewramble.com/tools/kids-drawing-to-life) (3.4/5): Turns a child's drawing into a realistic, cartoon or plush-style image or a short video, keeping the original artwork's shapes.
+- [MangaPage](https://www.reviewramble.com/tools/mangapage) (3.4/5): Translates manga and webtoon pages inside the speech bubbles, on its website or as you read, for 1 credit a page
+- [Mirunagi](https://www.reviewramble.com/tools/mirunagi) (3.4/5): Japanese photo upscaler that runs inside your browser, with unlimited free 2× enlargements and no sign-up
+- [One More Pat](https://www.reviewramble.com/tools/one-more-pat) (3.4/5): A free online memorial for a cat or dog, with an optional $7.99 AI-made 3D figure built from one photo by OpenAI image models and Tripo.
+- [Pet Tarot Cards](https://www.reviewramble.com/tools/pet-tarot-cards) (3.4/5): Paints a full 78-card tarot deck starring your dog or cat from one photo; first card free, full deck $39, printed copy $69 more.
+- [Photo AI](https://www.reviewramble.com/tools/photo-ai) (3.4/5): Pieter Levels' one-person AI photo studio: train a model on your selfies and generate photos of yourself, with likeness priced by tier.
+- [Plimo](https://www.reviewramble.com/tools/plimo) (3.4/5): Browser studio that puts its own image model beside Nano Banana, GPT Image, Kling and Veo, with templates for restyling selfies.
+- [Retypit](https://www.reviewramble.com/tools/retypit) (3.4/5): Click a line of text in a flat image, type new words and get them back in the original font and colour, from $9.99 for 10 credits.
+- [AePix](https://www.reviewramble.com/tools/aepix) (3.3/5): A desktop photo and video library, still in beta, that lets you search your pictures by description on your own computer.
+- [BodyType Report](https://www.reviewramble.com/tools/bodytype-report) (3.3/5): Free tape-measure body shape and face shape calculators in your browser, with a paid AI hairstyle try-on on your own photo.
+- [COR](https://www.reviewramble.com/tools/cor) (3.3/5): A free 15-tap fan quiz that scores you against the five CORTIS members and turns the result into a shareable 9:16 card.
+- [Image to Image Tool](https://www.reviewramble.com/tools/imagetoimagetool) (3.3/5): Upload one photo, tap or type one sentence, and GPT Image or Nano Banana repaints it; $0.15 to $0.20 an image, no subscription.
+- [image2ai](https://www.reviewramble.com/tools/image2ai) (3.3/5): A browser image studio selling GPT Image, Nano Banana and Seedream from one credit balance, for posters, product shots and thumbnails.
+- [ImageToImage AI](https://www.reviewramble.com/tools/imagetoimage-ai) (3.3/5): Upload a photo, describe the change, and Nano Banana 2 or GPT Image returns a new version that keeps the subject, in about 20 seconds.
+- [InkCrisp](https://www.reviewramble.com/tools/inkcrisp) (3.3/5): Turns a photo into tattoo stencil lines in your browser and prints them at true size; the AI versions and most extras cost money.
+- [Lensa](https://www.reviewramble.com/tools/lensa) (3.3/5): Prisma Labs' selfie editor and Magic Avatars app, still running years after its 2022 craze, with avatars sold on top of the subscription.
+- [Lumenfix](https://www.reviewramble.com/tools/lumenfix) (3.3/5): Browser photo toolkit for sharpening, restoring, colourising and upscaling to 8K, plus glare and object removal and outfit try-ons.
+- [PixMind](https://www.reviewramble.com/tools/pixmind) (3.3/5): A browser workbench with 25-plus image and video models, ad templates and free daily image tries, let down by thin legal pages.
+- [Presalon](https://www.reviewramble.com/tools/presalon) (3.3/5): Try a new haircut or colour on your own photo with 105 presets or a description, plus a hair report to take to your stylist.
+- [Remini](https://www.reviewramble.com/tools/remini) (3.3/5): Phone app that sharpens blurry and old photos and makes AI portraits, good at faces and expensive on weekly billing.
+- [SVGBase](https://www.reviewramble.com/tools/svgbase) (3.3/5): Browser SVG editor with free converters and a credit-priced AI that writes and animates small, editable SVG files.
+- [UnlimitedSVG](https://www.reviewramble.com/tools/unlimitedsvg-ai) (3.3/5): Browser image-to-SVG converter that redraws pictures as named layers and real text, run by an operator it never names.
+- [AI Editor RSP](https://www.reviewramble.com/tools/ai-editor-rsp) (3.2/5): A small free library of photo-editing prompts to paste into Gemini or ChatGPT; it makes no images and never takes your photo
+- [All of Us Photo](https://www.reviewramble.com/tools/all-of-us-photo) (3.2/5): Adds a relative who has died to a family photo you already have; three previews are free, and keeping one costs $19 to $49.
+- [Color Analysis](https://www.reviewramble.com/tools/color-analysis-org) (3.2/5): Seasonal colour quiz with an optional photo; the free questionnaire leads to a $9.90 AI report with palette and styling tips.
+- [Craiyon](https://www.reviewramble.com/tools/craiyon) (3.2/5): The free image generator that began as DALL-E mini: no sign-up, but images lag rivals and free use means ads and watermarks.
+- [Curbswatch](https://www.reviewramble.com/tools/curbswatch) (3.2/5): Recolours the siding and trim in a photo of your house so you can compare two paint schemes before buying samples.
+- [Custom Motorcycle Helmet](https://www.reviewramble.com/tools/custom-motorcycle-helmet) (3.2/5): A free 3D helmet configurator with paid AI artwork from OpenAI's GPT Image; you get pictures and a design sheet, never a helmet.
+- [DeepSwapAI](https://www.reviewramble.com/tools/deepswapai) (3.2/5): Pay-per-swap face swapping for photos, group shots, batches, GIFs and video, from a $19.99 pack, with uploads deleted within 24 hours.
+- [Image to Image](https://www.reviewramble.com/tools/imagetoimage-tools) (3.2/5): Edit a photo with one sentence, using up to 3 reference images, on Seedream and Nano Banana at 12 to 20 cents an edit.
+- [LinePics](https://www.reviewramble.com/tools/linepics) (3.2/5): Free colouring sheets to print without an account, plus an AI page maker on credits from $2.99, with no right to sell what you make.
+- [Outfia](https://www.reviewramble.com/tools/outfia) (3.2/5): A virtual try-on that sends your photo and a garment to Nano Banana 2 or GPT Image with a ready-made prompt, from an unnamed operator.
+- [QuestStudio](https://www.reviewramble.com/tools/queststudio) (3.2/5): Helps you write the brief for a product photo, story scene or short ad, then makes it with the image, video or voice model you choose.
+- [Retouchia](https://www.reviewramble.com/tools/retouchia) (3.2/5): Browser photo fixer for scratches, faded prints, date stamps and faces, on one-time credit packs from $9.99 that never renew.
+- [SeaArt](https://www.reviewramble.com/tools/seaart) (3.2/5): Image and video site built on community LoRA models and free daily Stamina, with hidden prices and a troubled moderation record.
+- [Spritemo](https://www.reviewramble.com/tools/spritemo) (3.2/5): Turns one character drawing or a sentence into a transparent 8- or 12-frame walk, run, jump or attack sheet for 2D game engines.
+- [Text Photo AI](https://www.reviewramble.com/tools/text-photo-ai) (3.2/5): Free captions in the browser, plus paid AI edits that replace or erase words already printed in a photo.
+- [What Will My Baby Look Like AI](https://www.reviewramble.com/tools/what-will-my-baby-look-like-ai) (3.2/5): A for-fun baby generator: two adult photos in, two pictures of an imagined child out, free to preview and $2.99 in HD.
+- [Attractiveness Test](https://www.reviewramble.com/tools/attractiveness-test-io) (3.1/5): Measures up to 123 face proportions from front and side photos and draws each line so you can check it
+- [Enhance.place](https://www.reviewramble.com/tools/enhance-place) (3.1/5): Free one-photo 2x or 4x upscaler in the browser, plus an offline Windows app that charges an unpublished price to export.
+- [EYROVE](https://www.reviewramble.com/tools/eyrove) (3.1/5): A prompt library and image-to-prompt extension, with paid generation resold from GPT Image, Gemini, Midjourney and others.
+- [FaceSwapAI](https://www.reviewramble.com/tools/faceswapai) (3.1/5): Pay-per-swap face swapping for photos, group shots of up to 10 faces, GIFs and video, from a $19.99 pack of credits that never expire.
+- [Imgredo](https://www.reviewramble.com/tools/imgredo) (3.1/5): Paint over part of a photo and describe the change; it shows its own misses, and one masked edit can cost about $4
+- [MapMC AI Texture Generator](https://www.reviewramble.com/tools/mapmc-ai-texture-generator) (3.1/5): Draws 16x16 or 32x32 Minecraft-style block and item textures from a sentence, with a pixel editor and a one-texture Java pack export.
+- [MindlyFlow](https://www.reviewramble.com/tools/mindlyflow) (3.1/5): One selfie becomes themed portraits, short videos or a face swap, paid by token with no subscription; packs start at $3
+- [MyEnhancer](https://www.reviewramble.com/tools/myenhancer) (3.1/5): Browser photo enhancer, upscaler, restorer and colouriser that routes your images to Kie.ai, Fal and Replicate, with 8 free credits a day.
+- [NanoBanana Design](https://www.reviewramble.com/tools/nanobanana-design) (3.1/5): Arabic-first image studio for Saudi and Gulf users on Google's Nano Banana 3, with Arabic prompts, Gulf templates and SAR pricing.
+- [OC Maker](https://www.reviewramble.com/tools/oc-maker) (3.1/5): Anime original-character generator with a saved-character library, wrapped around resold image and video models and thin terms.
+- [Ovanto](https://www.reviewramble.com/tools/ovanto) (3.1/5): Free daily AI images, photo edits and a 5-second video in the browser with no account, on open models run through Replicate and fal.
+- [Face Rating Test](https://www.reviewramble.com/tools/face-rating-test) (3.0/5): A free in-browser attractiveness score and face-shape analysis from a selfie, measured on your device without uploading the photo.
+- [Image to Prompt](https://www.reviewramble.com/tools/image-to-prompt) (3.0/5): Free site and Chrome extension that writes an image-generator prompt from a picture you upload or point at.
+- [aio.ink](https://www.reviewramble.com/tools/aio-ink) (2.9/5): One credit balance for GPT Image, Nano Banana, Seedream, FLUX.2 and Topaz, with a mode that sends one prompt to up to 4 models.
+- [CreateImage](https://www.reviewramble.com/tools/createimage) (2.9/5): A browser workspace that resells GPT Image, Nano Banana, Seedream and Flux generations from one credit balance.
+- [Generowanie Obrazów](https://www.reviewramble.com/tools/generowanie-obrazow) (2.9/5): A Polish-language front end for ByteDance's Seedream 5.0 Flash: 2K images from Polish prompts, priced in złoty, from 14.99 zł.
+- [ImagesV2](https://www.reviewramble.com/tools/imagesv2) (2.9/5): Credit-based storefront for GPT Image, Nano Banana, Seedream and others, with PNG, SVG, GIF and layered PSD export.
+- [Snaploid](https://www.reviewramble.com/tools/snaploid) (2.9/5): Restore, colourise or add a vintage finish to one old family photo at a time, plus free Polaroid frames.
+- [CubistAI](https://www.reviewramble.com/tools/cubistai) (2.8/5): A browser studio reselling GPT Image, Seedream, Veo and Kling from one credit balance, with dozens of one-click photo fixes.
+- [KI Bild Bearbeiten](https://www.reviewramble.com/tools/ki-bild-bearbeiten) (2.8/5): German-language browser photo studio for cutting out products, sharpening, upscaling to 8K and retouching, with one free photo a day.
+- [Facial Harmony](https://www.reviewramble.com/tools/facial-harmony) (2.7/5): Free in-browser face measurements and styling ideas, with a beauty score built on weak science and a paid report that uploads your photo
+- [Loras AI](https://www.reviewramble.com/tools/loras-ai) (2.7/5): A browser front end that sends your photos to fal or WaveSpeed to train a LoRA, then lets you generate with it on the same credit balance.
+- [Random Animal Generator](https://www.reviewramble.com/tools/random-animal-generator) (2.7/5): Free spinner that builds a hybrid creature from 11 random body parts as a drawing prompt, with paid GPT Image 2 sketches on top.
+- [nanobanana-3ai](https://www.reviewramble.com/tools/nanobanana-3ai) (2.6/5): Unofficial site that resells Google's Nano Banana 3 image model at 1K, one credit per image; not run or endorsed by Google.
+
+## Video
+
+- [Google Flow](https://www.reviewramble.com/tools/google-flow) (4.5/5): Google's AI video studio: Omni Flash 1.2 and Veo 3.1 Lite clips with sound, Nano Banana images and an agent, from 50 free credits a day.
+- [HeyGen](https://www.reviewramble.com/tools/heygen) (4.5/5): AI avatar video maker: realistic talking presenters, digital twins from a short recording, translation and a video agent.
+- [Kling AI](https://www.reviewramble.com/tools/kling) (4.5/5): Kuaishou's AI video app, now on Kling 4.0 with 30-second clips, up to 10 keyframes and audio with lip-sync.
+- [Descript](https://www.reviewramble.com/tools/descript) (4.4/5): Edit video and podcasts by editing the transcript, with Underlord, an AI co-editor that makes cuts, clips and fixes for you.
+- [CapCut](https://www.reviewramble.com/tools/capcut) (4.3/5): CapCut is free, with Pro at $19.99 a month in the US: ByteDance's video editor for phone, desktop and web, with auto-captions and AI video.
+- [Runway](https://www.reviewramble.com/tools/runway) (4.3/5): Professional AI video studio with its own Gen-4.5 and Aleph editing models plus third-party models like Kling and Seedance.
+- [Synthesia](https://www.reviewramble.com/tools/synthesia) (4.3/5): Enterprise AI video platform for training and internal comms, with AI presenters, dubbing, interactive avatars and surveys.
+- [Clueso](https://www.reviewramble.com/tools/clueso) (4.2/5): Turns a screen recording, deck or prompt into a narrated product video and help article, with an agent that plans and edits with you.
+- [Screen Studio](https://www.reviewramble.com/tools/screen-studio) (4.2/5): Mac screen recorder that adds smooth zooms, a steady cursor and captions by itself; $9 a month billed yearly, with no Windows version.
+- [Vertov](https://www.reviewramble.com/tools/vertov) (4.2/5): Screen recorder priced per team instead of per person, with transcript editing and recordings that AI agents can read
+- [Hailuo AI](https://www.reviewramble.com/tools/hailuo) (4.1/5): MiniMax's AI video app, now on the H3 model with 15-second 2K clips and native stereo sound.
+- [ScreenPal](https://www.reviewramble.com/tools/screenpal) (4.1/5): Low-cost screen recorder with a real video editor, formerly Screencast-O-Matic; free up to 15 minutes a recording with no watermark.
+- [Supercut](https://www.reviewramble.com/tools/supercut) (4.1/5): Mac and Windows screen recorder that cuts your filler words and silences in one click and hands you a share link when you stop.
+- [Camtasia](https://www.reviewramble.com/tools/camtasia) (4.0/5): Screen recorder and video editor for lessons and how-to videos on Windows and Mac; videos without a watermark start at $179.88 a year.
+- [Luma (formerly Dream Machine)](https://www.reviewramble.com/tools/luma-dream-machine) (4.0/5): Luma's video app and creative agents, built on Ray3.2 with HDR and EXR export, plus Veo and Kling in one credit pool.
+- [LyricViz](https://www.reviewramble.com/tools/lyricviz) (4.0/5): A free, no-signup browser tool that syncs lyrics to a song and exports a 720p audio-reactive video; 1080p and 4K cost extra.
+- [OpusClip](https://www.reviewramble.com/tools/opusclip) (4.0/5): Turns long videos and podcasts into short vertical clips automatically, with captions, reframing and virality scores.
+- [Tella](https://www.reviewramble.com/tools/tella) (4.0/5): Screen and camera recorder that makes demos look edited, on Mac, Windows and in the browser; from $16 a month billed yearly.
+- [VEED](https://www.reviewramble.com/tools/veed) (4.0/5): Browser video editor with automatic subtitles, translation, AI voices and avatars, priced per seat with yearly AI credits.
+- [YapCam](https://www.reviewramble.com/tools/yapcam) (4.0/5): Teleprompter camera that scrolls as you speak, with speech recognition on your device and scripts sent from Claude
+- [Artlist](https://www.reviewramble.com/tools/artlist) (3.9/5): The stock music company's AI side: one credit balance for 100+ image, video, voice and music models, plus Studio for directing shots.
+- [Dreamina](https://www.reviewramble.com/tools/dreamina) (3.9/5): ByteDance's image and video generator, CapCut's sister app, with Seedance and Seedream models and 120 free credits a day in the US.
+- [Google Vids](https://www.reviewramble.com/tools/google-vids) (3.9/5): Google's browser video editor for work explainers, with AI avatars, Veo and Omni clips, and a free tier for any Google account.
+- [Mochine](https://www.reviewramble.com/tools/mochine) (3.9/5): Wistia's chat-driven editor that turns talking-head footage into branded clips with captions and motion graphics.
+- [Sekans](https://www.reviewramble.com/tools/sekans) (3.9/5): Free Windows editor that cuts silences and repeats, finds clips in long streams and keeps your footage on your own PC
+- [Tavus](https://www.reviewramble.com/tools/tavus) (3.9/5): API for real-time AI video humans that see, listen and talk back, plus PALs, a consumer AI companion app.
+- [VlogMe](https://www.reviewramble.com/tools/vlogme) (3.9/5): Plans a short video with you in a free chat, then renders it with voice and music on models such as Veo 3.1, Kling and Seedance.
+- [Akool](https://www.reviewramble.com/tools/akool) (3.8/5): An AI video suite for talking avatars, face and video translation, and text or image to video, billed by credits, not a flat seat price.
+- [Burncaps](https://www.reviewramble.com/tools/burncaps) (3.8/5): Cuts long talks and podcasts into captioned vertical clips inside your browser, and keeps the video file on your device.
+- [Editroom](https://www.reviewramble.com/tools/editroom) (3.8/5): Free, open-source Mac video editor where you type the edit you want and Claude, ChatGPT or Apple's on-device model makes the cut.
+- [Filmora](https://www.reviewramble.com/tools/filmora) (3.8/5): Beginner-friendly video editor for Windows, Mac and phones; $49.99 a year, or $79.99 once for the current version.
+- [Higgsfield AI](https://www.reviewramble.com/tools/higgsfield) (3.8/5): Creator studio that resells Kling, Seedance, Wan, Nano Banana and 20-odd other models on credits, plus its own camera and character tools.
+- [invideo AI](https://www.reviewramble.com/tools/invideo) (3.8/5): Prompt-to-video agent that writes, voices and edits whole videos, with Seedance and Nano Banana built in and a timeline editor.
+- [Loom](https://www.reviewramble.com/tools/loom) (3.8/5): Atlassian's screen and camera recorder that gives you a share link when you stop; free up to 25 videos of 5 minutes each.
+- [Streamlabs](https://www.reviewramble.com/tools/streamlabs) (3.8/5): Live-streaming app with alerts and designs ready to go; the basics are free, and Ultra costs $27 a month or $189 a year.
+- [varg](https://www.reviewramble.com/tools/varg) (3.8/5): A video agent you brief in its app or from Claude and ChatGPT: it plans the shots, picks the models and prices each step.
+- [Voyager](https://www.reviewramble.com/tools/voyager) (3.8/5): A desktop app where an AI agent works inside Blender, Premiere Pro and Resolve, with paid AI models on one credit balance.
+- [ZapMatte](https://www.reviewramble.com/tools/zapmatte) (3.8/5): Removes green and blue screens from video in the browser and hands back ProRes 4444, transparent WebM, an alpha matte and MP4.
+- [AI Short Drama Maker](https://www.reviewramble.com/tools/ai-short-drama-maker) (3.7/5): Takes one idea from script to finished vertical episode, with every shot redone and paid for separately
+- [Captions](https://www.reviewramble.com/tools/captions) (3.7/5): Phone-first video editor from Mirage that captions, cuts and dubs talking-head clips, with AI actors, on a credit meter.
+- [Engrama](https://www.reviewramble.com/tools/engrama) (3.7/5): Browser video editor where an AI director cuts your footage and leaves every edit on a timeline you can change by hand
+- [Epivoke](https://www.reviewramble.com/tools/epivoke) (3.7/5): Turns a topic or a finished script into an 8 to 60 minute narrated documentary for YouTube, with a cost shown before you render.
+- [Hypernatural](https://www.reviewramble.com/tools/hypernatural) (3.7/5): Free Mac app where Claude or Codex cuts, captions and titles your footage locally, with AI generations billed per call at cost plus 10%.
+- [Kino](https://www.reviewramble.com/tools/kino-ai) (3.7/5): A desktop video editor, footage library and review tool that Claude Code, Codex and Cursor can drive through a local MCP server.
+- [Lumen5](https://www.reviewramble.com/tools/lumen5) (3.7/5): Turns blog posts, articles and PDFs into short branded videos with an AI script, stock visuals and voiceover.
+- [NeonClipping](https://www.reviewramble.com/tools/neonclipping) (3.7/5): Free, open-source clipper that runs on your PC and turns YouTube, Twitch and Kick streams into captioned 9:16 clips with a title and hook.
+- [Object Remover](https://www.reviewramble.com/tools/object-remover) (3.7/5): Marks a person, object or watermark in a video or photo and removes it, tracking it across frames; 10 free credits, then from $3.
+- [Pika](https://www.reviewramble.com/tools/pika) (3.7/5): A video studio and API that resells Seedance, Kling and Veo alongside its own Pika 2.5, on one credit balance.
+- [Remove Background From Video](https://www.reviewramble.com/tools/remove-background-from-video) (3.7/5): Cuts people, pets and products out of short clips: free for green screens in your browser, from $4.90 for AI
+- [Shot Upscaler](https://www.reviewramble.com/tools/shot-upscaler) (3.7/5): Free video upscaling on your own graphics card in the browser, with paid cloud models for 4K, 60 fps and old-footage restoration.
+- [Aisma](https://www.reviewramble.com/tools/aisma) (3.6/5): Edits a short clip you already shot from a plain-language request, keeping its framing and sound; billed per second in credits.
+- [Anime Studio](https://www.reviewramble.com/tools/anime-studio) (3.6/5): Browser studio that turns a story into a voiced, subtitled anime episode, with the same characters in every shot
+- [Arcads](https://www.reviewramble.com/tools/arcads) (3.6/5): Makes UGC-style video ads with AI actors from a script, priced in credits that buy about ten two-minute videos on the entry plan.
+- [D-ID](https://www.reviewramble.com/tools/d-id) (3.6/5): Talking-photo and AI avatar videos from a script, plus live avatar agents, at a low entry price with tight minute limits.
+- [Faceless.so](https://www.reviewramble.com/tools/faceless-so) (3.6/5): Makes narrated videos in a niche you choose, with nobody on camera, and posts them to 7 social platforms on a schedule
+- [FacelessReels.me](https://www.reviewramble.com/tools/facelessreels-me) (3.6/5): Turns an idea or script into a narrated vertical story video, and lets you fix each scene before you pay for it
+- [FilmLune](https://www.reviewramble.com/tools/filmlune) (3.6/5): One credit balance for about twenty image and video models, a planning agent for ads, and unusually plain privacy terms.
+- [Flipick AI Video Platform](https://www.reviewramble.com/tools/flipick) (3.6/5): Enterprise video studio that scripts and renders a film, then sends each viewer a personalised cut and tracks who watched.
+- [freebeat](https://www.reviewramble.com/tools/freebeat) (3.6/5): Turns a song into an AI music video or lyric video, and now names a track from a hum or a link; the rights to the music stay your problem.
+- [GoFaceless](https://www.reviewramble.com/tools/gofaceless) (3.6/5): Turns a topic into a finished short video with script, voiceover and captions, without filming anything.
+- [Imagera](https://www.reviewramble.com/tools/imagera) (3.6/5): Toronto studio with 830+ image, video, voice and chat models on one credit balance, plus its own long-film and character tools.
+- [LiveGen](https://www.reviewramble.com/tools/livegen) (3.6/5): Lets Twitch and Kick viewers turn your webcam into an AI character, outfit or scene for a set time, billed by the second.
+- [Pixo](https://www.reviewramble.com/tools/pixo) (3.6/5): Agent-run AI video studio whose MV Director turns an uploaded song into a storyboarded, lip-synced music video.
+- [PopNow](https://www.reviewramble.com/tools/popnow) (3.6/5): Pay-per-run studio for Kling, Seedance, Nano Banana, Suno and hundreds more models, with prices shown first and credits back on failures.
+- [RevaultAI](https://www.reviewramble.com/tools/revaultai) (3.6/5): Plans an AI film shot by shot for free, then generates on Kling, Veo, Seedance, Wan or MiniMax from one pay-as-you-go credit balance.
+- [Storyship](https://www.reviewramble.com/tools/storyship) (3.6/5): An AI agent clicks through your web app, records it and returns a narrated, captioned demo video you can edit line by line.
+- [Tourly](https://www.reviewramble.com/tools/tourly) (3.6/5): Turns listing photos into a short property video with AI camera moves, checking each clip against the photo so the house is not changed.
+- [VideoPromptMaker](https://www.reviewramble.com/tools/videopromptmaker) (3.6/5): Free browser tool that turns an idea into a shot list with ready-to-paste prompts for Kling, Veo, Runway and others
+- [Vidnoz AI](https://www.reviewramble.com/tools/vidnoz) (3.6/5): Talking-avatar video maker with a free daily allowance, 1,800+ stock presenters, voice cloning and video translation.
+- [VidoGrid](https://www.reviewramble.com/tools/vidogrid) (3.6/5): One credit balance for Veo, Kling, Grok and other video and image models, plus a running sheet of every release and price change.
+- [Vidyard](https://www.reviewramble.com/tools/vidyard) (3.6/5): Video messages for sales teams: record or generate a clip, email it and see who watched. Free for 5 recordings a month, then $59 a seat.
+- [WonderReel](https://www.reviewramble.com/tools/wonderreel) (3.6/5): Pay-once studio for AI images, video, music and talking avatars that runs on your own API key and can be driven from Claude.
+- [Cicadas.ai](https://www.reviewramble.com/tools/cicadas) (3.5/5): Video studio that turns a short script into an ad with a talking AI presenter, and shows the price before each step
+- [Cliptalk](https://www.reviewramble.com/tools/cliptalk) (3.5/5): Makes finished TikTok, Reels and YouTube videos from a sentence, and works from inside Claude or ChatGPT as well.
+- [Ella by Novella](https://www.reviewramble.com/tools/ella-by-novella) (3.5/5): One credit balance for Veo, Kling, Runway and other video models, with a free editor, in a browser sidebar or on the web.
+- [HeadBop](https://www.reviewramble.com/tools/headbopper) (3.5/5): Makes a cartoon or photo cut-out nod to your song in the browser, free and without a watermark or an account
+- [idea.ai](https://www.reviewramble.com/tools/idea-ai) (3.5/5): Creative Fabrica's studio for video, image, audio and 3D from other companies' models, on coins, with a trial that bills $59.88 a year.
+- [Longformly](https://www.reviewramble.com/tools/longformly) (3.5/5): Turns a pasted script or a topic into a narrated 16:9 YouTube film of up to 60 minutes, priced per video with no subscription needed.
+- [Melodious](https://www.reviewramble.com/tools/melodious) (3.5/5): Upload a finished song and an AI director storyboards it shot by shot, then renders the music video, from $50 a month.
+- [Narva](https://www.reviewramble.com/tools/narva) (3.5/5): Turns a topic, script or voiceover into a narrated YouTube video of up to 60 minutes, at about $1.55 a minute on the first plan.
+- [OddlySatisfying.ai](https://www.reviewramble.com/tools/oddlysatisfying-ai) (3.5/5): Pick a material and an action, and get a short ASMR-style clip of soap slicing or ice crushing, with sound, made by Google's Gemini Omni.
+- [Ombak](https://www.reviewramble.com/tools/ombak) (3.5/5): Seedance, Kling and MiniMax video plus GPT Image pictures on credits that never expire, starting from shared prompts.
+- [Talking Pet App](https://www.reviewramble.com/tools/talking-pet-app) (3.5/5): Upload a photo of your dog or cat, type or record what it says, and get a lip-synced talking pet video from $4.99, no subscription.
+- [VidNeat](https://www.reviewramble.com/tools/vidneat) (3.5/5): Trims, captions and cuts backgrounds from short videos on your own computer, at $4.99 for 60 minutes of editing
+- [ahaMV](https://www.reviewramble.com/tools/ahamv) (3.4/5): Turns a song, lyrics or a story into an anime music video for a flat 110 credits, about $2.20 on the $20 monthly plan
+- [AnimatePilot](https://www.reviewramble.com/tools/animatepilot) (3.4/5): Turns a logo into a short looping intro in your browser with 18 presets, or animates a photo with AI video models on credits.
+- [CastTake](https://www.reviewramble.com/tools/casttake) (3.4/5): Trend templates remade from one photo, plus a credit studio for MiniMax, Seedance, Veo and Kling video and product-photo ads.
+- [ClickPop](https://www.reviewramble.com/tools/clickpop) (3.4/5): Plans and films short videos around an invented character that keeps the same face from one clip to the next
+- [FacelessReels](https://www.reviewramble.com/tools/facelessreels) (3.4/5): Writes, narrates and posts 30 to 90 second faceless videos to YouTube, with a free weekly list of new channels on the rise.
+- [LiveSwap](https://www.reviewramble.com/tools/liveswap) (3.4/5): Live webcam face swap, restyle and try-on in the browser or a desktop virtual camera, billed by the second on two cloud models.
+- [Movie Maker Studio](https://www.reviewramble.com/tools/movie-maker-studio) (3.4/5): Writes, films and edits a whole AI movie from your description; the app is free, and clips cost from about $3.33 a minute in credits
+- [OiiOii](https://www.reviewramble.com/tools/oiioii) (3.4/5): A team of AI agents that scripts, designs, storyboards and animates a short cartoon from one idea, paid for in credits that run out fast.
+- [TeaserKit](https://www.reviewramble.com/tools/teaserkit) (3.4/5): Pay-once kit that has your own AI coding agent direct a launch video from your website link, plus a Studio app that needs no terminal.
+- [TextRemover.video](https://www.reviewramble.com/tools/textremover-video) (3.4/5): Erases burned-in subtitles, captions and on-screen text from short MP4 and MOV clips by repainting the picture behind them.
+- [Video Extend](https://www.reviewramble.com/tools/video-extend) (3.4/5): Upload a clip and pick one of nine third-party models to add more seconds to the end, with a 7-day refund on unused credits.
+- [ZSky AI](https://www.reviewramble.com/tools/zsky-ai) (3.4/5): Free image and short video generator you can call from ChatGPT, Claude or Claude Code; free clips are watermarked and public.
+- [AI Pop Video](https://www.reviewramble.com/tools/aipopvideo) (3.3/5): Turns one photo into a short AI dance or effects clip for TikTok, Reels and Shorts, paid by the second through credits.
+- [Aicliply](https://www.reviewramble.com/tools/aicliply) (3.3/5): A clipping tool for paid Whop, Content Rewards and Vyro campaigns that reads the brief and cuts 9:16 clips to its rules.
+- [AnyPose](https://www.reviewramble.com/tools/anypose) (3.3/5): Swaps the outfit, person, product or background in a video while keeping the original movement, from $8.99 a pack
+- [BeatMV](https://www.reviewramble.com/tools/beatmv) (3.3/5): Upload a song and it storyboards, cuts to the beat and renders a music video; a separate tool makes a photo of your pet dance.
+- [Everygen AI Studio](https://www.reviewramble.com/tools/everygen-ai-studio) (3.3/5): Sixteen free or part-free video, audio and photo tools and a Claude connector, but the yearly plans are poor value.
+- [FaceHide](https://www.reviewramble.com/tools/facehide) (3.3/5): Finds and covers the faces in clips of up to three minutes, for about $1 or less each, once you upload the video to its servers.
+- [FacelessSeries](https://www.reviewramble.com/tools/facelessseries) (3.3/5): Narrated faceless videos made as recurring series, with a saved cast and voice, scene-by-scene editing and SRT subtitles.
+- [GenKite](https://www.reviewramble.com/tools/genkite) (3.3/5): Paste a product link and it films a 15 to 60 second ad from your own product photos, on Veo, Kling or Seedance, from $2.99 a month.
+- [Go Viral Kit](https://www.reviewramble.com/tools/go-viral-kit) (3.3/5): A one-off download that turns your own Claude or ChatGPT plan into a maker of narrated videos with nobody on camera
+- [MakeFacelessVideo](https://www.reviewramble.com/tools/makefacelessvideo) (3.3/5): Turns a topic into a narrated video with captions, then posts a new episode to your channels on a schedule
+- [Migoo](https://www.reviewramble.com/tools/migoo) (3.3/5): An AI video agent for sellers: a product link or brief becomes listing videos, creator-style ads, brand films or short dramas.
+- [ReelBoop](https://www.reviewramble.com/tools/reelboop) (3.3/5): Pick a trending dance, duet or outfit-change template, add one to three photos, and it renders your version on hosted video models.
+- [rikoko](https://www.reviewramble.com/tools/rikoko) (3.3/5): Copies the shots and pacing of a video you like and rebuilds it with your product or character
+- [shortshort](https://www.reviewramble.com/tools/shortshort) (3.3/5): Cuts podcasts and talks into vertical shorts that end on a full sentence, at a fraction of OpusClip's per-minute price.
+- [AIInfluencerClips](https://www.reviewramble.com/tools/aiinfluencerclips) (3.2/5): An AI studio for short vertical videos with a consistent virtual creator: copy a trending motion, keep the same face, export with captions.
+- [Creatide AI](https://www.reviewramble.com/tools/creatide) (3.2/5): Puts more than 20 outside video and image models, plus music and 3D, in one browser workspace paid with credits
+- [Imagivid](https://www.reviewramble.com/tools/imagivid) (3.2/5): Turns one photo into a 5 or 10-second clip with ambient sound on MiniMax Hailuo, Veo 3.1 or Kling, sold by the credit.
+- [Kino Director](https://www.reviewramble.com/tools/kino-director) (3.2/5): Turns a story or script into a film of up to 3 minutes, scene by scene, with the same cast throughout; credits from $12 a month.
+- [NENE Video](https://www.reviewramble.com/tools/nene-video) (3.2/5): Has an AI write short animated promos as code, so words and numbers stay exact, with one-time credit packs from $9.90.
+- [Opus 5.5 Video](https://www.reviewramble.com/tools/opus-5-5-video) (3.2/5): An independent site that has Claude Opus 5.5 write animated ads and explainers as code, then renders the MP4 in your browser.
+- [TrendSwap](https://www.reviewramble.com/tools/trendswap) (3.2/5): Pick one of 64 meme or dance templates, add one or two photos, and Seedance 2.5 renders you into the clip, with an MCP server for agents.
+- [AI Product Video](https://www.reviewramble.com/tools/ai-product-video) (3.1/5): Turns one product photo into an 8-second showcase clip from nine shot templates, with a side-by-side check against the original.
+- [Cutroom](https://www.reviewramble.com/tools/cutroom) (3.1/5): Edits your footage from typed instructions, and shows you the list of cuts before it renders anything
+- [MakeTrend AI](https://www.reviewramble.com/tools/maketrend-ai) (3.1/5): Puts you, your friends or your pet into 75 viral TikTok trend videos, moves and song included, from one to three photos.
+- [Pixelrope](https://www.reviewramble.com/tools/pixelrope) (3.1/5): One credit balance for 18 image and video models, including Kling 4, Seedance 2.5 and Nano Banana Pro, at about twice their list price.
+- [Remove Watermark from Video](https://www.reviewramble.com/tools/remove-watermark-from-video) (3.1/5): Paints corner logos and watermarks out of clips you own, per second, for several times what its back-end supplier charges.
+- [Stivio](https://www.reviewramble.com/tools/stivio) (3.1/5): Animates one photo into a 3 to 30 second HD clip on Kling, Seedance, Wan or MiniMax, paid with credits that never expire.
+- [TextToVideo](https://www.reviewramble.com/tools/text-to-video) (3.1/5): Credit-based reseller of 30+ other companies' video models, from Veo and Sora to Seedance and Kling, with no model of its own.
+- [VidGoat](https://www.reviewramble.com/tools/vidgoat) (3.1/5): A browser studio reselling Seedance, Kling, Veo, Wan and 20 more video models from one paid balance, with refunds on failed jobs.
+- [AI Genjutsu](https://www.reviewramble.com/tools/ai-genjutsu) (3.0/5): 41 ready-made photo-to-video templates on Kling 2.6 and Seedance 2.0: no prompt, pay per clip, strict consent rules for faces.
+- [AI Video Expander](https://www.reviewramble.com/tools/ai-video-expander) (3.0/5): Paints new scenery around a clip to turn portrait into widescreen, or the reverse. $4.99 covers 10 seconds at 720p.
+- [AIV](https://www.reviewramble.com/tools/aiv) (3.0/5): A browser studio that resells Veo 3.1, Seedance 2.5, Kling 4.0, Wan and 11 more video models from one credit balance.
+- [Buble](https://www.reviewramble.com/tools/buble) (3.0/5): A credit-based studio that resells 20 video models, from Kling and Veo to Seedance and Hailuo, behind one prompt box.
+- [Ideoy](https://www.reviewramble.com/tools/ideoy) (3.0/5): Pay-per-video meme remakes: upload one adult selfie, pick a weekly template and get a 9:16 clip in a minute or two.
+- [Lumscape](https://www.reviewramble.com/tools/lumscape) (3.0/5): Ten image and video models, MAGI-2 among them, on one credit balance, with a chat-driven canvas; cheap launch rates, thin privacy policy.
+- [magi2 (magi-2-ai.me)](https://www.reviewramble.com/tools/magi-2-ai-me) (3.0/5): Unofficial MAGI-2 front end: two free 5-second 1080p clips with sound per tool per day, no account, nothing on sale yet.
+- [Remove Text From Video](https://www.reviewramble.com/tools/remove-text-from-video) (3.0/5): Erases burned-in captions and on-screen text from clips up to three minutes, with the credit cost shown before you pay.
+- [Shimio](https://www.reviewramble.com/tools/shimio) (3.0/5): Puts a photo of you, a pet or a character into any dance clip using ByteDance's Seedance, with 30-day deletion and no training.
+- [Vidnix](https://www.reviewramble.com/tools/vidnix) (3.0/5): Web and iPhone app that animates a still photo from a motion prompt on resold models like Kling, Seedance and Veo, with muddled terms.
+- [ViralRemake](https://www.reviewramble.com/tools/viralremake) (3.0/5): Puts you, a friend or your pet into one of 37 meme and dance video templates from one photo per role, paid per clip with no subscription.
+- [Zombie Trend](https://www.reviewramble.com/tools/zombie-trend) (3.0/5): Two photos in, a 15-second zombie love story out: one of you turns, the other lowers the gun. $4.99 a video, no company named.
+- [Animate Picture](https://www.reviewramble.com/tools/animate-picture) (2.9/5): Turns one photo into a silent five-second MP4 on Runway or Kling 2.6, from about 21 cents a clip, sold by an unnamed operator.
+- [Avatiko](https://www.reviewramble.com/tools/avatiko) (2.9/5): Design an AI influencer once, then paste a TikTok link and get the same video with your character in place of the original person.
+- [Bad Times AI](https://www.reviewramble.com/tools/bad-times-ai) (2.9/5): Turns one photo of you or your pet into the viral BAD TIMES argument video, 10 to 30 seconds with the song.
+- [MakeRapVideo](https://www.reviewramble.com/tools/makerapvideo) (2.9/5): Two portraits and a topic become a 9 or 15 second AI rap duo video with lyrics, beat and lip sync, from $3.99.
+- [SuperVids](https://www.reviewramble.com/tools/supervids) (2.9/5): One credit balance for other companies' video, image, music and voice models, plus story and editing studios still being finished.
+- [AIMIX Studio](https://www.reviewramble.com/tools/aimix) (2.8/5): Desktop editor that slices long recordings into vertical shorts and batch-builds ad variants; no published prices or privacy policy.
+- [Genlio AI](https://www.reviewramble.com/tools/genlio-ai) (2.8/5): Turns one photo or a prompt into a 5 to 15 second clip on MiniMax, Veo and Grok models, with a doll animation page among its effects.
+- [LiveFaceSwapAI](https://www.reviewramble.com/tools/livefaceswapai) (2.8/5): Cheap per-second live face swap in the browser on XMAX models, from a site two days old whose call extension is not in the Chrome store yet.
+- [Wan4Video](https://www.reviewramble.com/tools/wan4video) (2.8/5): Unofficial studio for Alibaba's Wan 3.0, 2.6 and 2.5, billed per second, with 50 free credits and refunds on failed renders.
+- [DeskConcert AI](https://www.reviewramble.com/tools/deskconcert) (2.7/5): Puts one to three portraits into the viral office-desk concert meme as a 9 or 15 second vertical clip, from $9.99 in credits.
+- [PawMambo](https://www.reviewramble.com/tools/pawmambo) (2.7/5): Makes your dog dance from one photo and a reference clip, using Kling 2.6 Motion Control through Kie AI at about three times Kie's price.
+- [Bulin 47 AI](https://www.reviewramble.com/tools/bulin-47-ai) (2.6/5): Upload one photo and it puts you, a friend or your pet in Bulin 47's place in the viral October 2026 street freestyle.
+- [EveryGen AI](https://www.reviewramble.com/tools/everygen-ai) (2.6/5): A one-person video reseller with 49 model variants, from Seedance 2.5 to Kling 4, and files that delete themselves after 24 hours.
+- [Happy Wan](https://www.reviewramble.com/tools/happy-wan) (2.6/5): A browser front end for the Wan 3.0 video model: a prompt or up to three images become a 5 to 30 second clip.
+- [Live FaceSwap](https://www.reviewramble.com/tools/live-face-swap) (2.6/5): Browser webcam face swap from $15 a month that warns you its AI supplier may use your face in its marketing.
+- [magi-2.si (Magi 2)](https://www.reviewramble.com/tools/magi-2-si) (2.5/5): An unofficial reseller site for Sand AI's MAGI-2 video model, plus Seedance, Kling and Veo, from an operator it does not name.
+- [RapVideoGo](https://www.reviewramble.com/tools/rapvideogo) (2.5/5): Turns one to three photos and editable lyrics into a 4 to 15 second AI rap clip, built on ByteDance's Seedance 2.0 Fast.
+- [FlexAura AI Video](https://www.reviewramble.com/tools/flexaura-ai-video) (2.4/5): One-template site that recasts a portrait into a 5-second, five-cut monochrome clip for the Flex Aura trend.
+- [Flow AI Video](https://www.reviewramble.com/tools/flowai-video) (2.4/5): Veo 3.1, Kling 4.0 and Seedance 2.5 on one credit balance, at two to fourteen times the makers' prices, from an unnamed operator.
+- [JenVid](https://www.reviewramble.com/tools/jenvid) (2.4/5): A crypto-only reseller of 32 image and video models behind one studio and API, at low prices from an operator it never names.
+- [Zombie Couple Video](https://www.reviewramble.com/tools/zombie-couple-video) (2.3/5): A couple photo becomes a 9-second zombie reunion clip with a soundtrack, but the uploads sit on permanent public links.
+- [Flick (flick.homes)](https://www.reviewramble.com/tools/flick-homes) (1.6/5): An unofficial copy of the Flick AI filmmaking site that sells its own subscriptions, run by people who give no name.
+
+## Audio & voice
+
+- [ElevenLabs](https://www.reviewramble.com/tools/elevenlabs) (4.6/5): AI voice platform for text to speech, voice cloning, dubbing, transcription and phone agents, led by its Eleven v4 model.
+- [Retell AI](https://www.reviewramble.com/tools/retell-ai) (4.4/5): Build AI phone agents that answer and make calls, priced per minute with no platform fee and a free BAA.
+- [Sandbook](https://www.reviewramble.com/tools/sandbook) (4.4/5): Free app that reads books, PDFs and web pages aloud on iPhone, iPad and Mac, offline, with no account, ads or subscription
+- [Wispr Flow](https://www.reviewramble.com/tools/wispr-flow) (4.4/5): Voice dictation that works in any app, cleaning up filler words and formatting what you say as you speak.
+- [Auphonic](https://www.reviewramble.com/tools/auphonic) (4.3/5): Upload a podcast or video and get it back levelled, denoised, cut and set to the right loudness; 2 free hours a month.
+- [Suno](https://www.reviewramble.com/tools/suno) (4.3/5): Makes full songs with vocals from a text prompt, now on v6 models trained on licensed catalogues, with monthly download caps.
+- [Vapi](https://www.reviewramble.com/tools/vapi) (4.3/5): Developer platform for voice agents: plug in any speech, model and voice provider, pay $0.05 a minute on top.
+- [Whisper Notes](https://www.reviewramble.com/tools/whisper-notes) (4.3/5): Offline transcription and voice typing for iPhone, iPad and Mac, sold once: $7.99 on the App Store, $14 for the direct Mac app.
+- [Adobe Podcast](https://www.reviewramble.com/tools/adobe-podcast) (4.2/5): Adobe's free browser software that makes voice recordings sound studio-quality in one click; Premium comes with Adobe Express at $9.99.
+- [Google Flow Music](https://www.reviewramble.com/tools/google-flow-music) (4.2/5): Google's song studio, once ProducerAI: hum a melody or describe a song, then edit it section by section on Lyria 4.
+- [LALAL.AI](https://www.reviewramble.com/tools/lalal-ai) (4.2/5): Splits songs into vocals, drums, bass, guitars and more, and cleans noise and echo from voice recordings.
+- [Moises](https://www.reviewramble.com/tools/moises) (4.1/5): Practice app for musicians that splits songs into stems, finds chords and slows tracks down, and promises not to train on uploads.
+- [Speechify](https://www.reviewramble.com/tools/speechify) (4.1/5): Reads any text aloud in natural voices, with AI summaries, voice typing and AI podcasts added on top.
+- [TurboScribe](https://www.reviewramble.com/tools/turboscribe) (4.1/5): Whisper-based transcription with a genuinely unlimited $10-a-month plan, a strict no-refund policy and little for company compliance teams.
+- [Pepys Transcribe](https://www.reviewramble.com/tools/pepys) (4.0/5): Pay-as-you-go transcription from a link or a file up to 25 GB, in 99 languages, with credits that never expire
+- [SpeechZap](https://www.reviewramble.com/tools/speechzap) (3.9/5): Record, transcribe and reshape a voice note into one of 20 formats in the browser, with no account and nothing sent to a server.
+- [AutoDub](https://www.reviewramble.com/tools/autodub) (3.8/5): Free browser extension that reads a translated voice track over foreign-language YouTube videos, with subtitles in both languages.
+- [DubTwin](https://www.reviewramble.com/tools/dubtwin) (3.8/5): Dubs a video into 11 languages in each speaker's own voice and keeps the music underneath
+- [InnoCaption Live](https://www.reviewramble.com/tools/innocaption-live) (3.8/5): Free phone app that captions people talking in the same room, with 10 cloud hours a month and a browser link to share the captions.
+- [LyricCut](https://www.reviewramble.com/tools/lyriccut) (3.8/5): Click a line of lyrics to cut that piece of a song, free in your browser with no upload; AI transcription costs credits
+- [MP3 to MIDI Online](https://www.reviewramble.com/tools/mp3-to-midi-online) (3.8/5): Turns a recording into MIDI notes you can check on a piano roll, with 3 free downloads a week and no account.
+- [Murf AI](https://www.reviewramble.com/tools/murf-ai) (3.8/5): Voiceover studio that turns scripts into narration for training videos, slides and ads, plus a cheap text-to-speech API for voice agents.
+- [Music by DSK](https://www.reviewramble.com/tools/music-by-dsk) (3.8/5): Free plugin that writes instrumental loops and tracks from a prompt on your own computer, locked to your DAW's tempo.
+- [Narakeet](https://www.reviewramble.com/tools/narakeet) (3.8/5): Pay-as-you-go text-to-speech and narrated video from slides or scripts, with credits that never expire.
+- [Rev](https://www.reviewramble.com/tools/rev) (3.8/5): Transcription service that sells both AI minutes and human transcripts at $1.99 a minute, now aimed at lawyers and investigators.
+- [Take Dictation](https://www.reviewramble.com/tools/take-dictation) (3.8/5): English dictation that stays on your Apple silicon Mac, tidied by fixed rules with no chatbot in the loop, and sold once with no account.
+- [WavBloom](https://www.reviewramble.com/tools/wavbloom) (3.8/5): Free mastering in your browser that sets tone and loudness for a finished song without uploading the file
+- [ClipScript](https://www.reviewramble.com/tools/clipscript) (3.7/5): Turns short public videos and your own recordings into text and subtitle files, with 30 free minutes a day and no account
+- [Fish Audio](https://www.reviewramble.com/tools/fish-audio) (3.7/5): Text to speech and voice cloning at a fraction of ElevenLabs' API price, with terms that let it train on what you upload.
+- [Glaido](https://www.reviewramble.com/tools/glaido) (3.7/5): Hold a key, talk, and tidied text lands in any app, with a published free cap and a Linux build most rivals lack.
+- [RocketScribe](https://www.reviewramble.com/tools/rocketscribe) (3.7/5): Transcribes audio and video in 90+ languages, with three free files a day and an unlimited plan at $10 a month billed yearly
+- [subtique](https://www.reviewramble.com/tools/subtique) (3.7/5): Free browser tools for subtitles, transcripts and voiceovers that keep your video on your own computer
+- [Sum](https://www.reviewramble.com/tools/sum-transcribe) (3.7/5): Upload interviews and meetings for transcripts with speaker labels, subtitles and AI summaries; 100 hours a month for $9.99.
+- [VoceText](https://www.reviewramble.com/tools/vocetext) (3.7/5): Transcription that pulls the sound out of large videos in your browser, with a $5 one-week pass for one-off jobs
+- [Clean Voice](https://www.reviewramble.com/tools/clean-voice) (3.6/5): Browser noise remover for audio and video that strips traffic, wind, hum and hiss from speech, from $11 for 5 hours.
+- [FullCastBook](https://www.reviewramble.com/tools/fullcastbook) (3.6/5): Turns a manuscript into an audiobook with a separate AI voice for every speaking character, exported as M4B with chapters.
+- [Script2Voiceover](https://www.reviewramble.com/tools/script2voiceover) (3.6/5): Six free English voices that run in your browser with commercial rights, plus paid voices you can only use privately for now
+- [Sheet Music to MIDI](https://www.reviewramble.com/tools/sheet-music-to-midi) (3.6/5): Reads printed sheet music from a PDF or phone photo and returns MIDI and MusicXML you can play back and check, from $4.99 for 15 pages.
+- [SpeakerSplit](https://www.reviewramble.com/tools/speakersplit) (3.6/5): Turns one mixed recording into a separate, time-aligned track for each of 2 to 4 speakers, free to hear and from $9.99 to download
+- [Superscribe](https://www.reviewramble.com/tools/superscribe) (3.6/5): Writes up calls made on your own mobile number and files the notes in Pipedrive, for small sales teams in 25 countries
+- [Tapeleaf](https://www.reviewramble.com/tools/tapeleaf) (3.6/5): Turns voice recordings into text or subtitles with no sign-up: three free files a day of up to 30 minutes, then prepaid minutes
+- [The Video Translator](https://www.reviewramble.com/tools/the-video-translator) (3.6/5): Dubs a video into 23 languages while the picture stays on your computer; free tries are 30 seconds a day, without lip sync.
+- [Track2Master](https://www.reviewramble.com/tools/track2master) (3.6/5): Online mastering that plays three versions of your song at your mix's own loudness, so you judge tone rather than volume before paying.
+- [Aureon](https://www.reviewramble.com/tools/aureon) (3.5/5): Say everything on your mind and your Mac sorts it into notes, reminders and calendar events for you to approve.
+- [Cantoro](https://www.reviewramble.com/tools/cantoro) (3.5/5): Pay-per-song AI music: an idea, your lyrics or a name becomes two full songs, with a free 60-second preview and $4.99 to keep one.
+- [Melodvo](https://www.reviewramble.com/tools/melodvo) (3.5/5): Tell it who the song is for and a few memories, and it sings them back in minutes; first song free, then about 50 cents each
+- [Online Vocal Remover](https://www.reviewramble.com/tools/onlinevocalremover) (3.5/5): Splits a song's vocals from the instrumental free, no signup to preview both stems; batch exports and ZIP downloads need a paid plan.
+- [Pet Memorial Song](https://www.reviewramble.com/tools/pet-memorial-song) (3.5/5): Makes a short AI song and film about a dog or cat who has died, with two free 30-second previews and one payment from $19.90.
+- [Sotto ring](https://www.reviewramble.com/tools/sotto) (3.5/5): A $159 ring with one button and a mic that hears a whisper, then types it on your Mac or iPhone or hands it to your AI.
+- [Video Transcript](https://www.reviewramble.com/tools/video-transcript) (3.5/5): Paste a TikTok, Reel or YouTube link, or upload a file, and get an editable transcript with real timestamps and SRT or VTT captions.
+- [Voicemod](https://www.reviewramble.com/tools/voicemod) (3.5/5): Real-time voice changer and soundboard for Discord, games and streams, with AI voices trained on licensed recordings.
+- [Background Noise Remover](https://www.reviewramble.com/tools/background-noise-remover) (3.4/5): Cleans fans, hum, wind and traffic out of spoken audio and video in the browser, with a free 30-second preview and packs from $4.99.
+- [Crikk](https://www.reviewramble.com/tools/crikk) (3.4/5): Text to speech with 389 free voices, a $7 monthly plan and a $97 lifetime deal, built largely on Microsoft's Edge voices.
+- [Luvvoice](https://www.reviewramble.com/tools/luvvoice) (3.4/5): Cheap browser text to speech built largely on Microsoft and Google voices, with voice cloning that takes your word on consent.
+- [Remove Music From Video](https://www.reviewramble.com/tools/remove-music-from-video) (3.4/5): Strips background music from MP4, MOV or WebM clips and keeps the voices, uploading only the audio, from $4.99 for 80 minutes.
+- [SongReelAI](https://www.reviewramble.com/tools/songreelai) (3.4/5): Turns lyrics or a text prompt into a finished song, with vocals, mixing and a downloadable track in minutes.
+- [Timbrex](https://www.reviewramble.com/tools/timbrex) (3.4/5): Copies your voice from ten seconds of audio and sells the speech by the minute, with firm consent rules and no word on who runs it.
+- [TuneBPM](https://www.reviewramble.com/tools/tunebpm) (3.4/5): Free browser tools for tempo, key, speed, pitch and tuning. No AI and no uploads, and its stem splitter is really an EQ.
+- [Vocula](https://www.reviewramble.com/tools/vocula) (3.4/5): Turns one sentence into a finished recording with voices, sound effects and music, paid in one-time minute packs
+- [Voice AI for Canva](https://www.reviewramble.com/tools/voice-ai-canva) (3.4/5): A Canva app that reads your script in one of 1,800+ voices and drops the audio straight onto the design's timeline
+- [VoiceTestLab](https://www.reviewramble.com/tools/voicetestlab) (3.4/5): Free browser vocal range and pitch tests that never upload your voice, plus paid AI singing feedback and novelty voice clips.
+- [Vokeni](https://www.reviewramble.com/tools/vokeni) (3.4/5): Finds a song's tempo and key free in your browser, and sells vocal removal and audio-to-MIDI by the second
+- [AI Vocals Generator](https://www.reviewramble.com/tools/ai-vocals-generator) (3.3/5): Puts a sung or rapped AI vocal from Suno's model on your own beat for $4.99 a song, returned as its own track with the beat untouched.
+- [RapDuo](https://www.reviewramble.com/tools/rapduo) (3.3/5): Rap lyrics, Suno or Lyria songs and short photo music videos on one credit balance, with careful terms and a 14-day refund window.
+- [VocalRemoverApp](https://www.reviewramble.com/tools/vocalremoverapp) (3.3/5): Splits songs into vocals and instrumental, with a free 45-second preview that runs on your own computer and paid full-length HQ exports.
+- [Wishora](https://www.reviewramble.com/tools/wishora) (3.3/5): Turns a name, a memory and an inside joke into a gift song; hear 30 seconds free, then pay $39 once for the full track
+- [Aeterna](https://www.reviewramble.com/tools/aeterna) (3.2/5): Records your life stories as weekly voice notes, then lets invited family ask questions and hear answers in a clone of your voice.
+- [MelodySeek](https://www.reviewramble.com/tools/melodyseek) (3.2/5): Names the song in a TikTok, Reel or Short from a pasted link, for one to three cents a try
+- [RapBooth](https://www.reviewramble.com/tools/rapbooth) (3.2/5): Free AI rap lyrics, 70-credit Suno songs and a short video of your photo rapping them, sold in packs from $9.90 with no commercial promises.
+- [SpotScribe](https://www.reviewramble.com/tools/spotscribe) (3.2/5): Paste a podcast link and get a searchable transcript, a summary and timestamped quotes, from $6.99 a month
+- [VoiceType AI](https://www.reviewramble.com/tools/voicetype) (3.2/5): Hold a key in any Mac or Windows app and talk; it strips the ums and matches the tone to the app, all on its cloud servers.
+- [Song AI Studio](https://www.reviewramble.com/tools/song-ai-studio) (3.1/5): Browser song maker: one free song a day without an account, two versions per 60-credit run, plans from $11.90 a month.
+- [Audio AI Studio](https://www.reviewramble.com/tools/audio-ai-studio) (3.0/5): Voiceover, transcription, stem splitting and AI songs on one credit balance, from an operator that names neither itself nor its models.
+- [MOA](https://www.reviewramble.com/tools/moa) (3.0/5): A $260 pre-order patch that sits behind your ear and hears very quiet speech through your skin, for talking to AI.
+- [Musci](https://www.reviewramble.com/tools/musci) (3.0/5): A music studio that resells Suno, ElevenLabs, MiniMax and Udio models, with a free key and tempo finder that runs in your browser.
+- [ToneStave](https://www.reviewramble.com/tools/tonestave) (2.9/5): Splits a song into vocals, drums, bass and piano, free to hear in full once a day, from $1 to $9.99 a song to download.
+- [Udio](https://www.reviewramble.com/tools/udio) (2.9/5): AI song generator with downloads switched off since its Universal settlement; the licensed successor has not launched.
+- [VoiceCloner](https://www.reviewramble.com/tools/voicecloner) (2.9/5): Copies a voice from a short recording and reads your text aloud in it, with a small free trial and plans from $9.90
+- [SynthPulse](https://www.reviewramble.com/tools/synthpulse) (2.7/5): Suno songs, cover art and music videos from Veo, Kling and Seedance on one credit balance, resold through Kie.ai by an unnamed operator.
+- [therefor.us](https://www.reviewramble.com/tools/therefor) (2.6/5): Builds a voice and a chat persona of someone who has died from their recordings and your memories, paid in crypto, with nothing renewing.
+- [Voiceslab](https://www.reviewramble.com/tools/voiceslab) (2.4/5): Cheap text to speech and quick voice cloning, let down by a voice library that opens with Morgan Freeman and Barack Obama.
+
+## Writing
+
+- [DeepL](https://www.reviewramble.com/tools/deepl) (4.4/5): German translator with natural-sounding European languages, a writing assistant, document translation and a developer API.
+- [Grammarly](https://www.reviewramble.com/tools/grammarly) (4.3/5): Grammarly review: free with 100 AI prompts a month; Pro is $144 a year (about $12 a month) or $30 billed monthly.
+- [Pangram](https://www.reviewramble.com/tools/pangram) (4.3/5): AI-text detector with the best independent false-positive record so far, though light AI editing still sets it off.
+- [Sudowrite](https://www.reviewramble.com/tools/sudowrite) (4.2/5): AI writing partner built for fiction: drafting, rewriting, brainstorming and editing novels and screenplays.
+- [LanguageTool](https://www.reviewramble.com/tools/languagetool) (4.1/5): Grammar and style checker for more than 30 languages, with an open-source engine, AI rephrasing and Premium from about $5.83 a month yearly.
+- [ProWritingAid](https://www.reviewramble.com/tools/prowritingaid) (4.0/5): Grammar and style checker built for long manuscripts, with deep reports for fiction, AI critique and a $399 lifetime licence.
+- [WRITER](https://www.reviewramble.com/tools/writer) (4.0/5): Enterprise AI platform with its own Palmyra models, brand guardrails and an agent that runs company workflows.
+- [GPTZero](https://www.reviewramble.com/tools/gptzero) (3.9/5): AI-writing detector for teachers and editors, now owned by Grammarly's parent Superhuman, that scores text sentence by sentence.
+- [Jasper AI](https://www.reviewramble.com/tools/jasper) (3.8/5): Marketing AI that stores your brand voice and runs 100+ agents; Pro from $59 a month for one seat, teams on quote-only Business.
+- [NovelAI](https://www.reviewramble.com/tools/novelai) (3.8/5): Story-writing AI and anime image generator for adults, with encrypted stories and its best model kept for the $25 tier.
+- [Originality.ai](https://www.reviewramble.com/tools/originality-ai) (3.8/5): AI and plagiarism checker for web publishers, strong in benchmarks, that trains on your scans unless you opt out.
+- [QuillBot](https://www.reviewramble.com/tools/quillbot) (3.8/5): Paraphrasing, grammar, summarizing and citation tools for students and everyday writers, with a cheap Premium plan.
+- [DropSlop](https://www.reviewramble.com/tools/dropslop) (3.7/5): AI-writing checker that underlines the exact phrases in a draft that read machine-made, with a rewriter, site audits and browser add-ons.
+- [WriteKite](https://www.reviewramble.com/tools/writekite) (3.7/5): English writing checker that runs in your browser, marks phrases AI overuses and rewrites a sentence only when you ask
+- [Coauthor](https://www.reviewramble.com/tools/coauthor) (3.6/5): Grey next-word suggestions in almost any Mac text field, written by a model on your own Mac; free for 100 words a day, $39.99 for life.
+- [MachineTranslation.com](https://www.reviewramble.com/tools/machinetranslation-com) (3.6/5): Runs your text through up to 22 AI models and translation engines, then picks the version most of them agree on.
+- [Mozen](https://www.reviewramble.com/tools/mozen) (3.6/5): Academic workspace that ties every note to its source PDF and drafts only from your own notes, with Zotero import and LaTeX export.
+- [Clever AI Humanizer](https://www.reviewramble.com/tools/clever-ai-humanizer) (3.5/5): A free humaniser from CleverFiles with 3,000-word requests, no detector promises and the clearest privacy policy in its class.
+- [Copyleaks AI Detector](https://www.reviewramble.com/tools/copyleaks) (3.5/5): Plagiarism and AI checker that schools plug into their LMS, with a strong 2023 study behind it and little outside testing since.
+- [DearlyWed AI](https://www.reviewramble.com/tools/dearlywed-ai) (3.5/5): Wedding writing studio that drafts speeches and vows from your own stories, with free sample speeches and read-aloud rehearsal.
+- [HumanTone](https://www.reviewramble.com/tools/humantone) (3.5/5): A credit-priced humaniser from a named Florida company that bans academic cheating and has no independent test behind it.
+- [Sakana Translate](https://www.reviewramble.com/tools/sakana-translate) (3.5/5): Free Japanese, English and Chinese translator from Sakana AI that also proofreads and explains its word choices.
+- [kdpbook.io](https://www.reviewramble.com/tools/kdpbook) (3.4/5): Turns an idea or manuscript into a comic, picture book or novel laid out to Amazon KDP's print rules, with OpenAI drawing the pages.
+- [PaperOrchestra.org](https://www.reviewramble.com/tools/paperorchestra) (3.4/5): Independent workspace built on Google research that plans, cites, illustrates and drafts an academic paper in LaTeX.
+- [UnslopAI](https://www.reviewramble.com/tools/unslopai) (3.4/5): Edits the chatbot habits out of a draft and shows every change; candid about detectors, but check that it has not added a claim.
+- [Winston AI](https://www.reviewramble.com/tools/winston-ai) (3.4/5): AI detector for schools and publishers that reads handwriting by OCR, sold on a 99.98% claim outside tests have not matched.
+- [Book2Pub](https://www.reviewramble.com/tools/book2pub) (3.3/5): Turns one sentence into a puzzle book, picture book or novel laid out for Amazon KDP; the free book is watermarked and checkout is not open.
+- [CV Objective](https://www.reviewramble.com/tools/cv-objective) (3.3/5): Builds a CV through a chat, compares it with a job advert and drafts a cover letter; two free PDFs, then $19.99 a month
+- [Musepics](https://www.reviewramble.com/tools/musepics) (3.3/5): Plans and drafts a practical book one chapter at a time, then exports EPUB 3, DOCX and a KDP listing pack with a pre-flight check.
+- [NoAITell](https://www.reviewramble.com/tools/noaitell) (3.3/5): Marks stock AI phrases and hidden characters in your browser, free three times a day. A separate rewriter sends text to the cloud
+- [Resume Ground](https://www.reviewramble.com/tools/resume-ground) (3.3/5): Résumé builder with a live ATS-style score, job-ad keyword matching and AI rewrites; free for text exports, $9 a month for PDF.
+- [TransMonkey](https://www.reviewramble.com/tools/transmonkey) (3.3/5): Translates PDFs, Office files, images and videos in 130+ languages on one credit balance, from $12 a month or $6 for 50 credits.
+- [TrustOriginality](https://www.reviewramble.com/tools/trustoriginality) (3.3/5): Checks text, images, audio and video for signs of AI and gives you a dated PDF report that others can verify
+- [Tone Summary](https://www.reviewramble.com/tools/tone-summary) (3.2/5): Paste an article link, pick a voice such as casual, sarcastic or ELI5, and get a short summary written in it.
+- [Coda One](https://www.reviewramble.com/tools/coda-one) (3.1/5): Free AI detector with no daily limit, plus a humaniser, rewriter and grammar checker, from a London company.
+- [Resume Match Lab](https://www.reviewramble.com/tools/resume-match-lab) (3.1/5): Paste a résumé and a job ad for a free match score and missing keywords; a $3.90 one-off report adds rewrites.
+- [PDF Translate](https://www.reviewramble.com/tools/pdf-translate) (3.0/5): Translates PDFs with the layout kept and a side-by-side bilingual copy; useful for papers, silent about who runs it.
+- [WriteHuman](https://www.reviewramble.com/tools/writehuman) (3.0/5): A humaniser with the best detector-evasion scores in recent benchmark data and a policy that trains on everything you paste.
+- [getaibooks](https://www.reviewramble.com/tools/getaibooks) (2.9/5): Turns a one-line idea into a laid-out ebook or a 24-page colouring book for Amazon KDP; writing is free, downloading is not.
+- [Walter Writes AI](https://www.reviewramble.com/tools/walter-writes-ai) (2.9/5): One of the cheapest humanisers per word, with only its own benchmark to vouch for its detector claims.
+- [StealthGPT](https://www.reviewramble.com/tools/stealthgpt) (2.8/5): A humaniser aimed at students, with a $1 trial, a free 500-word box and the most thoroughly tested track record of its kind.
+- [Translator Max](https://www.reviewramble.com/tools/translator-max) (2.7/5): A cheap DeepSeek translator with tone modes, PDF export and hundreds of novelty translators, let down by ads and muddled privacy claims.
+- [TryHumanizeAI](https://www.reviewramble.com/tools/tryhumanizeai) (2.7/5): A humaniser that promises to pass every AI detector on its home page and refuses to promise any score in its FAQ
+- [HIX Bypass](https://www.reviewramble.com/tools/hix-bypass) (2.5/5): A humaniser that promises "100% undetectable" text and backs it with a vague privacy policy and a three-day refund window.
+- [Undetectable AI](https://www.reviewramble.com/tools/undetectable-ai) (2.4/5): A big-name AI humaniser with a cheap annual plan, a 2023 privacy policy and independent test results that swing wildly.
+- [WriteNinja](https://www.reviewramble.com/tools/writeninja) (2.4/5): A humaniser sold to students with a home-made "Turnitin Predictor", no named company and a report checker that keeps your essay.
+- [ZeroGPT](https://www.reviewramble.com/tools/zerogpt) (2.4/5): Free, ad-supported AI checker with a poor false-positive record in academic tests and an AI humaniser sold on the same site.
+
+## Productivity
+
+- [Granola](https://www.reviewramble.com/tools/granola) (4.6/5): AI meeting notepad that records from your device without a bot joining, then improves your own notes with the transcript.
+- [Obsidian](https://www.reviewramble.com/tools/obsidian) (4.5/5): A free notes app that stores every note as a Markdown file on your own disk, so AI agents can read and write them directly.
+- [Raycast](https://www.reviewramble.com/tools/raycast) (4.5/5): Keyboard launcher for Mac and Windows with built-in AI chat, agents and models from all major providers.
+- [Notion](https://www.reviewramble.com/tools/notion-ai) (4.4/5): Notion review: docs, wikis and project databases in one workspace, with Notion AI agents and a meeting notetaker on the Business plan.
+- [Todoist](https://www.reviewramble.com/tools/todoist) (4.4/5): To-do list app that turns typed or spoken sentences into dated tasks; free for 5 projects, then $5 a month billed yearly.
+- [Fathom](https://www.reviewramble.com/tools/fathom) (4.3/5): AI meeting recorder with unlimited free recordings and summaries, now owned by Superhuman, the company formerly called Grammarly.
+- [Gemini in Google Workspace](https://www.reviewramble.com/tools/gemini-workspace) (4.3/5): Google's Gemini AI built into Gmail, Docs, Sheets, Slides, Meet and Drive, included in Google Workspace business plans.
+- [Reclaim.ai](https://www.reviewramble.com/tools/reclaim-ai) (4.3/5): Smart calendar assistant, owned by Dropbox, that protects focus time and fits tasks, habits and meetings around each other.
+- [Bluedot](https://www.reviewramble.com/tools/bluedot) (4.2/5): Bot-free meeting recorder for video calls, in-person meetings and now outgoing phone calls, with EU storage and MCP for your AI tools.
+- [Fireflies.ai](https://www.reviewramble.com/tools/fireflies-ai) (4.2/5): AI meeting assistant that records, transcribes and summarises calls, with search, analytics and Fred, an assistant for email and Slack too.
+- [Microsoft 365 Copilot](https://www.reviewramble.com/tools/microsoft-365-copilot) (4.2/5): Microsoft's work AI inside Word, Excel, PowerPoint, Outlook and Teams, grounded in your company's email, files and meetings.
+- [Filently](https://www.reviewramble.com/tools/filently) (4.1/5): Reads each new file in your Google Drive, gives it a name you would recognise and files it in the right folder.
+- [Harvey](https://www.reviewramble.com/tools/harvey-ai) (4.1/5): Legal AI sold to big law firms and in-house teams: strong security terms, no published price and a seat bill that needs a business case.
+- [Superhuman Mail](https://www.reviewramble.com/tools/superhuman) (4.1/5): Fast, keyboard-driven email app for Gmail and Outlook with AI that drafts replies, sorts your inbox and answers questions about your mail.
+- [Trello](https://www.reviewramble.com/tools/trello) (4.1/5): Simple boards with cards you drag from "to do" to "done"; free for up to 10 people, then $5 or $10 a person each month.
+- [Abridge](https://www.reviewramble.com/tools/abridge) (4.0/5): Ambient AI scribe for hospitals that listens to the visit and drafts the clinical note inside Epic, sold only to health systems.
+- [Asana](https://www.reviewramble.com/tools/asana) (4.0/5): Tidy project tracker for teams that need to see who does what by when; free for two people, then from $10.99 a person each month.
+- [ClickUp](https://www.reviewramble.com/tools/clickup) (4.0/5): Work app that puts tasks, docs, chat, goals and AI in one place; free to start, paid plans now $9 and $17 a person each month.
+- [Gemini Enterprise](https://www.reviewramble.com/tools/gemini-enterprise) (4.0/5): Google's work agent, launched at $21 a seat a month (Business) and $30 (Standard, Plus): one Gemini prompt box over your files and apps.
+- [Gemini in Chrome](https://www.reviewramble.com/tools/gemini-in-chrome) (4.0/5): Google's assistant in a Chrome side panel that reads your open tabs and, on paid plans, clicks through websites to finish tasks for you.
+- [Hindu Calendar](https://www.reviewramble.com/tools/hindu-calendar) (4.0/5): Panchang, festival dates, muhurta and kundali on the web, in Android and iPhone apps, and as a free MCP server your AI assistant can call.
+- [Jira](https://www.reviewramble.com/tools/jira) (4.0/5): Work tracker used by software teams to plan, assign and follow every task and bug; free for 10 people, then $9.70 a person each month.
+- [Recall](https://www.reviewramble.com/tools/recall) (4.0/5): Saves articles, videos, podcasts and PDFs as summarised cards, links them into a graph and quizzes you on them later.
+- [Basecamp](https://www.reviewramble.com/tools/basecamp) (3.9/5): Calm project app with messages, to-dos and files in one place; one free project, then flat packages from $29 a month for the whole team.
+- [Crestform](https://www.reviewramble.com/tools/crestform) (3.9/5): Application, waiver and check-in forms for fitness and nutrition coaches, with budget screening and booking; free for 3 forms, from $24.
+- [Donezo Inbox](https://www.reviewramble.com/tools/donezo-inbox) (3.9/5): Keyboard-driven client for Gmail and Outlook at $49 a year, with AI drafts and separate inboxes for your AI agents
+- [Microsoft Planner](https://www.reviewramble.com/tools/microsoft-planner) (3.9/5): Task boards inside Microsoft 365 and Teams, included in many work subscriptions; timelines and linked tasks cost $10 a user each month.
+- [Motion](https://www.reviewramble.com/tools/motion) (3.9/5): AI calendar and project manager that schedules your tasks into your day automatically and replans when things change.
+- [Otter.ai](https://www.reviewramble.com/tools/otter-ai) (3.9/5): Meeting transcription and AI notes with a free plan, live captions, meeting chat and sales-focused agents.
+- [Perplexity Comet](https://www.reviewramble.com/tools/perplexity-comet) (3.9/5): Perplexity's free Chromium browser with an assistant that reads your tabs, plus paid agent actions that click and fill forms for you.
+- [Upstream](https://www.reviewramble.com/tools/upstream) (3.9/5): Gmail client from Paris that sorts your inbox, drafts replies in your voice and opens your email to Claude, ChatGPT and Cursor over MCP.
+- [Ante](https://www.reviewramble.com/tools/ante) (3.8/5): Team wiki with pages, whiteboards, databases and slides whose AI answers link every source and never edits a page without approval.
+- [Collate](https://www.reviewramble.com/tools/collate) (3.8/5): A Mac PDF reader that answers questions with a free model running on your Mac, or with GPT and Claude on a credit plan.
+- [Fyxer](https://www.reviewramble.com/tools/fyxer) (3.8/5): Inbox assistant for Gmail and Outlook that files your mail and leaves replies drafted in your voice for you to check and send.
+- [monday.com](https://www.reviewramble.com/tools/monday-com) (3.8/5): Colourful work boards that teams shape to fit almost any job; free for two people, then from $9 a seat each month with a 3-seat minimum.
+- [PDFOnline](https://www.reviewramble.com/tools/pdfonline) (3.8/5): A free browser PDF editor: fix text, annotate, merge, split and reorder pages, no download or sign-up needed.
+- [Runsy](https://www.reviewramble.com/tools/runsy) (3.8/5): An iPhone running coach that plans each week toward your goal and rewrites it when you text about a missed run.
+- [ShareSpeak](https://www.reviewramble.com/tools/sharespeak) (3.8/5): A $14.99 teleprompter for Mac and Windows that scrolls as you speak and stays hidden from people watching your screen.
+- [Food Nutrition Label Maker](https://www.reviewramble.com/tools/food-nutrition-label-maker) (3.7/5): Type your numbers or a recipe and get a US Nutrition Facts panel with FDA rounding, free and without a watermark. Only AI import is paid.
+- [GhostMinutes](https://www.reviewramble.com/tools/ghostminutes) (3.7/5): Cheap transcription for recordings you already have, from WhatsApp voice notes to Teams calls, with plans from $1 a month.
+- [Goldfish](https://www.reviewramble.com/tools/goldfish) (3.7/5): Desktop app that reads the text on your screen, keeps a local memory of your work and drafts replies in your voice when you press Option.
+- [Goldook](https://www.reviewramble.com/tools/goldook) (3.7/5): A private record of an Indian family's gold jewellery and coins, valued at the hourly rate, with nominees, Will drafts and loan maths.
+- [Legalnaut](https://www.reviewramble.com/tools/legalnaut) (3.7/5): Reads a whole litigation file and builds the chronology, contradictions and proof chart, with every answer cited to a page.
+- [MindLM](https://www.reviewramble.com/tools/mindlm) (3.7/5): Turns PDFs, web pages, YouTube videos and notes into mind maps you can fold, edit and export, with a usable free plan.
+- [PrintHart](https://www.reviewramble.com/tools/printhart) (3.7/5): QR-code print automation for cyber cafes and xerox shops: a customer scans, uploads, pays and the job prints once payment is verified.
+- [remio](https://www.reviewramble.com/tools/remio) (3.7/5): Desktop app that indexes your files, saved web pages, meetings and email into one local knowledge base you can question, with cited answers.
+- [Willow Notetaker](https://www.reviewramble.com/tools/willow-notetaker) (3.7/5): Bot-free meeting notes for Mac from the makers of Willow dictation, with Ask, shared folders and follow-up emails drafted by Scribe.
+- [Ariso](https://www.reviewramble.com/tools/ariso) (3.6/5): Ari, an always-on assistant that reads your calendar and inbox, tracks what you owe people and agrees meeting times with other people's Ari.
+- [Bee Eclipse](https://www.reviewramble.com/tools/bee-eclipse) (3.6/5): Amazon's $99.99 card-sized recorder that clips to your phone and turns calls and conversations into summaries and to-dos.
+- [BibiGPT](https://www.reviewramble.com/tools/bibigpt) (3.6/5): Paste a video or podcast link and get a timestamped summary, transcript and mind map, with strong support for Chinese sites.
+- [Container Loading Calculator](https://www.reviewramble.com/tools/container-loading-calculator) (3.6/5): Enter your packing list and see in 3D whether it fits the container and in what order to load it. Free; AI reads PDFs for about $1 each.
+- [FormaCV](https://www.reviewramble.com/tools/formacv) (3.6/5): AI CV formatting for recruitment agencies: any candidate file in, a branded client-ready CV out, for $0.99 per CV.
+- [OLVA](https://www.reviewramble.com/tools/olva) (3.6/5): Meeting assistant that listens from your own device, spots questions and suggests answers live, now translating both sides of a call.
+- [Omphalis](https://www.reviewramble.com/tools/omphalis) (3.6/5): A reading library for articles, PDFs, podcasts and videos that ties every highlight to its paragraph and reopens the source at that spot.
+- [Read AI](https://www.reviewramble.com/tools/read-ai) (3.6/5): Meeting notetaker for Zoom, Teams and Meet that writes reports and searches your email, with an auto-join habit IT teams dislike.
+- [Roth IRA Calculator](https://www.reviewramble.com/tools/roth-ira-calculator) (3.6/5): Free in-browser calculator for Roth IRA growth, 2026 eligibility, and Roth against Traditional or taxable investing.
+- [Sidelong](https://www.reviewramble.com/tools/sidelong) (3.6/5): Saves articles, podcasts and videos, pulls out the key ideas and answers questions from your library, then helps you write from it.
+- [Vibe Dot](https://www.reviewramble.com/tools/vibe-dot) (3.6/5): Palm-sized AI voice recorder with five mics, one of them bone-conduction, 64 GB and 30+ hours, plus a free transcription plan.
+- [Alloop](https://www.reviewramble.com/tools/alloop) (3.5/5): A free health app that logs meals from a photo or your voice and shows them beside sleep, recovery and workouts.
+- [Athena](https://www.reviewramble.com/tools/athena) (3.5/5): A personal assistant you tell things to, by voice or text, that turns them into one short morning read of what matters today.
+- [Lansy Notetaker](https://www.reviewramble.com/tools/lansy-desk) (3.5/5): Desktop meeting recorder with no bot in the call, writing reports of decisions, owners, deadlines and numbers, with audio kept in the UAE.
+- [Notetak](https://www.reviewramble.com/tools/notetak) (3.5/5): Voice notes app for short thoughts: records under three minutes, transcribes in 20+ languages and pulls out tasks, dates and summaries.
+- [Riflet](https://www.reviewramble.com/tools/riflet) (3.5/5): Point-and-click desktop app that bundles folders, repos, web pages and notes into one file for any AI chat.
+- [Acti](https://www.reviewramble.com/tools/acti) (3.4/5): Phone keyboard with an AI agent in the space bar: type a request, hold the bar, and it searches, writes or runs a saved action.
+- [adventcalendar.day](https://www.reviewramble.com/tools/adventcalendar-day) (3.4/5): A free shared advent calendar your friends fill with short notes, with paid AI extras: picture cards, songs and 15-second videos.
+- [calory.club](https://www.reviewramble.com/tools/calory-club) (3.4/5): Calorie and workout tracker with voice logging in Hindi, Malayalam, Bengali and Arabic, and challenges with friends
+- [ClockZone](https://www.reviewramble.com/tools/clockzone) (3.4/5): Free browser world clock, time zone converter and meeting planner, with timers and a free time API thrown in.
+- [Cotton](https://www.reviewramble.com/tools/cotton) (3.4/5): A Chrome side panel that spots what matters on the page, drafts the work and stops before Send or Pay, from $15 a month
+- [Evernote](https://www.reviewramble.com/tools/evernote) (3.4/5): Long-running notes app with web clipping, scanning and AI search; the free plan stops at 50 notes, and paid plans start at $99 a year.
+- [NoteGPT](https://www.reviewramble.com/tools/notegpt) (3.4/5): YouTube, PDF and lecture summariser that grew into an all-in-one AI workspace, cheap to start and strict about refunds.
+- [TroveBrief](https://www.reviewramble.com/tools/trovebrief) (3.4/5): Windows meeting recorder with no bot in the call, plus notes, tasks and a calendar, all on self-hosted AI in London.
+- [Advent With Friends](https://www.reviewramble.com/tools/advent-with-friends) (3.3/5): A free browser advent calendar your friends fill with short notes, one door opening each day from 1 to 24 December.
+- [Body Visualizer](https://www.reviewramble.com/tools/body-visualizer) (3.3/5): A free browser tool that bends a generic 3D body to your height, weight and tape measurements, with BMI and body fat beside it.
+- [BuildPartner.ai](https://www.reviewramble.com/tools/buildpartner) (3.3/5): A Claude plugin that reads your past Claude Code sessions on your machine and proposes new skills and rules from your corrections.
+- [FindFix Philippines](https://www.reviewramble.com/tools/findfix-philippines) (3.3/5): A free local services marketplace for the Philippines, in 3 languages, that helps you pick a service type and message a nearby pro directly.
+- [Folio](https://www.reviewramble.com/tools/folio-freedom) (3.3/5): Money records for Indian families without linking a bank: import statements, log UPI by WhatsApp and draft a plan for your heirs
+- [MailSweeper](https://www.reviewramble.com/tools/mailsweeper) (3.3/5): Gmail clean-up that bulk-unsubscribes and parks old promotions in a review folder before anything is deleted.
+- [NjectAI](https://www.reviewramble.com/tools/nject) (3.3/5): Chrome extension that saves who you are and how you write as profiles, and adds the right one to your chatbot prompts.
+- [Skimming AI](https://www.reviewramble.com/tools/skimming-ai) (3.3/5): Follows YouTube, X and TikTok channels and summarises each new upload, plus chat with files and links, at a steep $49 a month.
+- [TAO (The Artificial Organisation)](https://www.reviewramble.com/tools/the-artificial-organisation) (3.3/5): A Sydney-built office in one app: customers, quotes, jobs and messages, with an assistant that drafts the admin and waits for your yes.
+- [Tidy Pantry](https://www.reviewramble.com/tools/tidy-pantry) (3.3/5): Photograph a messy cupboard and get a shelf-by-shelf plan, a container list and a preview; first plan free, then $4.99 a space
+- [JevJob](https://www.reviewramble.com/tools/jevjob) (3.2/5): Finds US tech jobs that fit your resume, shows the evidence behind each match, tailors your resume and can apply on Greenhouse and Lever.
+- [MemoryBase](https://www.reviewramble.com/tools/memorybase) (3.2/5): Chrome extension that copies your ChatGPT and Claude chats into one shared memory, so the next AI you open starts with your context.
+- [Sutyo AI](https://www.reviewramble.com/tools/sutyo) (3.2/5): Free phone app that turns voice notes, files and conversations into searchable memories, with $99 microphone glasses on pre-order.
+- [Bast4U](https://www.reviewramble.com/tools/bast4u) (3.1/5): 455 free web tools for PDFs, images, sums and AI drafts, paid for by ads; it doesn't say which AI company gets your text
+- [Eqvesta](https://www.reviewramble.com/tools/eqvesta) (3.1/5): Works out which US tax and paperwork deadlines apply after a job change, stock options or a foreign account, with steps for each.
+- [EA AI](https://www.reviewramble.com/tools/ea-ai) (3.0/5): AI assistant for email, calendar and LinkedIn that Claude and other AI apps can use too. Its LinkedIn automation puts your account at risk.
+- [Otto Sensei](https://www.reviewramble.com/tools/ottosensei) (3.0/5): A free search over 1.8 million job listings with daily resume matching, but the apply links open only on a paid plan.
+- [Dayora](https://www.reviewramble.com/tools/dayora) (2.9/5): Journal app that writes back to every entry and spots patterns, free to use, but your entries can train its AI and its providers' models.
+- [DeedArc](https://www.reviewramble.com/tools/deedarc) (2.9/5): UK bridging-loan marketplace for limited companies, with a free Ask DeedArc chat and lender offers compared by total cost.
+- [Kahrbon](https://www.reviewramble.com/tools/kahrbon) (2.9/5): Visitor check-in and a Microsoft Teams note-taking bot in one account, with no published prices and privacy terms that skip the AI.
+- [Tally AI](https://www.reviewramble.com/tools/tally-ai) (2.9/5): An iPhone expense log you fill by talking, typing or photographing a receipt. Quick to use, with privacy claims that do not agree.
+- [Modus](https://www.reviewramble.com/tools/modus) (2.8/5): Live meeting notes, prompts and fact checks with no bot in the call, which leaves telling the other people entirely to you
+- [Arista Cyber Cop](https://www.reviewramble.com/tools/arista-cyber-cop) (2.3/5): Indian security app for phones and Windows that flags scam calls and bad links, with a privacy slogan its own policy contradicts
+
+## Design & slides
+
+- [Canva](https://www.reviewramble.com/tools/canva) (4.6/5): Drag-and-drop design platform for social posts, presentations, video and docs, with Canva AI 2.0, Magic Layers and free Affinity.
+- [Figma](https://www.reviewramble.com/tools/figma) (4.5/5): The standard tool for interface and product design, now with Figma Make for AI prototypes and apps, plus Sites, Buzz and Weave.
+- [Gamma AI](https://www.reviewramble.com/tools/gamma) (4.3/5): AI tool that turns a prompt, notes or a file into a designed slide deck, document, website or social post in a few minutes.
+- [Claude Design](https://www.reviewramble.com/tools/claude-design) (4.2/5): Anthropic's design tool inside Claude: prototypes, mockups and one-pagers built as real code, on every plan including Free.
+- [Meshy](https://www.reviewramble.com/tools/meshy) (4.2/5): Turns a photo, up to four views of an object or a sentence into a textured 3D model you can print, rig or drop into a game engine.
+- [Claude Slides](https://www.reviewramble.com/tools/claude-slides) (4.1/5): Anthropic's deck maker inside Claude: presentations from your notes or files, edited by hand or by chat, on every plan including Free.
+- [Plus AI](https://www.reviewramble.com/tools/plus-ai) (4.1/5): An AI deck maker that lives inside Google Slides and PowerPoint, with brand templates, an API and an MCP server.
+- [Adobe Express](https://www.reviewramble.com/tools/adobe-express) (4.0/5): Adobe's quick design app for posters, social posts and short videos, with Firefly AI and a chat assistant that builds drafts for you.
+- [Beautiful.ai](https://www.reviewramble.com/tools/beautiful-ai) (4.0/5): Presentation software with 'Smart Slides' that format themselves, AI deck generation and locked brand themes for teams.
+- [Napkin AI](https://www.reviewramble.com/tools/napkin-ai) (4.0/5): Turns written text into editable diagrams, flowcharts, mind maps and charts, with a REST API on every plan and slide decks in beta.
+- [Hyper3D](https://www.reviewramble.com/tools/hyper3d) (3.9/5): Deemos's browser studio that turns a prompt or up to five photos into an editable 3D model you can split, rig or reduce to low-poly.
+- [Pitch](https://www.reviewramble.com/tools/pitch) (3.9/5): Collaborative presentation software from Berlin with polished templates, a Pitch Agent for AI decks, and link tracking.
+- [PosterMyWall](https://www.reviewramble.com/tools/postermywall) (3.9/5): Online design tool that builds a flyer, social post or video from a sentence, then restyles it in one click.
+- [ProtoFlow](https://www.reviewramble.com/tools/protoflow-ai) (3.9/5): A free desktop PCB editor whose AI drafts the schematic, picks real parts and routes the board from a plain-English description.
+- [Tripo AI](https://www.reviewramble.com/tools/tripo-ai) (3.9/5): Turns a photo, sketch or text prompt into a textured 3D model in seconds, with clean-mesh, rigging and 3D-print export built in.
+- [Almighty 3D](https://www.reviewramble.com/tools/almighty-3d) (3.8/5): Sketches concepts from your prompt or photo, then turns the pick into a textured GLB, FBX or STL, paid by the model, the pack or the month.
+- [Brandmark](https://www.reviewramble.com/tools/brandmark) (3.8/5): One-off logo generator: free previews with no account, $35 for PNG and vector files, $95 for a brand kit with free edits for life.
+- [Google Stitch](https://www.reviewramble.com/tools/google-stitch) (3.8/5): Google Labs' free AI design canvas: a prompt, sketch or screenshot becomes app screens, a clickable prototype and code for Figma or agents.
+- [Nova Flex](https://www.reviewramble.com/tools/nova-flex) (3.8/5): Write a building brief and Nova Flex drafts a coordinated architecture, structure and MEP model, sized and checked for clashes.
+- [Text2Figure](https://www.reviewramble.com/tools/text2figure) (3.8/5): Free browser plots for papers, with published accuracy checks, plus paid AI diagrams that refuse to fake lab images
+- [AIFontGen](https://www.reviewramble.com/tools/aifontgen) (3.7/5): Describe a typeface, upload lettering or your handwriting, and AIFontGen builds a font you review letter by letter and export.
+- [Alai](https://www.reviewramble.com/tools/alai) (3.7/5): A YC-backed AI deck maker that offers several layout options per slide and follows a brand design system you set up once.
+- [Colorfigures](https://www.reviewramble.com/tools/colorfigures) (3.7/5): April Zhu's free skill for Claude, ChatGPT, Codex or Gemini that draws isometric machines you can turn; no official GitHub repo.
+- [DIY Room Planner](https://www.reviewramble.com/tools/diyroomplanner) (3.7/5): Draw a room to scale in your browser and get a warning when the sofa blocks the door; free, with no account
+- [Genogram Maker](https://www.reviewramble.com/tools/genogram-maker) (3.7/5): Free family diagrams with the symbols social work and nursing courses teach. The AI draft is handy, but no place for real case notes.
+- [Grace Tribute](https://www.reviewramble.com/tools/grace-tribute) (3.7/5): Builds a printable four-page funeral programme in the browser, free to preview and $19.99 once to download, with a free AI obituary draft.
+- [Hexby](https://www.reviewramble.com/tools/hexby) (3.7/5): A free-in-beta desktop app that turns a React, Vue or Angular codebase into a design canvas, with your own coding agent doing the edits.
+- [Looka](https://www.reviewramble.com/tools/looka) (3.7/5): Logo maker from the Toronto company that began as Logojoy: free to design, $72 for usable vector files, $96 a year for the brand kit.
+- [Maket](https://www.reviewramble.com/tools/maket) (3.7/5): Sketches house floor plans from a few lines about the home you want, lets you rework them by typing, and exports PDF or DXF.
+- [MocapGen](https://www.reviewramble.com/tools/mocapgen) (3.7/5): Type a move or upload a clip of one person and get Roblox R15 animations as .rbxmx or FBX, from 4 credits a go.
+- [MyBouquet](https://www.reviewramble.com/tools/mybouquet) (3.7/5): Arrange a vase of virtual flowers, add a note and send it as a link; free with no account, and the AI helper is optional
+- [Reframeo](https://www.reviewramble.com/tools/reframeo) (3.7/5): Upload a room photo, pick one of ten styles and see the same room redesigned; one free design a day with no sign-up.
+- [SciFig](https://www.reviewramble.com/tools/scifig) (3.7/5): Scientific illustrations, data plots from your own CSV and editable flowcharts in one credit-based app, with an API and MCP server.
+- [Sciloom](https://www.reviewramble.com/tools/sciloom) (3.7/5): Editable graphical abstracts, PRISMA and CONSORT diagrams drawn from your own text and counts; free to use, with AI images kept separate.
+- [Slidesgo AI Presentation Maker](https://www.reviewramble.com/tools/slidesgo) (3.7/5): Freepik's template library with an AI deck maker on top: type a topic, pick a style, download an editable PPTX.
+- [Text2Floorplan](https://www.reviewramble.com/tools/text2floorplan) (3.7/5): Describe a home and get an editable floor plan with real dimensions; the editor, 3D view and scale PDF are free
+- [BirthdayInvitation.AI](https://www.reviewramble.com/tools/birthdayinvitation-ai) (3.6/5): Free printable or AI-drawn birthday cards, each with a QR code to an RSVP page that counts heads and collects allergies.
+- [CutListGen](https://www.reviewramble.com/tools/cutlistgen) (3.6/5): Describe a cabinet or add a photo, and get a 3D design, a cut list and sheet layouts that are checked before you can export them.
+- [Earto](https://www.reviewramble.com/tools/earto) (3.6/5): Makes Minecraft-style 3D models from a sentence or a picture and exports BBModel files for Blockbench; credits from $3.99.
+- [Garden Shed Planner](https://www.reviewramble.com/tools/garden-shed-planner) (3.6/5): Set a shed's size, roof and doors and get the frame in 3D, a shopping list and every cut, free; printable building plans cost $19.99.
+- [HomeCanvas AI](https://www.reviewramble.com/tools/homecanvas-ai) (3.6/5): Set your rooms and total area and get a single-storey floor plan whose room sizes add up, with a door to every room and DXF export.
+- [Playground AI](https://www.reviewramble.com/tools/playground-ai) (3.6/5): An AI design studio for T-shirts, stickers, logos and posters on GPT Image 2, Nano Banana Pro and its own model, with no video tool.
+- [Presentations.AI](https://www.reviewramble.com/tools/presentations-ai) (3.6/5): An AI deck builder that reads documents, URLs and live data sources, and can refresh charts in a deck on a schedule.
+- [Prezi](https://www.reviewramble.com/tools/prezi) (3.6/5): The zooming-canvas presentation tool, now with an AI generator that builds a Prezi from a prompt, PDF, Word or PowerPoint file.
+- [RoomLab](https://www.reviewramble.com/tools/roomlab) (3.6/5): Swaps one sofa, floor or wall colour in a photo of your room for a product you upload, and stages, declutters or animates property photos.
+- [Scientific Figure](https://www.reviewramble.com/tools/scientific-figure) (3.6/5): Turns a sentence, sketch or paper PDF into an editable science figure, with plots computed from your data and journal palettes.
+- [Sculptly](https://www.reviewramble.com/tools/sculptly3d) (3.6/5): Turns one photo or sketch into a textured 3D model you can inspect free in the browser, then sells a repaired, printable STL for $1.90.
+- [TT Banner](https://www.reviewramble.com/tools/tt-banner) (3.6/5): Free browser editor for TikTok profile banners and split-picture grids, with paid AI backgrounds you can happily ignore.
+- [FigCAD](https://www.reviewramble.com/tools/figcad) (3.5/5): An AI redraws your photo, sketch or scan as scaled DXF, DWG, SVG or PDF linework, beside a large set of free browser CAD tools.
+- [HausDraft](https://www.reviewramble.com/tools/hausdraft) (3.5/5): Restyles a photo of your room with OpenAI and Google image models, plus a 2D floor-plan editor and a sourced remodel cost calculator.
+- [Landscape Planner Software](https://www.reviewramble.com/tools/landscape-planner-software) (3.5/5): Draw your yard to scale, slope and pool included, and see what fits. Free by hand; the AI layout costs about $2 a go after the first.
+- [Nora3D](https://www.reviewramble.com/tools/nora3d) (3.5/5): Describe or import a part, change it by prompt or by hand, and export STEP or STL free; AI credits from $9.90 a month
+- [Objekto](https://www.reviewramble.com/tools/objekto) (3.5/5): Turns a sentence, photo or sketch into a 3D-printable object in fitted parts, printed and posted with an assembly guide.
+- [Photo2Manual](https://www.reviewramble.com/tools/photo2manual) (3.5/5): Turns photos of a product into line drawings, numbered steps and parts diagrams for a printed manual
+- [Seeing Words](https://www.reviewramble.com/tools/seeing-words) (3.5/5): Interactive digital gift cards built from your photos and private jokes, from snow globes to an advent calendar, plus AI-written songs.
+- [Slide](https://www.reviewramble.com/tools/slide) (3.5/5): AI deck builder that researches your topic, drafts slides from a prompt, PDF, PPTX or URL, then takes edits in plain language.
+- [SlidesAI](https://www.reviewramble.com/tools/slidesai) (3.5/5): A Google Slides and PowerPoint add-on that turns text into a plain first draft, cheaply, with a small free tier.
+- [to3dmodel](https://www.reviewramble.com/tools/to3dmodel) (3.5/5): Turns one photo or drawing into a 3D model you can download as STL, GLB, OBJ or USDZ, with free drafts and credit packs from $9.
+- [BetterPPT](https://www.reviewramble.com/tools/betterppt) (3.4/5): Redesigns a PowerPoint you already wrote into a new editable .pptx in about 15 to 20 minutes, for a flat price per deck.
+- [BioFigure](https://www.reviewramble.com/tools/biofigure) (3.4/5): Draws biology figures with no text, then lets you add clean labels and arrows by hand; free to label, AI artwork from $18
+- [ChatSlide](https://www.reviewramble.com/tools/chatslide) (3.4/5): Turns a PDF, web page or YouTube link into an editable deck and a narrated avatar video, with small print that favours the company.
+- [Loreform](https://www.reviewramble.com/tools/loreform) (3.4/5): Describe a tabletop hero or monster, approve a concept sketch, and get a supported STL miniature for about a dollar on a paid plan.
+- [PaperClaw](https://www.reviewramble.com/tools/paperclaw) (3.4/5): An AI maker for scientific figures, graphical abstracts and posters, with editable SVG export and credit packs from $9.90.
+- [Taste Stack](https://www.reviewramble.com/tools/taste-stack) (3.4/5): A library of design styles your coding agent installs as skills, so pages and launch videos follow one set of rules
+- [VectorAnim](https://www.reviewramble.com/tools/vectoranim) (3.4/5): Makes a logo, mascot or photo bounce to a beat in your browser, free for small sizes, with no AI doing the drawing
+- [AIPPT.org](https://www.reviewramble.com/tools/aippt-org) (3.3/5): Free in-browser tools to merge and shrink PowerPoint files, plus a cheap AI deck maker that keeps your numbers but not much of the look.
+- [Kairo3D](https://www.reviewramble.com/tools/kairo3d) (3.3/5): One credit balance for six third-party image-to-3D engines, plus 119 browser tools for viewing, converting and preparing 3D prints.
+- [PaperBanana (paper-banana.org)](https://www.reviewramble.com/tools/paperbanana) (3.3/5): A web app for AI academic illustrations, named after the PaperBanana research method, with plans from $13.50 a month billed yearly.
+- [TryFloorplan](https://www.reviewramble.com/tools/tryfloorplan) (3.3/5): Turns a few menu choices and a short note into a labelled 2D floor plan image you can change one sentence at a time, with 2 free a day.
+- [3D Builds](https://www.reviewramble.com/tools/3dbuilds) (3.2/5): Turns a photo or prompt into a 3D model through Tripo, Meshy, Rodin and others, with good inspection tools and a cheaper price by API.
+- [AI Image to 3D](https://www.reviewramble.com/tools/ai-image-to-3d) (3.2/5): Seven image-to-3D models behind one credit balance, from free TRELLIS drafts to Meshy 7.1, exported as GLB, OBJ or 100 mm STL.
+- [DrawCAD](https://www.reviewramble.com/tools/drawcad) (3.2/5): Text or a rough sketch in, a clean CAD-style technical drawing out, plus 66 free engineering calculators and converters.
+- [Next3D](https://www.reviewramble.com/tools/next3d) (3.2/5): Free browser tools for opening, converting and shrinking 3D files, attached to a paid generator that runs six other companies' models.
+- [PartyInvitation.AI](https://www.reviewramble.com/tools/partyinvitation-ai) (3.2/5): Designs a party invitation in about a minute, with a QR code guests scan to RSVP and a live list of who is coming.
+- [LogoAI](https://www.reviewramble.com/tools/logoai) (3.0/5): Logo maker turned credit-based design studio: a $10 seven-day trial that renews at $20 a month, with thin terms and few happy reviews.
+- [PPTTemplate](https://www.reviewramble.com/tools/ppttemplate) (3.0/5): A free library of 3,634 AI-made slide decks to download as PPTX without signing up; many slides are single images.
+- [AutoFigure](https://www.reviewramble.com/tools/autofigure) (2.8/5): Unofficial paid host for the open-source AutoFigure-Edit code: method text in, editable SVG figure out; the code is free on GitHub.
+
+## Marketing & sales
+
+- [Clay](https://www.reviewramble.com/tools/clay) (4.5/5): Spreadsheet-style tool for building lead lists, pulling data from many providers and using AI agents to research accounts.
+- [Gong](https://www.reviewramble.com/tools/gong) (4.4/5): Revenue intelligence platform that records and analyses sales calls, forecasts deals and runs AI agents for sales teams.
+- [Apollo.io](https://www.reviewramble.com/tools/apollo-io) (4.3/5): Sales database of 240M contacts with email sequences, a dialer and AI agents, in one affordable platform.
+- [Attio](https://www.reviewramble.com/tools/attio) (4.3/5): Flexible, AI-native CRM for startups and scale-ups, with a chat assistant, AI agents in workflows and an MCP server.
+- [Ahrefs](https://www.reviewramble.com/tools/ahrefs) (4.1/5): One of the best-regarded backlink and keyword indexes, now reachable by API and MCP from the $129 Lite plan, metered in API units.
+- [HubSpot Breeze and Agent Hub](https://www.reviewramble.com/tools/hubspot-breeze) (4.1/5): The AI layer inside HubSpot's CRM: Breeze Assistant plus Agent Hub for content, prospecting, support and custom agents.
+- [Hunter](https://www.reviewramble.com/tools/hunter) (4.1/5): Hunter.io finds and verifies work email addresses from the public web, with a free API tier and an official MCP server on every plan.
+- [Juicebox](https://www.reviewramble.com/tools/juicebox) (4.1/5): PeopleGPT: describe the hire you want in plain English and search 800 million profiles, then run outreach from the same tool.
+- [Planable](https://www.reviewramble.com/tools/planable) (4.1/5): A social media calendar built around approvals; ChatGPT, Claude and Gemini can now write into it, but only drafts for a human to sign off.
+- [Brevo](https://www.reviewramble.com/tools/brevo) (4.0/5): Cheap, broad email, SMS and CRM platform from France whose Aura AI drafts and schedules well but keeps the smart parts for the $499 plan.
+- [Karmit](https://www.reviewramble.com/tools/karmit) (4.0/5): Finds relevant subreddits, reads their rules and drafts replies that read as genuine, on one-time credit packs from $10.
+- [Lightfield](https://www.reviewramble.com/tools/lightfield) (4.0/5): CRM from the makers of Tome that fills itself in from your email, calls and meetings, with agents, sequences and an open API.
+- [Surfer](https://www.reviewramble.com/tools/surfer) (4.0/5): SEO content tool that scores and writes articles to rank, now also tracking brand visibility in AI search answers.
+- [Programmable](https://www.reviewramble.com/tools/programmable) (3.9/5): Turns one sentence about who you sell to into an agent that finds companies weekly, researches them and drafts emails you approve.
+- [Scout My Name](https://www.reviewramble.com/tools/scout-my-name) (3.9/5): Free domain name generator that checks each idea with the registry and shows renewal prices before you buy
+- [Autotouch AI](https://www.reviewramble.com/tools/autotouch) (3.8/5): Outbound sales workspace: agents build and research the list, a six-line dialer finds you a human, and a rep approves what is sent.
+- [Brew](https://www.reviewramble.com/tools/brew) (3.8/5): Email platform where you describe a campaign in plain English and it designs, sends and tracks it in your brand, from the app, API or MCP.
+- [Endless](https://www.reviewramble.com/tools/endless) (3.8/5): Shared AI workspace for marketing and media teams: 60+ chat, image and video models, social research and one credit pool.
+- [outbound.dev](https://www.reviewramble.com/tools/outbound-dev) (3.8/5): Pay-per-result prospect lookup and email plus LinkedIn sequences, driven from Claude or ChatGPT, that wait for your approval.
+- [OutlierKit](https://www.reviewramble.com/tools/outlierkit) (3.8/5): YouTube research for expert channels: which videos beat their channel’s usual views, what viewers ask, and how a niche earns.
+- [PostSyncer](https://www.reviewramble.com/tools/postsyncer) (3.8/5): A social media scheduler for 14 networks that Claude, ChatGPT or your own code can drive through an MCP server and API, on every plan.
+- [SE Visible](https://www.reviewramble.com/tools/se-visible) (3.8/5): SE Ranking's tracker of how AI answers mention your brand, with every answer saved and a ranked list of gaps to work on.
+- [A1 Lane](https://www.reviewramble.com/tools/a1lane) (3.7/5): Schedules a post to a dozen networks, then goes back to see whether it is really there and gives you a receipt.
+- [Buzzsift](https://www.reviewramble.com/tools/buzzsift) (3.7/5): Pay-per-report social listening across TikTok, Reddit, YouTube, Instagram and X, with every finding linked to its post.
+- [Clearscope](https://www.reviewramble.com/tools/clearscope) (3.7/5): Content grader for SEO writers that now also tracks whether Google, ChatGPT, Gemini and Claude mention your brand.
+- [Elementor Agent Ready Scanner](https://www.reviewramble.com/tools/elementor-agent-ready) (3.7/5): Free scanner that scores how well ChatGPT, Claude and Perplexity agents can find, read and act on any public site, with fixes.
+- [LabChure](https://www.reviewramble.com/tools/labchure) (3.7/5): Turns a PDF, deck or spec sheet into a hosted web brochure, with a separate tracked link for each person you send it to.
+- [Meetzy](https://www.reviewramble.com/tools/meetzy) (3.7/5): A small-team CRM that lists customers still waiting for a reply by email or WhatsApp, priced per team from $39 a month
+- [Puffly](https://www.reviewramble.com/tools/puffly) (3.7/5): Free CRM for service businesses with an AI, Puff, that answers calls, texts back missed ones and chases quotes. Paid prices are by quote.
+- [PushOwl](https://www.reviewramble.com/tools/pushowl) (3.7/5): Brevo's Shopify app for browser push alerts, email and SMS: cheap, well reviewed, and much lighter on AI than its pitch suggests.
+- [Quotient](https://www.reviewramble.com/tools/quotient) (3.7/5): B2B marketing platform run from a chat with its agent, or from Claude, ChatGPT or Slack, that drafts blog, email and social campaigns.
+- [Sensorhub](https://www.reviewramble.com/tools/sensorhub) (3.7/5): Finds Reddit, LinkedIn and X threads where buyers ask about your kind of product, drafts a reply and tracks AI answers.
+- [SocialEcho](https://www.reviewramble.com/tools/socialecho) (3.7/5): Social media workspace for 11 networks that drafts posts with AI, answers comments and DMs in the customer's language, and reports results.
+- [Sunzu](https://www.reviewramble.com/tools/sunzu) (3.7/5): Runs your ad, idea, website or app past simulated customers and reports what confused or convinced them.
+- [Taplio](https://www.reviewramble.com/tools/taplio) (3.7/5): A LinkedIn scheduler and AI writer you can run from Claude or ChatGPT; its outreach automation is the kind LinkedIn's rules forbid.
+- [Ad Studio by Brevo](https://www.reviewramble.com/tools/brevo-ad-studio) (3.6/5): Brevo's ad agent for online shops: plans an angle from your product page, then makes static ads and AI-presenter videos on credits.
+- [Blazly](https://www.reviewramble.com/tools/blazly) (3.6/5): Fifteen SEO and AI-visibility agents on one credit meter, from $29 a month, that can also edit your WordPress site and publish posts.
+- [CapyScout](https://www.reviewramble.com/tools/capyscout) (3.6/5): A prospecting agent that finds companies like your customers, tells you why now is the moment, and drafts the email for you to approve.
+- [Explee](https://www.reviewramble.com/tools/explee) (3.6/5): Pay-per-email AI outreach agent that finds B2B buyers, writes to them from its own warmed mailboxes and books the meetings.
+- [Fypzo](https://www.reviewramble.com/tools/fypzo) (3.6/5): Breaks a viral TikTok or YouTube Short into hook, beats, shots and script, then remakes the format for your product.
+- [Kleos](https://www.reviewramble.com/tools/kleos) (3.6/5): Reads your website, plans a month of posts and articles in your voice, and publishes to LinkedIn, X or your site once you approve.
+- [OctoCheck](https://www.reviewramble.com/tools/octocheck) (3.6/5): Free Chrome extension that audits the page you are on for whether ChatGPT, Perplexity and other AI search tools can read and cite it.
+- [Ploid](https://www.reviewramble.com/tools/ploid) (3.6/5): A people-search API for agents, with sourced person reports, contact lookups and a hosted MCP server, at team prices.
+- [ReachNiva](https://www.reviewramble.com/tools/reachniva) (3.6/5): Finds B2B buyers and the right contact, drafts outreach for approval and tracks replies, with one free discovery run first.
+- [Repostit Chat](https://www.reviewramble.com/tools/repostit-chat) (3.6/5): Someone comments a keyword on your Instagram or Facebook post and gets your link by DM, from $5 a month
+- [Vuun](https://www.reviewramble.com/tools/vuun) (3.6/5): Colombian AI sales assistant for new-home builders that answers buyers on WhatsApp and by phone and books showroom visits in your CRM.
+- [Yahini](https://www.reviewramble.com/tools/yahini) (3.6/5): Reads your website, finds the searches worth writing for, and turns them into briefs and first drafts.
+- [Closeable](https://www.reviewramble.com/tools/closeable) (3.5/5): Practise a sales call out loud with an AI buyer, then see your own rehearsed answers on your Mac when the real buyer objects.
+- [Medusa](https://www.reviewramble.com/tools/medusa-ai) (3.5/5): Turns a client brief into a draft media plan with audiences, budgets and dates, and leaves your live ads alone; from $39 a month
+- [PresellKit](https://www.reviewramble.com/tools/presellkit) (3.5/5): Paste a product link and get an advertorial or listicle for ad traffic, written from facts you approve and downloaded as a ZIP you keep.
+- [Sovrn AI](https://www.reviewramble.com/tools/sovrn-ai) (3.5/5): Describe your best customers and get the sites they read, stores they shop at and shows they watch, from Sovrn's ad-tech data.
+- [Sprites](https://www.reviewramble.com/tools/sprites-ai) (3.5/5): An ads agent that researches rivals, makes ads and runs your Google, Meta, LinkedIn, TikTok, Reddit and Microsoft accounts.
+- [StoreClaw](https://www.reviewramble.com/tools/storeclaw) (3.5/5): An AI agent for online sellers that plugs into Amazon, Shopify and other stores and changes listings and ads once you approve.
+- [Taka](https://www.reviewramble.com/tools/taka) (3.5/5): monday.com's AI social media manager for small businesses: it writes and designs a week of posts each Sunday and publishes them.
+- [VerifiedWidget](https://www.reviewramble.com/tools/verifiedwidget) (3.5/5): Puts your Google reviews on your own website, from free to $249 a year, and lets you hide the bad ones
+- [Winning Statics](https://www.reviewramble.com/tools/winning-statics) (3.5/5): A weekly drop of AI-built static Meta ads modelled on the ads your competitors keep paying to run, checked before you see them.
+- [AdsCreator](https://www.reviewramble.com/tools/adscreator) (3.4/5): Paste your website and get image ads, animated videos and talking-presenter ads in your brand's colours; the presenter is AI-made.
+- [AI Visibility](https://www.reviewramble.com/tools/ai-visibility) (3.4/5): Free check of whether ChatGPT, Gemini, Claude and Perplexity name your brand, with the prompts and sources listed
+- [Alsona](https://www.reviewramble.com/tools/alsona) (3.4/5): Spots buying signals such as a new hire or a tool switch, scores accounts on fit, and writes LinkedIn and email outreach around them.
+- [AnswerScout](https://www.reviewramble.com/tools/answerscout) (3.4/5): Asks AI assistants your buyers' questions once a day and scores how often your brand comes up, and who gets named instead.
+- [Augnix AI](https://www.reviewramble.com/tools/augnix-ai) (3.4/5): An AI guide named Shivangi walks Indian home buyers through a project in the browser and books the site visit, from ₹7,000 a month.
+- [Copy.ai](https://www.reviewramble.com/tools/copy-ai) (3.4/5): Sales and marketing workflow platform, owned by Fullcast since 2025, with a $29 chat plan and workflows from $12,000 a year.
+- [Emailwish](https://www.reviewramble.com/tools/emailwish) (3.4/5): Shopify email app that switches on prebuilt flows for you, with chat, reviews, popups and wishlists on the same bill.
+- [GeoGen](https://www.reviewramble.com/tools/geogen) (3.4/5): Belgian tracker of how 16 AI engines mention your brand, cheap to start at €20 a month, with an API, CLI and MCP server for agencies.
+- [GrowAsleep](https://www.reviewramble.com/tools/growasleep) (3.4/5): Publishes one sourced SEO article a day to your site, tracks whether AI assistants name you and follows up sign-ups; from $99 a month.
+- [Kinetik](https://www.reviewramble.com/tools/kinetik) (3.4/5): Social media agent inside ChatGPT, WhatsApp and Telegram that turns a request into Instagram carousels and edited reels.
+- [LinkHunter](https://www.reviewramble.com/tools/linkhunter) (3.4/5): Finds sites that might link to you, drafts the emails for your approval and publishes AI articles on a schedule
+- [MenuForma](https://www.reviewramble.com/tools/menuforma) (3.4/5): Turns a menu photo or PDF into a QR menu with table ordering, free for one restaurant; check every allergen label it suggests.
+- [Sendlyst](https://www.reviewramble.com/tools/sendlyst) (3.4/5): Email marketing app with a one-time price from $49 that drafts campaigns and follow-ups for you to approve.
+- [SerpStep](https://www.reviewramble.com/tools/serpstep) (3.4/5): A small keyword and SERP research kit for solo founders, built on DataForSEO data and rules, with AI as an optional extra.
+- [Sofia](https://www.reviewramble.com/tools/sofia) (3.4/5): Text it a photo on WhatsApp and it writes the caption and schedules the post, for shops and restaurants without a marketing team.
+- [SubmitBench](https://www.reviewramble.com/tools/submitbench) (3.4/5): Sorts more than 1,150 launch directories by cost, sign-up and link type, though few of the link labels have been confirmed.
+- [The Cognitive](https://www.reviewramble.com/tools/the-cognitive) (3.4/5): Candidate search across a claimed 900M public profiles, with email outreach from your own inbox and an optional AI interviewer.
+- [TrackCleverly](https://www.reviewramble.com/tools/trackcleverly) (3.4/5): AI agents fill out directory submission forms and prove each with a screenshot, but the price is per submission, not per approval.
+- [WebsitesToolz](https://www.reviewramble.com/tools/websitestoolz) (3.4/5): 24 popup and social-proof widgets for any website, with an AI Advisor that suggests which to use; from $16 a month billed yearly.
+- [AEO Action](https://www.reviewramble.com/tools/aeo-action) (3.3/5): Checks what ChatGPT, Gemini and Perplexity say about your business each morning, then drafts pages that wait for your approval.
+- [AEO Armory](https://www.reviewramble.com/tools/aeo-armory) (3.3/5): Free report from the agency SEOArmy on whether ChatGPT and Google AI Mode recommend your business, with a fix list and a sales call.
+- [ContactOut](https://www.reviewramble.com/tools/contactout) (3.3/5): Turns LinkedIn profiles into personal emails and phone numbers, with an MCP server, but a quote-only API and a murky data trail.
+- [Enterprise Name Suggestions](https://www.reviewramble.com/tools/enterprise-name-suggestions) (3.3/5): Turns a one-line product idea into four short names with live registry domain checks and registrar prices, from $4.99 for 30 runs.
+- [Okara](https://www.reviewramble.com/tools/okara) (3.3/5): An 'AI CMO' that drafts SEO, social, Reddit and video marketing for small companies from one strategy, for you to approve.
+- [Reeling](https://www.reviewramble.com/tools/reeling) (3.3/5): A cheap social scheduler for 15 networks with a spam checker for Reddit and Quora, an MCP server, and one founder behind it.
+- [ScroogeFrog AI](https://www.reviewramble.com/tools/scroogefrog) (3.3/5): Checks the traffic your Google Ads bring for bots and fake clicks, then shows which campaigns waste money and which keywords to pause.
+- [SystemsPal](https://www.reviewramble.com/tools/systemspal) (3.3/5): A website, business number, review requests and missed-call texts for US contractors, set up for you for $297 a month.
+- [The SEO Agent](https://www.reviewramble.com/tools/the-seo-agent) (3.3/5): Plans keywords from your sitemap and search data, writes one source-checked article a day and publishes to WordPress when you approve it.
+- [AdBrain](https://www.reviewramble.com/tools/adbrain) (3.2/5): Watches a winning ad scene by scene, writes a script for your product in its shape, then edits your footage into finished cuts.
+- [AI SEO Crew](https://www.reviewramble.com/tools/ai-seo-crew) (3.2/5): Five AI agents that research searches, write sourced articles and publish 50 a month to your site for $49.
+- [CiteRepair](https://www.reviewramble.com/tools/citerepair) (3.2/5): Asks ChatGPT Search, Gemini and Google AI Overviews your buyers' questions, then drafts llms.txt, JSON-LD and page outlines to fill gaps.
+- [Ferrel](https://www.reviewramble.com/tools/ferrel) (3.2/5): Researches, writes and publishes up to 30 SEO articles a month to your site for $99, with homepage claims that do not add up.
+- [Handshakr](https://www.reviewramble.com/tools/handshakr) (3.2/5): UK register of B2B supplier profiles where each claim carries its own evidence and check status, read by AI agents over a free MCP server.
+- [HeyCatch](https://www.reviewramble.com/tools/heycatch) (3.2/5): A daily marketing to-do list and draft factory for solo founders chasing their first paying users without ads.
+- [Hypefy](https://www.reviewramble.com/tools/hypefy) (3.2/5): Influencer campaigns run by AI agents for one fixed budget from €2,500: brief, creator matching, contracts, payment and reporting.
+- [One-Click Launch](https://www.reviewramble.com/tools/one-click-launch) (3.2/5): Paste your website's URL and it lists you on hundreds of launch directories, with a screenshot each and a refund if too few land.
+- [SuperX](https://www.reviewramble.com/tools/superx) (3.2/5): X growth suite with AI post writing, scheduling, analytics, auto-DMs and lead-finding agents, plus a Chrome extension and API.
+- [BlogSEO](https://www.reviewramble.com/tools/blogseo) (3.1/5): Writes and auto-publishes 30 SEO articles a month to your CMS for $97, plus links placed by an automated exchange Google's rules forbid.
+- [Flip Ads](https://www.reviewramble.com/tools/flip-ads) (3.1/5): Paste a product link and it builds, launches and tunes ads on Google, YouTube, Meta and ChatGPT within a daily budget you set.
+- [Rankety](https://www.reviewramble.com/tools/rankety) (3.1/5): Pay-as-you-go website audits for Google and AI search, from $9 for 230 credits, with small print that contradicts itself
+- [Ruby](https://www.reviewramble.com/tools/ruby-app) (3.1/5): A library of ads that keep running, each explained and turned into a prompt for your product; 20 free, then $49.99 a month
+- [Slizo](https://www.reviewramble.com/tools/slizo) (3.1/5): Turns a product URL into six-slide TikTok promos and posts them to your account on a schedule, from $19 a month.
+- [The Engine](https://www.reviewramble.com/tools/the-engine) (3.1/5): An AI caller named Jessica who phones, texts and books your leads, bundled with avatar videos and ads, from $197 a month.
+- [AI Realty](https://www.reviewramble.com/tools/ai-realty) (3.0/5): Pays for property ads in Portugal and Spain in return for part of the agent's commission, at a share it doesn't publish
+- [Reigniter](https://www.reviewramble.com/tools/reigniter) (3.0/5): One credit balance for an app builder, a video ad studio and marketing agents that draft posts and outreach for your approval.
+- [Ecom Agent OS](https://www.reviewramble.com/tools/ecom-agent-os) (2.9/5): A one-off ₹999 download of 16 instruction packs and brand worksheets for running ecommerce marketing jobs inside ChatGPT, Claude or Codex.
+- [GenWrite](https://www.reviewramble.com/tools/genwrite) (2.9/5): Turns a keyword into a long SEO blog post with FAQs, meta tags and links, and can auto-publish it to WordPress or Shopify.
+- [Commentify](https://www.reviewramble.com/tools/commentify) (2.8/5): An AI agent that finds LinkedIn and X posts and comments on them as you, on autopilot if you let it, which LinkedIn says is not allowed.
+- [Fundraisly](https://www.reviewramble.com/tools/fundraisly) (2.8/5): Done-for-you investor outreach: an investor database, warm-intro mapping and cold email run by ex-VC managers, from $5,000 a month.
+- [WickIQ](https://www.reviewramble.com/tools/wickiq) (2.8/5): LinkedIn prospecting and appointment setting for business coaches, with an AI assistant called Wick, from $797 a month.
+- [Fireply](https://www.reviewramble.com/tools/fireply) (2.6/5): A managed bot that finds posts on X and replies from your account in your voice, the kind of automation X's rules ban.
+- [RepGet](https://www.reviewramble.com/tools/repget) (2.6/5): AI articles, social posts and a members' backlink swap for small businesses, priced in euros; the swap is the part Google's rules forbid.
+- [Nullify](https://www.reviewramble.com/tools/nullify) (2.4/5): Done-for-you takedowns of phishing, scam and pirate sites, plus fake reviews and posts, billed only once the content is gone.
+- [RedCopilot](https://www.reviewramble.com/tools/redcopilot) (2.4/5): AI chat and MCP server for finding customers on Reddit, from a company whose main business is selling Reddit accounts.
+- [SimpleSDR](https://www.reviewramble.com/tools/simplesdr) (2.4/5): Pay-as-you-go cold email: it finds leads from your website, writes three-step sequences and sends once you approve.
+
+## Customer support
+
+- [Intercom Fin](https://www.reviewramble.com/tools/intercom-fin) (4.7/5): AI customer agent that answers and resolves support, sales and ecommerce conversations, billed $0.99 per outcome.
+- [Sierra](https://www.reviewramble.com/tools/sierra) (4.5/5): Conversational AI agent platform for large brands, with an agent that builds agents and outcome-based pricing.
+- [Decagon](https://www.reviewramble.com/tools/decagon) (4.4/5): Enterprise AI agents for chat, voice and email, defined in plain-language procedures and sold to large consumer brands.
+- [Pylon](https://www.reviewramble.com/tools/pylon) (4.2/5): Support desk for B2B companies whose customers write in on Slack, Teams and Discord, with AI agents paid for in credits.
+- [Zendesk AI](https://www.reviewramble.com/tools/zendesk-ai) (4.2/5): AI agents, agent copilot and quality checks built into the Zendesk helpdesk, with outcome-based pricing for automated resolutions.
+- [Voiceflow](https://www.reviewramble.com/tools/voiceflow) (4.1/5): A workshop where your own team builds, tests and runs AI support agents for chat and phone, with handoff to your human agents.
+- [Ada](https://www.reviewramble.com/tools/ada) (4.0/5): AI customer service agent platform for enterprises, covering voice, messaging and email with tools and playbooks for complex tasks.
+- [Cheerlink](https://www.reviewramble.com/tools/cheerlink) (4.0/5): A proactive chat widget that pitches the product a shopper is viewing, answers from store content with sources, and checks Shopify orders.
+- [DMCrew](https://www.reviewramble.com/tools/dmcrew) (4.0/5): Sends your link or lesson to people who comment on an Instagram post, and lets an AI agent answer routine questions
+- [Salesforce Agentforce](https://www.reviewramble.com/tools/agentforce) (4.0/5): Salesforce's platform for AI agents that serve customers and help employees, built on top of your Salesforce CRM data.
+- [eesel AI](https://www.reviewramble.com/tools/eesel-ai) (3.9/5): AI support agent that works inside Zendesk, Freshdesk or Intercom, billed by monthly credits rather than per resolution.
+- [Eloqra](https://www.reviewramble.com/tools/eloqra) (3.8/5): A small live chat widget you can answer from Telegram, with an AI that reads your site and replies for a flat $29.99 a month.
+- [Ringvox](https://www.reviewramble.com/tools/ringvox) (3.7/5): An AI receptionist for Irish and UK businesses that answers missed calls and sends you the details, from €59 a month plus VAT.
+- [Yaplet](https://www.reviewramble.com/tools/yaplet) (3.7/5): One AI agent for website chat, phone, email, WhatsApp and newsletters, on a cheap plan plus a few cents for each thing it does.
+- [AnyBot](https://www.reviewramble.com/tools/anybot) (3.6/5): AI agents that answer WhatsApp, Instagram, web chat, SMS and phone calls from one inbox, priced in euros and its own tokens.
+- [Peeve](https://www.reviewramble.com/tools/peeve) (3.6/5): A support agent for web software that answers questions, shows users where to click, and on the $199 plan does the job for them.
+- [EluxAI](https://www.reviewramble.com/tools/eluxai) (3.5/5): A Canadian service that sets up an AI agent to answer the texts customers send your business number, kept apart from marketing campaigns.
+- [Sampan](https://www.reviewramble.com/tools/sampan-club) (3.4/5): A website answer bar and an AI phone agent that share one knowledge base, from a new Malaysian company whose price list has gaps.
+- [Vera](https://www.reviewramble.com/tools/vera) (3.4/5): AI receptionist set up for you: answers missed calls from your own price list and books them into Google Calendar
+- [VoiceFleet](https://www.reviewramble.com/tools/voicefleet) (3.4/5): A ready-made AI receptionist for small firms: forward your number and it answers, books, takes messages and texts you a summary.
+- [AnyChat](https://www.reviewramble.com/tools/anychat) (3.3/5): A shared inbox and chatbot builder pulling WhatsApp, Messenger, Instagram, email and your website widget into one place.
+- [Crafted Workspace AI](https://www.reviewramble.com/tools/crafted-workspace-ai) (3.3/5): One person in upstate New York builds, installs and looks after a chat assistant on your website, for $99, $297 or $997 a month.
+- [Skalix.ai](https://www.reviewramble.com/tools/skalix-ai) (3.3/5): Bengaluru-built AI agents that call Indian leads back within a minute in 12 languages, qualify them and follow up on WhatsApp.
+- [Pulse by OSTINA](https://www.reviewramble.com/tools/pulse-ostina) (3.2/5): Sorts a small firm's shared inbox and drafts replies to customers in Outlook or Gmail, set up for you, for £119 plus VAT a month.
+
+## Data & analytics
+
+- [Hex](https://www.reviewramble.com/tools/hex) (4.5/5): Collaborative data notebook for SQL and Python with AI agents, published data apps and plain-English questions for business users.
+- [DefiLlama](https://www.reviewramble.com/tools/defillama) (4.3/5): The reference ledger for DeFi: free, keyless data on what is locked where, with a $300 API plan once your agent gets busy.
+- [Julius AI](https://www.reviewramble.com/tools/julius-ai) (4.1/5): Chat with your spreadsheets and databases: upload data, ask questions in plain English and get charts and analysis.
+- [ThoughtSpot](https://www.reviewramble.com/tools/thoughtspot) (4.1/5): Enterprise analytics platform where business users ask questions in plain English and the Spotter AI agent answers from company data.
+- [Databricks Genie](https://www.reviewramble.com/tools/databricks-genie) (3.9/5): Databricks' family of AI tools for asking data questions in plain English, building data agents and writing code.
+- [Datarails](https://www.reviewramble.com/tools/datarails) (3.9/5): FP&A software that keeps your Excel models, feeds them governed data and adds AI agents and a connector for Claude and ChatGPT.
+- [Chat2DB](https://www.reviewramble.com/tools/chat2db) (3.8/5): A free database client for 33 databases that writes SQL from plain English, with paid plans that switch the AI on for you.
+- [Klaai](https://www.reviewramble.com/tools/klaai) (3.8/5): Double-entry bookkeeping where Claude files the receipts and nothing reaches your books until you approve it
+- [Numeric](https://www.reviewramble.com/tools/numeric) (3.8/5): Month-end close software for accounting teams, with AI-drafted flux explanations, cash matching and an MCP connector for Claude.
+- [Surf](https://www.reviewramble.com/tools/surf) (3.8/5): A crypto data API built for agents, with prediction markets, wallets and Hyperliquid in one place, priced by the credit.
+- [akta](https://www.reviewramble.com/tools/akta) (3.7/5): Private-company data, news and hiring signals for agents, sold by the credit with a free monthly allowance and an MCP server.
+- [JADBio](https://www.reviewramble.com/tools/jadbio) (3.7/5): No-code AutoML for biomedical data: give it a table of samples and it returns a small, validated, explainable model.
+- [PlotStudio AI](https://www.reviewramble.com/tools/plotstudio) (3.7/5): Mac app whose AI agents plan, code and run a data analysis on your machine, saving each answer as a page of charts and tests.
+- [Simfoni](https://www.reviewramble.com/tools/simfoni) (3.7/5): Procurement software that classifies spend and tracks savings with its Virgil AI, plus Vitesse, a service that pays your small vendors.
+- [AI Health Export](https://www.reviewramble.com/tools/ai-health-export) (3.6/5): An iPhone app that turns Apple Health into tidy CSV files on the device, plus an optional chat that sends your data to Google's Gemini.
+- [Glypse](https://www.reviewramble.com/tools/glypse) (3.6/5): Free search, screening and research across Polymarket and Kalshi, with an MCP server for ChatGPT and Claude. You still place the bets.
+- [Wanderland Intelligence](https://www.reviewramble.com/tools/wanderland-intelligence) (3.6/5): Location intelligence for franchise and expansion teams: maps demographics, competitors and territories against your data, from $100/month.
+- [Nasdaq](https://www.reviewramble.com/tools/nasdaq) (3.5/5): Exchange-grade data through Nasdaq Data Link and its MCP server, if you buy datasets; the free quotes on nasdaq.com are not an API.
+- [OneTradeJournal](https://www.reviewramble.com/tools/onetradejournal) (3.5/5): Free trading journal for Indian markets that syncs with 4 brokers and warns you about revenge trades
+- [Table to Chart](https://www.reviewramble.com/tools/table-to-chart) (3.5/5): Paste a messy table or drop in up to 50 spreadsheets, say what chart you want, and download PNG or SVG; 3 free AI charts a day.
+- [13F.chat](https://www.reviewramble.com/tools/13f-chat) (3.4/5): Ask about a stock or a hedge fund and get an answer built on 13F filings, prices and backtests, with the filing delay spelled out.
+- [Octile](https://www.reviewramble.com/tools/octile) (3.3/5): A read-only layer that maps a finance team's ledgers, CRM, billing and spreadsheets into one model, where rules decide and AI only proposes.
+- [InsuranceOps](https://www.reviewramble.com/tools/insuranceops) (3.1/5): Custom dashboard for insurance agencies: production, commissions, licensing and Medicare compliance, with an AI that asks first.
+- [PWW](https://www.reviewramble.com/tools/pww) (3.1/5): Turns your US and Hong Kong shares and ETFs into a weekly list of what changed, with sources. Free now; the paid plan is not on sale yet.
+- [Yahoo Finance](https://www.reviewramble.com/tools/yahoo-finance) (3.0/5): The free market data every agent tutorial reaches for, with no official API since 2017 and terms that rule out commercial use.
+- [WEKO Pro](https://www.reviewramble.com/tools/weko-pro) (2.0/5): Copy trading, mentor rankings and market tools for forex and crypto traders, linked to brokers including its own sister broker; from $19.99.
+- [MiroFish (mirofish.my and mirofish.homes)](https://www.reviewramble.com/tools/mirofish-app) (1.6/5): Paid hosted 'predict anything' simulations under the MiroFish name, which the open-source project says it never ran or authorised.
+
+## Education
+
+- [MagicSchool AI](https://www.reviewramble.com/tools/magicschool) (4.2/5): AI platform for K-12 schools: 80+ teacher tools free, 50+ supervised student tools on Plus, district privacy contracts.
+- [Busuu](https://www.reviewramble.com/tools/busuu) (4.1/5): Language app with full courses in 14 languages for free, corrections from other learners, and AI speaking practice on the top plan.
+- [Khanmigo](https://www.reviewramble.com/tools/khanmigo) (4.1/5): Khan Academy's AI tutor and teaching assistant: free for teachers, $4 a month for learners and parents.
+- [LingoDeer](https://www.reviewramble.com/tools/lingodeer) (4.1/5): Language app that explains the grammar, best known for Japanese, Korean and Chinese; $14.99 a month or $95.99 a year.
+- [Pimsleur](https://www.reviewramble.com/tools/pimsleur) (4.1/5): Audio language course of 30-minute lessons that make you answer out loud, in 51 languages, with an AI pronunciation coach on Premium.
+- [Speak](https://www.reviewramble.com/tools/speak) (4.1/5): Language app built around speaking out loud, with AI conversation practice and instant feedback on pronunciation and phrasing.
+- [Hiraia](https://www.reviewramble.com/tools/hiraia) (4.0/5): Free offline AI science tutor for Filipino students, in Tagalog and English, with 50,000 facts and an optional on-device tutor.
+- [Duolingo](https://www.reviewramble.com/tools/duolingo) (3.9/5): The most popular language app, now closing its Max tier and folding AI Video Call into Super.
+- [Edform](https://www.reviewramble.com/tools/edform) (3.9/5): Free teaching platform where students join with a code and a name: self-grading quizzes, live games and about 100 AI tools; Pro $3 a month.
+- [Erla](https://www.reviewramble.com/tools/erla) (3.9/5): Phone apps for 22 languages built on short listening, reading and video tasks, with an AI teacher on the paid plan
+- [Knowt](https://www.reviewramble.com/tools/knowt) (3.9/5): Free Quizlet-style flashcards and study modes, with AI that turns your notes, PDFs and lectures into cards for a fee.
+- [MedInterviewLab](https://www.reviewramble.com/tools/medinterviewlab) (3.9/5): Timed mock medical school interviews with a talking AI examiner and marked-up feedback, from $29 for a week.
+- [Babbel](https://www.reviewramble.com/tools/babbel) (3.8/5): Paid language course with short lessons and clear grammar notes in 14 languages, plus a trial version of an AI speaking partner.
+- [Band Score Checker](https://www.reviewramble.com/tools/band-score-checker) (3.8/5): IELTS writing checker that scores essays, reports and letters on all four criteria and fixes your three worst mistakes for free.
+- [Computor](https://www.reviewramble.com/tools/computor) (3.8/5): Graz University of Technology's free Python course platform, with tested exercises and an AI tutor that gives hints, not answers.
+- [HackerTube](https://www.reviewramble.com/tools/hackertube) (3.8/5): Andrej Karpathy's free YouTube-style site of 6,454 videos Hacker News commenters kept recommending, sorted by AI into 150 topics.
+- [Photomath](https://www.reviewramble.com/tools/photomath) (3.8/5): Google's camera maths solver: point your phone at a problem and get the answer with steps, with fuller explanations behind Plus.
+- [Memrise](https://www.reviewramble.com/tools/memrise) (3.7/5): Vocabulary app built on short videos of native speakers, with spaced review and an AI chat partner; free plan, Pro at $61.99 a year.
+- [Printable Graph Paper](https://www.reviewramble.com/tools/printable-graph-paper) (3.7/5): Free browser generator for 34 kinds of graph paper, from square and isometric grids to Smith charts and music staves, saved as vector PDFs.
+- [Quizlet](https://www.reviewramble.com/tools/quizlet) (3.7/5): Flashcard and study app with a vast shared library of sets; AI now turns notes, PDFs and lecture audio into study guides and practice tests.
+- [Rate My Essay](https://www.reviewramble.com/tools/rate-my-essay) (3.7/5): Essay grader that scores a draft out of 100 on five criteria and names the three changes worth most, with a free grade a day.
+- [SajuWorlds](https://www.reviewramble.com/tools/sajuworlds) (3.7/5): Children describe a game and Claude builds it in the browser, while a parent page shows every request, every reply and the cost.
+- [SysRound](https://www.reviewramble.com/tools/sysround) (3.7/5): Spoken system-design mock interviews with an AI interviewer that reads your whiteboard and scores you against the bar for your level.
+- [Unfurl](https://www.reviewramble.com/tools/unfurl) (3.7/5): Turns a YouTube video into a chaptered guide and an action plan, with a tutor that answers only from the video's transcript.
+- [AI Era](https://www.reviewramble.com/tools/ai-era) (3.6/5): A free, open timeline of AI from 1703 to now, by decade and by field, with sources under every event and an MCP server for agents.
+- [AiCoursify](https://www.reviewramble.com/tools/aicoursify) (3.6/5): Turns a topic, document or recording into a full course with lessons, quizzes, narration and an AI presenter on video.
+- [Brainly](https://www.reviewramble.com/tools/brainly) (3.6/5): Homework help app that mixes AI answers, a huge archive of community answers and live tutors, for students from about 13 up.
+- [CELPIP Score Chart](https://www.reviewramble.com/tools/celpip-score-chart) (3.6/5): Free CELPIP converter from raw Listening and Reading answers to levels and CLB, with AI practice grading for Writing and Speaking.
+- [ChessAnalysis](https://www.reviewramble.com/tools/chessanalysis) (3.6/5): Free game review that runs Stockfish in your browser, grades every move and explains your three worst ones in plain words.
+- [InteractPOP](https://www.reviewramble.com/tools/interactpop) (3.6/5): Turns a topic or word list into classroom games and printable worksheets that pupils open without an account
+- [MathSolver](https://www.reviewramble.com/tools/mathsolver) (3.6/5): Browser maths solver that reads a typed problem or a photo and shows numbered, explained steps, from algebra to calculus.
+- [MotLab](https://www.reviewramble.com/tools/motlab) (3.6/5): Practise motivational interviewing on AI clients who push back, with live coaching beside the chat and a short snapshot after each session.
+- [PlayCISO](https://www.reviewramble.com/tools/playciso) (3.6/5): Breach-day simulations, an AI mock interview and board-report coaching for would-be security chiefs, from an unnamed solo founder.
+- [Turnitin AI Writing Detection](https://www.reviewramble.com/tools/turnitin) (3.6/5): The AI checker most students meet, sold only to schools, with cautious scoring and a 2026 dispute over student work.
+- [WellWired](https://www.reviewramble.com/tools/wellwired) (3.6/5): Plain-English AI lessons and a free scam checker for over-50s, plus a £25 course from an operator with no published company details.
+- [DrawLesson](https://www.reviewramble.com/tools/drawlesson) (3.5/5): Turns a photo or a typed idea into a drawing lesson of 4 to 12 steps, next to more than 360 free lessons and camera tracing.
+- [Multiplication Chart Printable](https://www.reviewramble.com/tools/multiplication-chart-printable) (3.5/5): Free browser generator for printable times-table charts and fill-in worksheets, from 5x5 to 100x100, with a link format AI agents can use.
+- [Rosetta Stone](https://www.reviewramble.com/tools/rosetta-stone) (3.5/5): Picture-based language course in 25 options with no translations; the new Sapphire version adds AI chats and drops the lifetime plan.
+- [Unive](https://www.reviewramble.com/tools/unive) (3.5/5): One place to plan a US college application: deadlines, college list, essay feedback, interview practice and scholarships.
+- [Braindump](https://www.reviewramble.com/tools/braindump) (3.4/5): Paste an article or your notes and Braindump pulls out the key ideas, turns them into flashcards, and schedules spaced-repetition reviews.
+- [EnjoyLingo](https://www.reviewramble.com/tools/enjoylingo) (3.4/5): Listens to you say short Mandarin phrases and shows how your tones compare with a native speaker's
+- [Jumpspeak](https://www.reviewramble.com/tools/jumpspeak) (3.4/5): Phone app that gets you speaking a new language out loud from lesson one, with an AI tutor whose minutes are capped unless you pay more.
+- [Math AI Physics Solver](https://www.reviewramble.com/tools/mathai-physics-solver) (3.4/5): Photograph or type a physics problem and get a step-by-step solution, from mechanics to quantum physics.
+- [Cardify](https://www.reviewramble.com/tools/cardify) (3.3/5): An iPhone and iPad notebook for the maths questions a child got wrong: photograph, compare with a worked solution, print a retest.
+- [Frontier Rehearsal](https://www.reviewramble.com/tools/frontier-rehearsal) (3.3/5): Practice questions for engineering and research interviews at AI labs, free to read and paid once to run, with unclear origins.
+- [Gauth](https://www.reviewramble.com/tools/gauth) (3.3/5): Homework app from a ByteDance-linked Singapore company that solves photographed questions step by step, with paid tutors.
+- [Honen](https://www.reviewramble.com/tools/honen) (3.3/5): StudyFetch's course builder turns a topic or your rough notes into lessons, quizzes and an AI tutor, from $200 per instructor a month.
+- [Make AI Flashcards](https://www.reviewramble.com/tools/make-ai-flashcards) (3.3/5): Turns PDF pages or pasted notes into flashcards that each quote their source, with free Anki, CSV and print exports.
+- [VerseBloom](https://www.reviewramble.com/tools/versebloom) (3.1/5): Describe what you are going through and it suggests a Bible passage with a short reflection and prayer; random verses are free.
+- [Homework Helper](https://www.reviewramble.com/tools/homework-helper) (3.0/5): Step-by-step maths and science help with a hints-only mode, at about 10 cents a problem, from an unnamed operator and unnamed AI.
+- [Shinmei Ai](https://www.reviewramble.com/tools/shinmei) (2.9/5): Turns a syllabus and class files into lessons, quizzes and flashcards, on terms written for a social study site
+- [Linkjob AI](https://www.reviewramble.com/tools/linkjob-ai) (1.8/5): Desktop app that listens to live interviews and reads coding tests, then feeds you answers it says screen sharing cannot see.
+
+## Model APIs & hosting
+
+- [Hugging Face](https://www.reviewramble.com/tools/hugging-face) (4.7/5): The main hub for open AI models and datasets, with app hosting, a multi-provider inference API and dedicated endpoints.
+- [OpenRouter](https://www.reviewramble.com/tools/openrouter) (4.6/5): One API and one bill for 800+ AI models from 100+ providers, with automatic fallback between providers.
+- [Claude Developer Platform](https://www.reviewramble.com/tools/claude-developer-platform) (4.5/5): Anthropic's Claude API and Claude Console for keys, billing and prompt testing, with hosted agents and no long-context surcharge.
+- [Modal](https://www.reviewramble.com/tools/modal) (4.5/5): Serverless cloud for running Python and AI workloads on GPUs, billed by the second, with $30 of free compute a month.
+- [Together AI](https://www.reviewramble.com/tools/together-ai) (4.5/5): AI cloud for open models: pay-per-token inference, fine-tuning, dedicated endpoints and rentable GPU clusters in one account.
+- [fal](https://www.reviewramble.com/tools/fal) (4.4/5): API platform for image, video and audio AI models, plus GPUs for custom deployments, billed per output or per hour.
+- [Fireworks AI](https://www.reviewramble.com/tools/fireworks-ai) (4.4/5): Fast hosted inference and fine-tuning for open models like Kimi, DeepSeek, GLM and GPT OSS, from shared API to dedicated GPUs.
+- [Google AI Studio](https://www.reviewramble.com/tools/google-ai-studio) (4.4/5): Google's Gemini AI Studio is free with a daily quota: test prompts, get an API key billed per token, and build and publish small apps.
+- [LM Studio](https://www.reviewramble.com/tools/lm-studio) (4.4/5): Free desktop app that downloads and runs open models on your own computer, with a local server that speaks the OpenAI and Anthropic APIs.
+- [OpenAI API](https://www.reviewramble.com/tools/openai-api) (4.4/5): OpenAI's pay-per-token platform for GPT-6 models, image, voice and transcription, with a habit of retiring the features built around them.
+- [Amazon Bedrock](https://www.reviewramble.com/tools/amazon-bedrock) (4.3/5): AWS's managed model service: Claude, Llama, Qwen, DeepSeek, gpt-oss and Amazon Nova behind one API, inside your AWS account's controls.
+- [Microsoft Foundry](https://www.reviewramble.com/tools/microsoft-foundry) (4.3/5): Azure's platform for models and agents: OpenAI, Anthropic, MAI and thousands more behind one endpoint, with a managed agent runtime.
+- [Runpod](https://www.reviewramble.com/tools/runpod) (4.3/5): GPU cloud with cheap rented pods and serverless workers billed by the second, across more than 30 regions.
+- [Baseten](https://www.reviewramble.com/tools/baseten) (4.2/5): Inference platform for running open and custom models in production, via shared Model APIs or dedicated GPUs in its cloud or yours.
+- [Google Agent Platform (Vertex AI)](https://www.reviewramble.com/tools/vertex-ai) (4.2/5): Google Cloud's model and agent platform, formerly Vertex AI: Gemini, Claude and 200-plus models, tuning and an agent runtime.
+- [Replicate](https://www.reviewramble.com/tools/replicate) (4.2/5): Run thousands of open and commercial AI models, especially image and video, through a simple pay-per-use API.
+- [Cerebras](https://www.reviewramble.com/tools/cerebras) (4.0/5): Inference API on wafer-sized chips that runs open models at thousands of tokens per second, with a small model list.
+- [Groq](https://www.reviewramble.com/tools/groq) (4.0/5): Very fast inference API (GroqCloud) for a small set of open models, with a free tier and low per-token prices.
+- [Morph](https://www.reviewramble.com/tools/morph) (3.9/5): Inference built for coding agents: Fast Apply edits at 10,500 tokens a second, context compaction, code search and open-weight models.
+- [Msty](https://www.reviewramble.com/tools/msty) (3.9/5): Polished desktop app that chats with local and online models side by side; a capable free tier, no telemetry, but closed source.
+- [Atomic Chat](https://www.reviewramble.com/tools/atomic-chat) (3.8/5): Free, open-source app for running open models on your own computer or phone, with more engines than its rivals and analytics on by default.
+- [Lium](https://www.reviewramble.com/tools/lium) (3.8/5): A marketplace of independent GPU hosts: rent anything from an RTX 4090 to a B300 by the second, via web app, CLI, API or MCP.
+- [Ofox](https://www.reviewramble.com/tools/ofox) (3.8/5): Pay-as-you-go API gateway from Singapore with 100+ text, image and video models, strong on Chinese models, at list prices.
+- [SambaNova Cloud](https://www.reviewramble.com/tools/sambanova) (3.8/5): Fast inference API on SambaNova's own dataflow chips, with low gpt-oss prices, a short model list and tight self-serve limits.
+- [xAI API](https://www.reviewramble.com/tools/xai-api) (3.8/5): SpaceXSI's pay-per-use API for Grok text, Imagine image and video, and voice models, with live X search no rival can offer.
+- [BlockRun](https://www.reviewramble.com/tools/blockrun) (3.7/5): One endpoint where an agent pays per call from its own USDC wallet: 124 models, search, prediction-market and on-chain data.
+- [AI Horde](https://www.reviewramble.com/tools/ai-horde) (3.5/5): A free, volunteer-run network where strangers' GPUs generate your images and text, paid for with queue priority instead of money.
+- [EggAPI](https://www.reviewramble.com/tools/eggapi) (3.5/5): One API key and prepaid balance for Nano Banana, GPT Image, Seedream, Seedance, Wan and more, with an MCP server for agents.
+- [EverXCloud](https://www.reviewramble.com/tools/everxcloud) (3.5/5): US GPU marketplace renting B300, H200, RTX PRO 6000 and RTX 5090 by the hour, with one merchant of record per rental.
+- [GenMagic](https://www.reviewramble.com/tools/genmagic) (3.5/5): One prepaid balance for about 450 AI models, including Veo, Seedance and Nano Banana, through a web studio, an OpenAI-style API and MCP.
+- [Straitly](https://www.reviewramble.com/tools/straitly) (3.5/5): Prepaid API gateway with one key for more than 100 AI models, billed at up to 20% under the makers' list prices.
+- [Hackrouter](https://www.reviewramble.com/tools/hackrouter) (3.4/5): Pay-as-you-go gateway for DeepSeek, GLM, Kimi and Qwen models, including uncensored versions, through OpenAI- and Anthropic-compatible APIs.
+- [Hostinger AI Router](https://www.reviewramble.com/tools/hostinger-ai-router) (3.4/5): Hostinger's model gateway: one key and one credit balance for 171 models, with fallback, per-key spend limits and a usage dashboard.
+- [QIT](https://www.reviewramble.com/tools/qit) (3.4/5): Pay-as-you-go access to 407 AI models and rented GPUs from a young company that also builds container data centres
+- [Sonilo Lab](https://www.reviewramble.com/tools/sonilo-lab) (3.3/5): Sonilo's researchers post-train Seedance or MiniMax on footage you own and serve it on a private endpoint only you can call.
+- [MartLLM](https://www.reviewramble.com/tools/martllm) (3.2/5): Open market where outside sellers resell AI model access, often far below the maker's price, through one API key
+- [Kinovi](https://www.reviewramble.com/tools/kinovi) (3.0/5): One prepaid balance for 52 video, image and audio model routes, with a REST API, a browser studio and an MCP server, priced well under fal.
+- [Tiiny Pocket](https://www.reviewramble.com/tools/tiiny-pocket) (3.0/5): Phone-sized box with 80 GB of memory that runs open models offline for your laptop; its 120B claim holds only for short prompts.
+- [DreamTo](https://www.reviewramble.com/tools/dreamto) (2.9/5): One key and one prepaid balance for 111 video, image, text and audio models, priced well below fal on several of them
+- [ImgAPI](https://www.reviewramble.com/tools/imgapi) (2.8/5): One asynchronous API for GPT Image, Nano Banana and Seedream at a fraction of list price, run by a Shenzhen media company.
+- [SeedRouter](https://www.reviewramble.com/tools/seedrouter) (2.8/5): One API key for 62 models from OpenAI, Anthropic, Google and ByteDance, often far below list price, from a company that never names itself.
+- [ToAPIs](https://www.reviewramble.com/tools/toapis) (2.8/5): One key and one balance for many companies' AI models, often far below list price, with no word on where the access comes from
+- [TokLab](https://www.reviewramble.com/tools/toklab) (2.8/5): One prepaid API key for 104 image, video, language and audio models, priced well under list and free when a request fails.
+- [reAPI](https://www.reviewramble.com/tools/reapi) (2.7/5): A pay-as-you-go aggregator selling image, video, language and audio models below list price through one endpoint.
+- [Wan API](https://www.reviewramble.com/tools/wan-api) (2.7/5): An unofficial reseller of Alibaba's Wan 3.0 and ByteDance's Seedance video models, at about half the list price.
+- [RouteMux](https://www.reviewramble.com/tools/routemux) (2.6/5): OpenAI-compatible gateway reselling GPT, Claude, Gemini, Kling and MiniMax at up to 85% below list price, from a prepaid wallet.
+- [SJolt](https://www.reviewramble.com/tools/sjolt) (2.6/5): One key for 66 image, video, audio and language models, with Claude at 60% off and no word on where the access comes from
+- [OneHop](https://www.reviewramble.com/tools/onehop) (2.4/5): Prepaid API for Claude, GPT, Gemini, image and video models at up to 85% off list price, from a Singapore firm set up in 2026.
+- [xxapi](https://www.reviewramble.com/tools/xxapi) (1.8/5): A Chinese-language API relay that resells Claude, GPT, Gemini and Grok at 4.3% to 65% of list price, with no named operator.
+- [APInex](https://www.reviewramble.com/tools/apinex) (1.5/5): Anonymous API reseller listing Claude Opus 5.5 at $0.50 per million tokens, far below Anthropic's price, with no word on where requests go.
+- [OpenCode Go (opencodego.homes)](https://www.reviewramble.com/tools/opencode-go) (1.0/5): A copy of OpenCode's $10 Go plan page on an unrelated domain, whose own terms say paying may get you a demo queue.
+
+## Documents & web data
+
+- [Reducto](https://www.reviewramble.com/tools/reducto) (4.3/5): Document parsing and extraction API built for accuracy on long, messy files, with on-premises deployment for enterprises.
+- [DataForSEO](https://www.reviewramble.com/tools/dataforseo) (4.2/5): DataForSEO sells SEO data by the request: Google results from $0.0006 a page, keywords, backlinks and AI answers, no subscription.
+- [LlamaParse](https://www.reviewramble.com/tools/llamaparse) (4.2/5): LlamaIndex's hosted document parsing platform (formerly LlamaCloud), with four price tiers from plain text to agentic vision parsing.
+- [Mistral OCR](https://www.reviewramble.com/tools/mistral-ocr) (4.2/5): Mistral's document-reading API: Markdown, tables and page locations from PDFs and Office files in 170 languages, at $4 per 1,000 pages.
+- [Octen](https://www.reviewramble.com/tools/octen) (4.2/5): A web search API for AI agents that leads an independent quality ranking and starts at $1 per 1,000 searches.
+- [Apify](https://www.reviewramble.com/tools/apify) (4.1/5): Cloud platform for running scrapers and browser automations, with a store of ready-made 'Actors' for hard-to-scrape sites.
+- [Context.dev](https://www.reviewramble.com/tools/context-dev) (4.1/5): Web scraping, crawling and search API for AI agents, with company brand data on the same credits. Formerly Brand.dev.
+- [Azure Document Intelligence](https://www.reviewramble.com/tools/azure-document-intelligence) (4.0/5): Microsoft's document reading and form extraction service: cheap plain OCR, ready-made invoice and ID models, and offline containers.
+- [Google Document AI](https://www.reviewramble.com/tools/google-document-ai) (4.0/5): Google Cloud's document service: OCR that reads print and handwriting, layout parsing for RAG, and Gemini-based extraction by the page.
+- [Jina Reader](https://www.reviewramble.com/tools/jina-reader) (4.0/5): Put r.jina.ai/ in front of any URL and get the page back as clean Markdown, with a search endpoint alongside.
+- [TinyFish](https://www.reviewramble.com/tools/tinyfish) (4.0/5): Free web search and page-fetch APIs for AI agents, with a paid browser agent that fills forms and logs in for you.
+- [Bank Statement Converter](https://www.reviewramble.com/tools/bank-statement-converter) (3.9/5): Turns bank statement PDFs into CSV, Excel or QuickBooks files inside your browser, free for text PDFs, with paid AI for scans.
+- [Diffbot](https://www.reviewramble.com/tools/diffbot) (3.9/5): Turns articles, product pages and forum threads into structured JSON, and sells queries over a graph of 10 billion web entities.
+- [Litescrape](https://www.reviewramble.com/tools/litescrape) (3.9/5): SERP and web data API at a flat $0.15 per 1,000 requests: Google, Bing, Maps, shops, social and job boards as JSON.
+- [SearchApi](https://www.reviewramble.com/tools/searchapi) (3.9/5): Google, Bing, YouTube, Amazon and about a hundred other result pages as JSON, at less than a third of SerpApi's entry price per search.
+- [AnyAPI](https://www.reviewramble.com/tools/anyapi) (3.8/5): One key and one dollar wallet for about 500 social, search and enrichment data APIs, with automatic failover between providers.
+- [SerpApi](https://www.reviewramble.com/tools/serpapi) (3.8/5): A veteran SERP API that returns Google results as JSON, free for 250 searches a month, from $25 after, and two rounds up on Google in court.
+- [ScanRead.ai](https://www.reviewramble.com/tools/scanread) (3.7/5): Free OCR for photos, scans and handwriting in over 100 languages, built on open models and its own servers
+- [cloro](https://www.reviewramble.com/tools/cloro) (3.6/5): An API that asks ChatGPT, Gemini, Google AI Mode and others your question as an anonymous visitor and returns the answer and its citations.
+- [FinFileConverter](https://www.reviewramble.com/tools/finfileconverter) (3.6/5): Converts digital and scanned bank statements to Excel, CSV, QuickBooks and Xero, and checks every row against the running balance.
+- [imagetolatex](https://www.reviewramble.com/tools/imagetolatex) (3.6/5): Turns a photo or screenshot of a formula into LaTeX or an editable Word equation, with three free conversions a day.
+- [Pangolinfo Amazon Scraper API](https://www.reviewramble.com/tools/pangolinfo) (3.6/5): Amazon-only scraping API that turns product, search, seller and Best Sellers pages into JSON, with ZIP-code targeting.
+- [TikHub](https://www.reviewramble.com/tools/tikhub) (3.6/5): Pay-per-request social media data API covering TikTok, Douyin, Xiaohongshu, Weibo and WeChat alongside Instagram, YouTube and X.
+- [BookkeepingConverter](https://www.reviewramble.com/tools/bookkeepingconverter) (3.5/5): Converts bank statement PDFs to Excel, CSV, QuickBooks and 35 more formats in your browser, checking every balance.
+- [MrScraper](https://www.reviewramble.com/tools/mrscraper) (3.5/5): AI-assisted scraping API with residential proxies, a visual scraper builder and fixed-price scrapers for shops, travel sites and Google.
+- [OmniDoc](https://www.reviewramble.com/tools/omnidoc) (3.5/5): Translates whole PDFs, Office files and scans with the layout kept, free of charge, and adds an offline office suite
+- [SwifDoo PDF](https://www.reviewramble.com/tools/swifdoo-pdf) (3.5/5): Windows PDF editor sold as a one-off licence, with a separate AI add-on that summarises, translates and answers questions on files.
+- [GMapsScraper](https://www.reviewramble.com/tools/gmapsscraper) (3.4/5): Turns a Google Maps search into a spreadsheet of businesses, with 1,000 free results a month and legal risks that stay with you.
+- [LightPDF](https://www.reviewramble.com/tools/lightpdf) (3.4/5): Cheap all-round PDF toolkit that also chats with your documents, sharpens blurry scans and rewrites text inside images.
+- [Linnk AI](https://www.reviewramble.com/tools/linnk) (3.3/5): Translates PDFs, Word files and slides into 154 languages with the layout kept, and previews 3 pages for free
+- [Search1API](https://www.reviewramble.com/tools/search1api) (3.3/5): A one-person web search, news and crawl API for agents, at under $1 per 1,000 calls, with its own MCP server and few published guarantees.
+- [Silkline Data](https://www.reviewramble.com/tools/silkline) (3.3/5): Pay-per-record API and MCP server for public posts, comments, products and creator data from Chinese and global platforms.
+- [XCrawl](https://www.reviewramble.com/tools/xcrawl) (3.3/5): Scraping API that turns pages and Google results into Markdown or JSON for AI apps, cheap per page, with thin legal paperwork.
+- [NeuLume OCR](https://www.reviewramble.com/tools/neulume) (3.2/5): Reads the subtitles burned into a video, or the text in a batch of images, and gives you an editable file
+
+## LLMOps & evals
+
+- [Braintrust](https://www.reviewramble.com/tools/braintrust) (4.3/5): A hosted platform for evaluating and tracing LLM apps and agents, built around experiments, scorers and online scoring of production logs.
+- [Pydantic Logfire](https://www.reviewramble.com/tools/pydantic-logfire) (4.3/5): OpenTelemetry tracing for your whole app, LLM calls included, from the Pydantic team: 10 million records free, then $2 per million.
+- [Google Model Armor](https://www.reviewramble.com/tools/google-model-armor) (4.2/5): Google Cloud's screening API for prompts and replies: injection, harmful content, leaked secrets and bad links, at $0.10 per million tokens.
+- [LangSmith](https://www.reviewramble.com/tools/langsmith) (4.2/5): LangChain's hosted platform for tracing, evaluating and deploying LLM agents, deepest for LangGraph but usable with any framework.
+- [Arize AX](https://www.reviewramble.com/tools/arize-ax) (4.1/5): Arize's hosted platform for tracing, testing and improving AI agents, now owned by Dynatrace.
+- [Azure AI Content Safety](https://www.reviewramble.com/tools/azure-ai-content-safety) (4.1/5): Microsoft's screening API: harm scores for text and images, Prompt Shields against injection, plus grounding and agent checks.
+- [Datadog LLM Observability](https://www.reviewramble.com/tools/datadog-llm-observability) (4.0/5): Datadog's tracing, evaluation and experiment tool for LLM apps and agents, billed only on model calls and tied into the rest of Datadog.
+- [Lakera Guard (Check Point AI Guardrails)](https://www.reviewramble.com/tools/lakera-guard) (4.0/5): A hosted API that screens prompts, retrieved content and model output for injection, data leaks and policy breaks, now sold by Check Point.
+- [Oumi](https://www.reviewramble.com/tools/oumi) (3.8/5): A hosted platform where an AI agent, FAiE, plans the evaluations, data and training runs that turn an open model or agent into your own.
+- [Enigma Vault](https://www.reviewramble.com/tools/enigma-vault) (3.7/5): Tokenisation APIs for cards, fields and files, plus a proxy that hides personal data from LLMs and checks on AI answers.
+- [Noveum](https://www.reviewramble.com/tools/noveum) (3.7/5): Traces production AI agents, scores them with 112 published evaluators and ranks failures to fix first, voice agents included.
+- [Splunk Agent Observability](https://www.reviewramble.com/tools/splunk-agent-observability) (3.7/5): The former Galileo, now part of Splunk: agent tracing, evaluations, Luna judge models and runtime guardrails, sold by annual quote.
+- [Overmind](https://www.reviewramble.com/tools/overmind) (3.6/5): Turns your AI agent's production traces into a small fine-tuned model you own, and tests it against the model you pay for today.
+- [AI Model Tester](https://www.reviewramble.com/tools/ai-model-tester) (2.8/5): Guesses which model sits behind a chatbot or API from the numbers it writes; a free reskin of an open-source detector.
+
+## Developer infrastructure
+
+- [Supabase](https://www.reviewramble.com/tools/supabase) (4.5/5): Supabase is a hosted Postgres database with sign-in, file storage, realtime and vector search: the backend most AI-built apps sit on.
+- [AssemblyAI](https://www.reviewramble.com/tools/assemblyai) (4.4/5): Speech-to-text API with promptable Universal models from $0.15 an hour, plus a voice agent API and LLM gateway.
+- [E2B](https://www.reviewramble.com/tools/e2b) (4.4/5): Disposable Firecracker microVMs for AI agents to run code in, billed by the second, with an open-source runtime.
+- [Neon](https://www.reviewramble.com/tools/neon) (4.4/5): Hosted Postgres that switches off when idle and makes instant copies of a database for testing, with a free plan for up to 100 projects.
+- [Convex](https://www.reviewramble.com/tools/convex) (4.3/5): A hosted backend for apps: you write database queries in TypeScript and every screen updates live, with a free plan for up to 6 developers.
+- [Nango](https://www.reviewramble.com/tools/nango) (4.3/5): Source-available OAuth and API layer that stores your users' tokens for 1,800+ APIs and runs agent tool calls on them.
+- [Recall.ai](https://www.reviewramble.com/tools/recall-ai) (4.3/5): Meeting bot API for Zoom, Meet and Teams at $0.50 per recorded hour with no subscription; startups pay $0.25, Enterprise is custom.
+- [Roboflow](https://www.reviewramble.com/tools/roboflow) (4.3/5): Label images, train a detection model and deploy it to the cloud or your own cameras, all in one computer-vision platform.
+- [Appwrite](https://www.reviewramble.com/tools/appwrite) (4.2/5): An open-source backend with sign-in, databases, file storage, functions and website hosting, on Appwrite's cloud or your own server.
+- [Docker Sandboxes](https://www.reviewramble.com/tools/docker-sandboxes) (4.2/5): A small virtual machine for each coding agent, so Claude Code or Codex can run without asking and still not reach the rest of your laptop.
+- [Pinecone](https://www.reviewramble.com/tools/pinecone) (4.2/5): Fully managed serverless vector database with hosted embeddings, reranking and full-text search, billed by reads, writes and storage.
+- [Sourcegraph](https://www.reviewramble.com/tools/sourcegraph) (4.2/5): Enterprise code search and AI Deep Search across every repo, now sold as codebase context for other coding agents.
+- [turbopuffer](https://www.reviewramble.com/tools/turbopuffer) (4.2/5): Serverless vector and full-text search built on object storage, cheap at huge scale if you can live with cold-query latency.
+- [Amazon Bedrock AgentCore](https://www.reviewramble.com/tools/amazon-bedrock-agentcore) (4.1/5): AWS hosting for AI agents: a private microVM per session for up to 8 hours, no CPU charge while it waits, recovery left to you.
+- [Cloudflare Browser Run](https://www.reviewramble.com/tools/cloudflare-browser-run) (4.1/5): Cloudflare's hosted headless Chrome, billed by the browser hour, with Kitesurf, a lighter engine for agents, free in beta.
+- [Macswarm](https://www.reviewramble.com/tools/macswarm) (4.1/5): Hosted Apple-silicon Mac Pods with Xcode and the iOS Simulator for Claude Code and Codex agents; 3 free Pod-hours, then $0.80/hour.
+- [Microsoft Entra Agent ID](https://www.reviewramble.com/tools/microsoft-entra-agent-id) (4.1/5): Microsoft's identity layer for AI agents: each agent gets its own Entra sign-in, and a sidecar container keeps secrets out of agent code.
+- [Scalekit AgentKit](https://www.reviewramble.com/tools/scalekit) (4.1/5): Agent auth service that holds users' OAuth tokens and runs tool calls in 1,100+ apps, hosted in the US or EU or self-hosted.
+- [Spacefast](https://www.reviewramble.com/tools/spacefast) (4.1/5): Automattic's host for AI-built apps: your agent publishes, Spacefast supplies the link, database, domain and rollbacks.
+- [Zep](https://www.reviewramble.com/tools/zep) (4.1/5): Hosted temporal knowledge graph for agent memory, built on the open-source Graphiti, with free retrieval and billing per message stored.
+- [Headroom](https://www.reviewramble.com/tools/headroom) (4.0/5): Shrinks tool output, logs and JSON before they reach the model, as a library, a local proxy, an agent wrapper or an MCP server.
+- [PagerDuty](https://www.reviewramble.com/tools/pagerduty) (4.0/5): On-call and incident platform, now with Paige, an AI agent that reads your logs, code and past incidents to propose a cause.
+- [Supermemory](https://www.reviewramble.com/tools/supermemory) (4.0/5): Hosted memory and document search API that keeps a profile of each user, with plug-ins for coding agents and a free local server.
+- [Canopy API](https://www.reviewramble.com/tools/canopy-api) (3.9/5): A single API key gets you REST, GraphQL and MCP access to live Amazon product, price and sales data, no affiliate approval needed.
+- [Truto](https://www.reviewramble.com/tools/truto) (3.9/5): Pass-through integration API with 30 unified APIs and an MCP server per customer account, priced at $5 per 100,000 calls.
+- [jsonl.co](https://www.reviewramble.com/tools/jsonl-co) (3.8/5): Free in-browser viewer, validator and converter for JSONL files up to 1GB, with an OpenAI fine-tuning format check and a VS Code extension.
+- [Offstage Cloud](https://www.reviewramble.com/tools/offstage-cloud) (3.8/5): Disposable macOS sandboxes on Mac Studio hardware that AI agents create by API, for Xcode builds, tests and clicking through real apps.
+- [Base64decode.run](https://www.reviewramble.com/tools/base64decode-run) (3.6/5): A free Base64 decoder that runs entirely in your browser tab, with no file ever sent to a server.
+- [HOL Plugins](https://www.reviewramble.com/tools/hol-plugins) (3.6/5): Free directory of Claude Code, Codex and Cursor plugins that scans each one and scores it out of 100; it says a scan is not a guarantee.
+- [LogBrew](https://www.reviewramble.com/tools/logbrew) (3.6/5): Errors, logs, traces, metrics and product analytics in one place, readable by your coding agent over MCP, with a very large free tier.
+- [NovaCortex](https://www.reviewramble.com/tools/novacortex) (3.6/5): Self-hosted, MCP-native memory for AI agents with typed memories and graph retrieval, free under Apache-2.0 with a $10 Pro licence.
+- [NVCL AI](https://www.reviewramble.com/tools/nvcl-ai) (3.6/5): Closed-source, self-hosted inference engine for open models with its own GPU kernels and an OpenAI-compatible API.
+- [OpenAI ChatKit](https://www.reviewramble.com/tools/openai-chatkit) (3.6/5): OpenAI's open-source chat interface kit: a ready-made embed with widgets, file uploads and streaming, wired to an agent you host.
+- [TaskPriced](https://www.reviewramble.com/tools/taskpriced) (3.6/5): A free, dated price ledger and cost calculator for GPT, Claude, Gemini and Muse models, plus a usage-CSV audit that runs in your browser.
+- [ZeroClick](https://www.reviewramble.com/tools/zeroclick) (3.6/5): Puts a storefront in front of your API so AI agents can find it, pay per call by x402, MPP or card, and settle into Stripe, for 5%.
+- [Glasshand](https://www.reviewramble.com/tools/glasshand) (3.5/5): Rents your AI agent a real iPhone or Mac in a data centre, which it sees in screenshots and drives with taps and keys over an API.
+- [Monospace](https://www.reviewramble.com/tools/monospace) (3.5/5): Self-hosted layer from the Directus team that gives each AI agent its own key, row-level rules and an audit trail over live databases.
+- [VamiBlue](https://www.reviewramble.com/tools/vamiblue) (3.5/5): A German workspace for checking security alerts and investigating break-ins, which you can run offline and with the AI switched off
+- [AI Reset](https://www.reviewramble.com/tools/ai-reset) (3.4/5): A free tracker that logs when Codex, Claude and Gemini reset their usage limits, with a timestamp and source link for each entry.
+- [ByteRover](https://www.reviewramble.com/tools/byterover) (3.4/5): Search over your team's files for people and agents that returns the passage and its page, paid per search from a prepaid balance.
+- [Cloudbrowser](https://www.reviewramble.com/tools/cloudbrowser) (3.4/5): A cloud Chrome for your agent that keeps its logins between runs, with pause, fork and live view; cheap, but its operator is unnamed.
+- [Hume AI](https://www.reviewramble.com/tools/hume-ai) (3.4/5): Answers plain-language questions about a recording, from emotion to background noise; Hume's voice products closed on 13 November.
+- [VamiPosture](https://www.reviewramble.com/tools/vamiposture) (3.4/5): Reads the security settings of Claude, the OpenAI API and Microsoft 365 Copilot, and keeps dated proof of each one for an audit
+- [Fiund](https://www.reviewramble.com/tools/fiund) (3.2/5): Broker that licenses podcasters' recordings to AI teams for a 50/50 split. Candid contract; no buyer, price or volume is published.
+- [Shirudo](https://www.reviewramble.com/tools/shirudo) (3.2/5): Cisco and OpenAI's open-source Linux runtime that lets an AI agent write signed, temporary shields against an exploit until the patch lands.
+- [RetainDB](https://www.reviewramble.com/tools/retaindb) (2.9/5): Hosted memory API for AI agents and apps, with typed memories, hybrid search and an open-source local edition for coding agents.
+- [Pruent](https://www.reviewramble.com/tools/pruent) (2.3/5): Rents you a private, hosted copy of the ARTEX AI hacking tool for $100 a month, from an operator that names no company or country.
+- [ARTEX (artex.lol)](https://www.reviewramble.com/tools/artex-lol) (1.4/5): A hosted console for ARTEX, the AI attack tool behind this autumn's bank hacks, sold by an anonymous site with a dead GitHub link.
+
+[Suggest a listing](https://www.reviewramble.com/submit-tool) · [Contributing guidelines](../CONTRIBUTING.md) · [License (CC BY 4.0)](../LICENSE)

@@ -1,0 +1,1063 @@
+# GitHub Repos
+Open-source AI projects, tools, frameworks, and developer infrastructure.
+
+[Back to the main directory](../README.md) · [Browse live reviews](https://www.reviewramble.com/github-repos)
+
+Snapshot: **December 31, 2026** · **1,000 reviewed entries** and **4 unrated submissions**. Ratings and descriptions are from the published ReviewRamble directory. Each reviewed entry links to its full review; source or website links are included where available.
+
+## Contents
+
+- [Run models locally](#run-models-locally) (75)
+- [Agent frameworks](#agent-frameworks) (136)
+- [RAG & data](#rag--data) (82)
+- [Training & fine-tuning](#training--fine-tuning) (22)
+- [Chat apps & UIs](#chat-apps--uis) (181)
+- [Coding agents](#coding-agents) (63)
+- [Image & video](#image--video) (71)
+- [Evaluation](#evaluation) (22)
+- [Gateways, observability & guardrails](#gateways-observability--guardrails) (56)
+- [Agent skills & plugins](#agent-skills--plugins) (137)
+- [Coding-agent tools](#coding-agent-tools) (137)
+- [Learning resources](#learning-resources) (22)
+
+## Run models locally
+
+- [llama.cpp](https://www.reviewramble.com/github-repos/llama-cpp) (4.8/5): C/C++ engine for running LLMs locally on CPUs, Apple silicon and most GPUs, home of the GGUF model format.
+- [vLLM](https://www.reviewramble.com/github-repos/vllm) (4.7/5): High-throughput LLM serving engine for GPUs, with an OpenAI-compatible server and wide model support.
+- [Ollama](https://www.reviewramble.com/github-repos/ollama) (4.6/5): One-command tool for downloading and running open LLMs locally, with a REST API and optional paid cloud models.
+- [tiktoken](https://www.reviewramble.com/github-repos/tiktoken) (4.5/5): OpenAI's fast BPE tokeniser: exact token counts for GPT models, and only an approximation for Claude, Gemini or Llama.
+- [K3s](https://www.reviewramble.com/github-repos/k3s) (4.4/5): Conformant Kubernetes in a single binary under 100 MB, a sound base for GPU inference on a few machines or at the edge.
+- [MLX](https://www.reviewramble.com/github-repos/mlx) (4.4/5): Apple's array framework for machine learning on Apple silicon, now with a CUDA build; the engine behind mlx-lm and many Mac LLM apps.
+- [SGLang](https://www.reviewramble.com/github-repos/sglang) (4.4/5): Fast serving framework for LLMs and multimodal models, built around RadixAttention prefix caching.
+- [WhisperX](https://www.reviewramble.com/github-repos/whisperx) (4.4/5): Whisper with word-level timestamps and speaker labels added: the default open pipeline for transcripts you need to line up with audio.
+- [audio.cpp](https://www.reviewramble.com/github-repos/audio-cpp) (4.3/5): A llama.cpp-style C++ runtime for 110+ local audio model families: TTS, voice cloning, ASR, diarisation, separation and music.
+- [CTranslate2](https://www.reviewramble.com/github-repos/ctranslate2) (4.3/5): C++ and Python inference engine for Transformer models, built for fast translation and speech-to-text on CPU and GPU.
+- [faster-whisper](https://www.reviewramble.com/github-repos/faster-whisper) (4.3/5): Whisper speech-to-text reimplemented on CTranslate2: up to 4 times faster than OpenAI's version at the same accuracy, on your own machine.
+- [oMLX](https://www.reviewramble.com/github-repos/omlx) (4.3/5): Mac menu-bar LLM server on MLX that keeps the KV cache on your SSD, so coding agents stop re-reading their whole conversation.
+- [OpenVINO](https://www.reviewramble.com/github-repos/openvino) (4.3/5): Intel's open-source toolkit for converting, compressing and running models on Intel CPUs, GPUs and NPUs, plus ARM CPUs.
+- [TimesFM](https://www.reviewramble.com/github-repos/timesfm) (4.3/5): Google Research's pre-trained forecasting model: hand it a history, get point and quantile forecasts with no training.
+- [colibri](https://www.reviewramble.com/github-repos/colibri) (4.2/5): Pure-C engine that runs huge mixture-of-experts models on ordinary PCs by streaming experts from disk, plus a Jev-compatible decision API.
+- [DFlash](https://www.reviewramble.com/github-repos/dflash) (4.2/5): Ready-made helper models that guess a block of words at once, so your local model writes faster, mostly on code and maths.
+- [llama-cpp-python](https://www.reviewramble.com/github-repos/llama-cpp-python) (4.2/5): Python bindings for llama.cpp that load GGUF models in-process and can serve them over an OpenAI-style API.
+- [MLX-Audio](https://www.reviewramble.com/github-repos/mlx-audio) (4.2/5): A free toolkit that runs speech, transcription and music models on a Mac, with nothing sent to the cloud.
+- [WhisperLiveKit](https://www.reviewramble.com/github-repos/whisperlivekit) (4.2/5): Self-hosted live transcription server with speaker labels and translation, compatible with OpenAI and Deepgram clients
+- [Cog](https://www.reviewramble.com/github-repos/cog) (4.1/5): Replicate's open-source tool that turns a model and a short YAML file into a GPU-ready Docker image with an HTTP API.
+- [DwarfStar (ds4)](https://www.reviewramble.com/github-repos/ds4) (4.1/5): antirez's C inference engine for a handful of large open models, DeepSeek V4 Flash first, on 96 GB-plus Macs, DGX Spark and Strix Halo.
+- [HarmoChrono](https://www.reviewramble.com/github-repos/harmochrono) (4.1/5): Open audio models that clean noise, split vocals from instrumentals, or keep one speaker from a voice sample, running on CPU or in-browser.
+- [LocalAI](https://www.reviewramble.com/github-repos/localai) (4.1/5): Self-hosted server that answers OpenAI and Anthropic API calls with local models for text, speech, images and video, on CPU or GPU.
+- [SIE (Superlinked Inference Engine)](https://www.reviewramble.com/github-repos/superlinked-sie) (4.1/5): Superlinked's Apache 2.0 server for the small models around an agent (embeddings, rerankers, OCR, extraction, guards) on one GPU cluster.
+- [Basalt](https://www.reviewramble.com/github-repos/basalt) (4.0/5): Local inference engine built only for NVIDIA Blackwell cards: runs big MoE models on one RTX 50-series GPU by parking experts in RAM.
+- [BentoML](https://www.reviewramble.com/github-repos/bentoml) (4.0/5): Python library that turns an inference script into a typed API server and Docker image, with optional paid hosting.
+- [DSpine](https://www.reviewramble.com/github-repos/dspine) (4.0/5): Tencent's draft models for faster LLM serving, roughly tripling Qwen3.8-27B agent throughput in its own replays and now supported in vLLM.
+- [FreeToken](https://www.reviewramble.com/github-repos/freetoken) (4.0/5): A serving engine for very large mixture-of-experts models on consumer NVIDIA GPUs, splitting experts across GPU, CPU and system memory.
+- [KServe](https://www.reviewramble.com/github-repos/kserve) (4.0/5): CNCF Kubernetes platform that serves both classic ML models and LLMs, with scale-to-zero and an OpenAI-compatible API.
+- [llmfit](https://www.reviewramble.com/github-repos/llmfit) (4.0/5): Rust CLI and TUI that reads your CPU, RAM and GPU and ranks which open models will run, with speed estimates you can check.
+- [Lucebox](https://www.reviewramble.com/github-repos/lucebox) (4.0/5): C++ inference engine for AMD's R9700 and Ryzen AI MAX+ that splits large MoE models across both chips, with speculative decoding throughout.
+- [Strata](https://www.reviewramble.com/github-repos/strata) (4.0/5): Runs NemoChonk-Nano, Qwen4, Qwen3.8-Flash-Next and other MoE models on one gaming GPU by splitting experts across VRAM, RAM and SSD.
+- [TensorRT-LLM](https://www.reviewramble.com/github-repos/tensorrt-llm) (4.0/5): NVIDIA's library for optimized LLM inference on its GPUs, with a Python API and production runtimes.
+- [AnyJev](https://www.reviewramble.com/github-repos/anyjev) (3.9/5): Nokia research library that reads calibrated, typed decisions from any open LLM's next-token scores, plus its own Tacit models.
+- [Foundry Local](https://www.reviewramble.com/github-repos/foundry-local) (3.9/5): Microsoft's on-device model runtime: a 20 MB SDK that ships a curated, quantised model catalogue inside your app, on NPU, GPU or CPU.
+- [Kyojin](https://www.reviewramble.com/github-repos/kyojin) (3.9/5): An ExLlamaV3 fork tuned to serve 100 GB-class open models such as GLM-5.3-Flash on one AMD Strix Halo box, an RTX card or a Mac Studio.
+- [llamafile](https://www.reviewramble.com/github-repos/llamafile) (3.9/5): Packages an LLM and its runtime into a single executable file that runs on most operating systems without installing anything.
+- [Locals](https://www.reviewramble.com/github-repos/locals) (3.9/5): Mac model server built for many agents at once, answering OpenAI, Anthropic and Ollama requests up to about 3x faster than mlx-lm.
+- [Mesh LLM](https://www.reviewramble.com/github-repos/mesh-llm) (3.9/5): Pools GPUs and memory across machines into one OpenAI-compatible local API, splitting models too big for one box by layer.
+- [openset-llm](https://www.reviewramble.com/github-repos/openset-llm) (3.9/5): CPU-only engine that runs PrismML's ternary Bonsai 2 27B in 8 GB of RAM, with an OpenAI-compatible server and no GPU.
+- [Project Maya](https://www.reviewramble.com/github-repos/project-maya) (3.9/5): Engine, server and dashboard that run DeepSeek-V4.1-Flash, GLM-5.3 and other huge MoE models on home GPUs, streaming experts from SSD.
+- [VibeVoice](https://www.reviewramble.com/github-repos/vibevoice) (3.9/5): Microsoft's MIT-licensed voice family: hour-long and streaming ASR, a real-time TTS, and a long-form TTS whose code was pulled.
+- [SoloSpec](https://www.reviewramble.com/github-repos/solospec) (3.8/5): NVIDIA add-on that lets a model draft its own next words, roughly tripling Qwen3.8-27B speed for one user on a short list of setups.
+- [TensorFold](https://www.reviewramble.com/github-repos/tensorfold) (3.8/5): A single Zig binary that serves local models on Macs, NVIDIA and AMD GPUs, with exact drafting and a key required to stay running.
+- [TurboFieldfare](https://www.reviewramble.com/github-repos/turbo-fieldfare) (3.8/5): Swift and Metal engine that runs Gemma 4 26B-A4B in about 2 GB of RAM by streaming experts from the SSD, at 3 to 7 tokens/s on 8 GB Macs.
+- [Cactus](https://www.reviewramble.com/github-repos/cactus) (3.7/5): One pip package for Cactus's tiny on-device models: Needle for tool calls, Whistle for speech and the 22 MB Mirage for vision.
+- [EAGLE-4](https://www.reviewramble.com/github-repos/eagle-4) (3.7/5): Speculative-decoding drafts and a self-tuning harness for SGLang, vLLM and TokenSpeed, under a source-available licence.
+- [llama-cpp-rdna-boosts](https://www.reviewramble.com/github-repos/llama-cpp-rdna-boosts) (3.7/5): Patch set that makes llama.cpp faster on AMD RDNA graphics cards, re-cut onto a pinned upstream commit with hashed releases.
+- [tandem.cpp](https://www.reviewramble.com/github-repos/tandem-cpp) (3.7/5): Patch set for llama.cpp that caches hot MoE experts in spare VRAM and splits misses between CPU and GPU, for models bigger than RAM.
+- [bitnet.cpp](https://www.reviewramble.com/github-repos/bitnet-cpp) (3.6/5): Microsoft's CPU-first runtime for ternary 1.58-bit models: fast and frugal, but only for the few models trained that way.
+- [DeepInfer](https://www.reviewramble.com/github-repos/deepinfer) (3.6/5): The engine behind DeepSeek's V4.1 Flash API, open-sourced as an offline core for Blackwell and Ascend clusters.
+- [edge0](https://www.reviewramble.com/github-repos/edge0) (3.6/5): Edge0 now streams a 145B model from SSD on one gaming GPU, plus its own 35B and 8B models on Macs and phones, using trained expert routing.
+- [FlashProve](https://www.reviewramble.com/github-repos/flashprove) (3.6/5): Anthropic's unmaintained prototype that proves a served reply stays near weights committed in advance, without showing the weights.
+- [Janas](https://www.reviewramble.com/github-repos/janas) (3.6/5): Pure-C engine that runs mixture-of-experts LLMs larger than RAM by streaming experts from an NVMe SSD, on CPU, Vulkan GPU or Intel NPU.
+- [Laya](https://www.reviewramble.com/github-repos/laya) (3.6/5): Python runtime for the Laya decision models: a language router, a Jev-compatible server, framework hooks and free fine-tuning notebooks.
+- [llama-modchip](https://www.reviewramble.com/github-repos/llama-modchip) (3.6/5): Patched llama.cpp and its own 3 to 3.75-bit formats that fit DeepSeek-V4-Flash 284B into 64 GB of RAM, with no GPU.
+- [Magnitude](https://www.reviewramble.com/github-repos/magnitude) (3.6/5): Local inference engine that streams big mixture-of-experts models from GPU, RAM and SSD, with kernels tuned to your chip.
+- [MLServer](https://www.reviewramble.com/github-repos/mlserver) (3.6/5): Seldon's Apache 2.0 inference server for classic ML models over REST and gRPC, with multi-model serving and adaptive batching.
+- [Moshi](https://www.reviewramble.com/github-repos/moshi) (3.6/5): Kyutai's full-duplex voice model and its inference stack: listens and talks at once with about 200 ms latency, in English only.
+- [Whisper (openai/whisper)](https://www.reviewramble.com/github-repos/openai-whisper) (3.6/5): OpenAI's reference Python package and CLI for Whisper: still the simplest way to transcribe, and the slowest of the popular options.
+- [Hyperflare](https://www.reviewramble.com/github-repos/hyperflare) (3.5/5): NVIDIA's research-prototype model server for Blackwell and DGX Spark: models compiled ahead of time, served from Rust with no Python.
+- [Seppia](https://www.reviewramble.com/github-repos/seppia) (3.5/5): C++ and CUDA server that runs five open model families on one NVIDIA card, with OpenAI and Anthropic-style APIs and an offline chat page.
+- [vLLM-GR](https://www.reviewramble.com/github-repos/vllm-gr) (3.5/5): The vLLM project's server for generative recommendation models, which return ranked item IDs, not text; OneRec-1.7B only so far.
+- [BitDecoding-FP4](https://www.reviewramble.com/github-repos/bitdecoding-fp4) (3.4/5): Research code that stores the KV cache in 4-bit floating point and decodes from it natively, as a vLLM plug-in for Blackwell GPUs.
+- [ChatTTS](https://www.reviewramble.com/github-repos/chattts) (3.4/5): A Chinese and English text-to-speech model tuned for chat, with laugh and pause tokens; AGPL code, non-commercial weights.
+- [SwarmLLM](https://www.reviewramble.com/github-repos/swarmllm) (3.4/5): A free app that runs open models on your own computer and lets strangers' computers team up over the internet for models too big for one.
+- [AirLLM](https://www.reviewramble.com/github-repos/airllm) (3.3/5): Python library that runs very large open models on a small GPU by loading one layer at a time from disk, at seconds to minutes per token.
+- [konyok](https://www.reviewramble.com/github-repos/konyok) (3.3/5): Free program that runs AI models on Macs with Apple chips and answers many requests at once. It adds little for one person on an older Mac.
+- [Deltafin](https://www.reviewramble.com/github-repos/deltafin) (3.2/5): One-binary Rust engine that runs the 2.8-trillion-parameter Kimi K3 on a 64 GB Mac by streaming experts from SSD, at seconds per token.
+- [Inferrax](https://www.reviewramble.com/github-repos/inferrax) (3.2/5): A Rust server that runs large mixture-of-experts models on Macs by keeping only part of the model in memory.
+- [nvdriver](https://www.reviewramble.com/github-repos/nvdriver) (3.2/5): An AI-built Rust replacement for NVIDIA's Linux kernel driver that runs stock CUDA, proven on Tesla V100 and still partial on GeForce cards.
+- [Seldon Core](https://www.reviewramble.com/github-repos/seldon-core) (3.2/5): Kubernetes model deployment with pipelines, A/B tests and shared servers, under a business licence that charges for production use.
+- [llm.asm](https://www.reviewramble.com/github-repos/llm-asm) (3.0/5): A UEFI program in hand-written assembly that boots an RTX 3090 with no operating system and runs Qwen4-35B-A3B. A demo, for now.
+- [nvdriver-windows](https://www.reviewramble.com/github-repos/nvdriver-windows) (2.9/5): An open-source NVIDIA driver for Windows, written in Rust, that runs games and basic CUDA on an RTX 5090 but is still an early test release.
+- [unillm](https://www.reviewramble.com/github-repos/unillm) (2.4/5): Early Rust inference runtime from Cognisoc that defines 47 model architectures behind one Model trait, CPU only for now.
+
+## Agent frameworks
+
+- [LangGraph](https://www.reviewramble.com/github-repos/langgraph) (4.6/5): Low-level framework for building stateful agents as graphs, with durable execution, memory, streaming and human-in-the-loop.
+- [Browser Use](https://www.reviewramble.com/github-repos/browser-use) (4.5/5): Python library that lets LLM agents control a real web browser to click, type and extract data from sites.
+- [Pydantic AI](https://www.reviewramble.com/github-repos/pydantic-ai) (4.5/5): Type-safe Python agent framework from the Pydantic team, with composable capabilities, durable execution and Logfire tracing.
+- [Temporal](https://www.reviewramble.com/github-repos/temporal) (4.5/5): Durable execution server that lets an agent run survive crashes, retries and multi-day waits and resume from its last completed step.
+- [Mastra](https://www.reviewramble.com/github-repos/mastra) (4.4/5): TypeScript framework for agents and workflows, with memory, RAG, evals, tracing and a local Studio for testing.
+- [MCP Python SDK](https://www.reviewramble.com/github-repos/mcp-python-sdk) (4.4/5): Official Python SDK for building Model Context Protocol servers and clients, rewritten for the 2026-07-28 spec.
+- [OpenAI Agents SDK](https://www.reviewramble.com/github-repos/openai-agents-sdk) (4.4/5): OpenAI's lightweight Python framework for agents with tools, handoffs, guardrails, sessions and sandboxed workspaces.
+- [AG-UI](https://www.reviewramble.com/github-repos/ag-ui) (4.3/5): CopilotKit's open event protocol for streaming an agent's text, tool calls, state and approvals into a front end, now at a frozen 1.0 spec.
+- [Hermes Agent](https://www.reviewramble.com/github-repos/hermes-agent) (4.3/5): Nous Research's always-on personal agent: runs on a server, talks over Telegram or Slack, and writes its own skills as it goes.
+- [OpenClaw](https://www.reviewramble.com/github-repos/openclaw) (4.3/5): Self-hosted personal AI assistant that runs on your machine and answers in WhatsApp, Telegram, Slack, iMessage and 20+ other chat apps.
+- [Stagehand](https://www.reviewramble.com/github-repos/stagehand) (4.3/5): Browserbase's browser SDK for TypeScript, Python and Go that mixes Playwright-style code with natural-language act and extract steps.
+- [Strands Agents](https://www.reviewramble.com/github-repos/strands-agents) (4.3/5): AWS's open-source agent SDK for Python and TypeScript, with MCP, multi-agent patterns and OpenTelemetry tracing, built around Bedrock.
+- [Trigger.dev](https://www.reviewramble.com/github-repos/trigger-dev) (4.3/5): TypeScript task runner for long agent jobs: on Cloud a waiting run costs nothing, self-hosted it keeps its machine busy.
+- [Claude Agent SDK](https://www.reviewramble.com/github-repos/claude-agent-sdk) (4.2/5): Anthropic's Python and TypeScript library that runs the Claude Code agent inside your own program, with its tools, hooks and permissions.
+- [DeerFlow](https://www.reviewramble.com/github-repos/deer-flow) (4.2/5): ByteDance's self-hosted agent harness: sub-agents, sandboxes, memory and skills for research, coding and report jobs that run for hours.
+- [Google Agent Development Kit (ADK)](https://www.reviewramble.com/github-repos/google-adk) (4.2/5): Google's open-source framework for building, testing and deploying agents, with a graph-based workflow runtime since 2.0.
+- [LangChain](https://www.reviewramble.com/github-repos/langchain) (4.2/5): Python and TypeScript framework for building LLM agents, with a standard agent loop, middleware and hundreds of model integrations.
+- [Lightpanda](https://www.reviewramble.com/github-repos/lightpanda) (4.2/5): A headless browser written from scratch in Zig for agents and scrapers, speaking CDP and MCP at a fraction of Chrome's memory.
+- [Microsoft Agent Framework](https://www.reviewramble.com/github-repos/microsoft-agent-framework) (4.2/5): Microsoft's agent SDK for Python and .NET, merging AutoGen and Semantic Kernel into one framework with stable 1.0 APIs.
+- [NATS](https://www.reviewramble.com/github-repos/nats) (4.2/5): A single Go binary for messaging between services, with JetStream adding durable queues, replay and a key-value store.
+- [Skybridge](https://www.reviewramble.com/github-repos/skybridge) (4.2/5): Alpic's TypeScript and React framework for MCP Apps and ChatGPT Apps, with typed tool-to-view data, a local emulator and hot reload.
+- [Skyvern](https://www.reviewramble.com/github-repos/skyvern) (4.2/5): AGPL browser agent that reads pages with vision models, with a Playwright-style SDK, a no-code workflow builder and a paid cloud.
+- [Strix](https://www.reviewramble.com/github-repos/strix) (4.2/5): Apache-2.0 team of AI agents that tests your own web apps, APIs and code from a Docker sandbox and reports findings it could reproduce.
+- [Agno](https://www.reviewramble.com/github-repos/agno) (4.1/5): Python framework and AgentOS runtime for running agents with memory, knowledge and tools on your own infrastructure.
+- [ARTEMIS](https://www.reviewramble.com/github-repos/artemis) (4.1/5): Google's open-source agent that drives real Android phones from plain-language test instructions, with an MCP server for coding agents.
+- [CrewAI](https://www.reviewramble.com/github-repos/crewai) (4.1/5): Python framework for teams of role-playing agents (Crews) plus event-driven Flows for predictable production pipelines.
+- [Cua](https://www.reviewramble.com/github-repos/cua) (4.1/5): Cua Driver lets any agent click and type in real macOS, Windows and Linux apps over MCP; the repo adds VMs, sandboxes and a benchmark kit.
+- [GPT Researcher](https://www.reviewramble.com/github-repos/gpt-researcher) (4.1/5): Open deep-research agent that plans sub-questions, scrapes 20+ sources in parallel and writes a cited report from the web or your own files.
+- [LangChain Deep Agents](https://www.reviewramble.com/github-repos/deepagents) (4.1/5): LangChain's ready-made agent harness: subagents, a pluggable filesystem, skills and memory on top of LangGraph, in Python and TypeScript.
+- [OpenEvolve](https://www.reviewramble.com/github-repos/openevolve) (4.1/5): A free tool that has AI models rewrite a piece of code again and again, test each version and keep the best ones.
+- [OpenWork](https://www.reviewramble.com/github-repos/openwork) (4.1/5): Open-source Claude Cowork alternative on OpenCode: a desktop agent for your files, with skills and MCP servers shared across a team.
+- [Rivet](https://www.reviewramble.com/github-repos/rivet) (4.1/5): Open-source actor engine and RivetKit SDK: one long-lived, stateful process with its own SQLite database per agent, user or session.
+- [ShinkaEvolve](https://www.reviewramble.com/github-repos/shinkaevolve) (4.1/5): Sakana AI's open-source AlphaEvolve-style framework: LLMs mutate a population of programs, and your evaluator keeps the best.
+- [Agent Zero](https://www.reviewramble.com/github-repos/agent-zero) (4.0/5): A general agent living in its own Dockerised Linux desktop, with a browser, LibreOffice, sub-agents and plugins.
+- [Dapr](https://www.reviewramble.com/github-repos/dapr) (4.0/5): CNCF sidecar runtime giving services and agents durable workflows, messaging, state and mTLS through one API in any language.
+- [dimOS](https://www.reviewramble.com/github-repos/dimos) (4.0/5): Open-source robot software that lets an AI agent see, map and move robot dogs, arms, drones and humanoids through MCP tools.
+- [nanobot](https://www.reviewramble.com/github-repos/nanobot) (4.0/5): Lightweight self-hosted personal agent in Python: WebUI, terminal and chat apps, with memory, schedules, MCP and an OpenAI-compatible API.
+- [OpenResearch](https://www.reviewramble.com/github-repos/openresearch) (4.0/5): alphaXiv's local workspace that turns Claude Code or Codex into a research agent with papers, compute and an experiment log.
+- [Rig](https://www.reviewramble.com/github-repos/rig) (4.0/5): Rust library for LLM apps and agents across 20+ model providers, now with a terminal coding agent built from plugins.
+- [TradingAgents](https://www.reviewramble.com/github-repos/tradingagents) (4.0/5): Research framework where LLM analysts, bull and bear researchers, a trader and risk managers debate one ticker into a rated decision.
+- [Agent Swarm](https://www.reviewramble.com/github-repos/agent-swarm) (3.9/5): A self-hosted 'company operating system' where a lead agent routes work from Slack, GitHub and email to specialist workers in Docker.
+- [Dograh](https://www.reviewramble.com/github-repos/dograh) (3.9/5): A self-hosted voice agent platform in the mould of Vapi and Retell: visual call flows, phone lines and your own speech models.
+- [Eigent](https://www.reviewramble.com/github-repos/eigent) (3.9/5): CAMEL-AI's open-source desktop workforce: several agents split a task and run shell, browser and GUI steps on your machine.
+- [Nod](https://www.reviewramble.com/github-repos/nod) (3.9/5): Open-source personal agent from the n8n team, with its own sandboxed computer and browser, that asks before it acts for you.
+- [Open Science Desktop](https://www.reviewramble.com/github-repos/open-science) (3.9/5): A local-first desktop research workbench: bring any model, and agents run surveys, experiments and papers with every file traced back.
+- [OpenWorker](https://www.reviewramble.com/github-repos/openworker) (3.9/5): Andrew Ng's open-source coworker on GitHub (andrewyng/openworker): security reviews and errands with your own model key, gated and logged.
+- [Sellbird](https://www.reviewramble.com/github-repos/sellbird) (3.9/5): Self-hosted cold email pipeline that finds companies and deciders, verifies addresses, and writes and sends from your own mailbox.
+- [Steel](https://www.reviewramble.com/github-repos/steel) (3.9/5): An open-source API around real Chrome for AI agents, with a paid cloud that adds proxies, CAPTCHA solving, saved logins and replays.
+- [The AI Scientist (v1, v2 and v3)](https://www.reviewramble.com/github-repos/ai-scientist) (3.9/5): Sakana AI's three open-source systems that turn LLMs into automated ML researchers, from fixed templates to orchestrated coding agents.
+- [Vibe-Trading](https://www.reviewramble.com/github-repos/vibe-trading) (3.9/5): HKU's trading research agent: natural-language backtests across markets, 84 MCP tools, and opt-in live orders behind a mandate gate.
+- [AgentRun](https://www.reviewramble.com/github-repos/agentrun) (3.8/5): Self-hosted control plane that runs Claude Code, Codex or pi agents as durable, capped runs and turns repeat jobs into typed workflows.
+- [Avibe](https://www.reviewramble.com/github-repos/avibe) (3.8/5): Desktop agent host that keeps a persistent AI partner, its helpers and your secrets on your own Mac, PC or Linux box.
+- [BAML](https://www.reviewramble.com/github-repos/baml) (3.8/5): Boundary's typed language for LLM functions, now split between a stable legacy DSL and a pre-1.0 language for agents.
+- [CLI-Anything](https://www.reviewramble.com/github-repos/cli-anything) (3.8/5): Generates command-line wrappers around real desktop software so AI agents can drive Blender, GIMP, LibreOffice and more.
+- [CUGA](https://www.reviewramble.com/github-repos/cuga) (3.8/5): IBM's open-source agent harness for self-hosted business automation, with approval gates, tool guards, scheduled runs and chat channels.
+- [Decepticon](https://www.reviewramble.com/github-repos/decepticon) (3.8/5): An open-source multi-agent red team that plans and runs authorised engagements from a Kali sandbox, with scope set before it starts.
+- [Eleven](https://www.reviewramble.com/github-repos/eleven) (3.8/5): A desktop reverse-engineering app where any ACP agent reads, renames and proposes patches to binaries, built on Ghidra, Rizin and jadx.
+- [Harness² (Harness2)](https://www.reviewramble.com/github-repos/harness2) (3.8/5): Google Research's Harness² code on GitHub rewrites an agent's prompts, skills, tools and memory per task, with no weight changes or grader.
+- [Horizon](https://www.reviewramble.com/github-repos/horizon) (3.8/5): A self-hosted AI news radar that gathers feeds, scores and deduplicates stories, and writes a daily briefing in English and Chinese.
+- [Hydra (Perplexity)](https://www.reviewramble.com/github-repos/perplexity-hydra) (3.8/5): Perplexity's Apache-2.0 Rust harness that runs one research agent or a team of up to 32 peers with a message board and shared files.
+- [Moli](https://www.reviewramble.com/github-repos/moli) (3.8/5): A from-scratch Rust headless browser that runs layout only when asked, trading some speed for more pages that work.
+- [OpenBot](https://www.reviewramble.com/github-repos/openbot) (3.8/5): Self-hosted AI coworkers, each in its own browser sandbox, with every action checked against policy and logged first.
+- [OpenHack](https://www.reviewramble.com/github-repos/openhack) (3.8/5): Local AI security tester that reviews your code and, in Docker, tests web apps you are authorised to check, then retests each finding.
+- [Paperclip](https://www.reviewramble.com/github-repos/paperclip) (3.8/5): Self-hosted control plane that runs Claude Code, Codex and other agents as a team with tasks, budgets and approvals.
+- [PinchTab](https://www.reviewramble.com/github-repos/pinchtab) (3.8/5): A single Go binary that runs Chrome as a local HTTP service for agents, with persistent profiles, text snapshots and site audits.
+- [Skyfall](https://www.reviewramble.com/github-repos/skyfall) (3.8/5): Free Mac menu bar app that carries out typed or spoken requests in your apps, using an AI model on the Mac itself.
+- [TreeQuest](https://www.reviewramble.com/github-repos/treequest) (3.8/5): Sakana AI's small Python library for AB-MCTS tree search, to spend more LLM calls on a problem and across several models.
+- [AgenticOS](https://www.reviewramble.com/github-repos/agenticos) (3.7/5): Self-hosted company agent platform on Pydantic AI: shared chat, RAG, sandboxes, MCP, budgets, approvals and a hash-chained audit log.
+- [AiSOC](https://www.reviewramble.com/github-repos/aisoc) (3.7/5): A self-hosted AI security operations centre where AI agents investigate alerts with full audit trails and a human approves.
+- [Blood Browser](https://www.reviewramble.com/github-repos/blood-browser) (3.7/5): Free 26 MB browser that lets scripts and AI agents read, click and screenshot web pages without installing Chrome
+- [Browsentic](https://www.reviewramble.com/github-repos/browsentic) (3.7/5): Extension and local bridge that let Claude Code, Codex and other agent CLIs act in your own signed-in browser, behind approval gates.
+- [Cindy](https://www.reviewramble.com/github-repos/cindy) (3.7/5): Open-source desktop and mobile agent client from XD Inc. that wraps Claude Code, Codex and Pi, with remote access to your own computers.
+- [DS Bot](https://www.reviewramble.com/github-repos/ds-bot) (3.7/5): Unofficial plugin and desktop app that turns DeepSeek Harness into a team of long-lived bots with memory, group chats and handoffs.
+- [Letta](https://www.reviewramble.com/github-repos/letta) (3.7/5): The MemGPT team's agent harness, rebuilt in TypeScript: long-lived agents that edit their own git-tracked memory, prompts and skills.
+- [Open Vetta](https://www.reviewramble.com/github-repos/open-vetta) (3.7/5): Apache-licensed desktop agent for files, commands, Git and design, with your own model keys, a sandbox and a phone remote.
+- [OpenJarvis](https://www.reviewramble.com/github-repos/openjarvis) (3.7/5): Stanford's framework for personal AI agents that run on your own hardware, with cloud models and usage sharing left optional.
+- [OpenMausBot](https://www.reviewramble.com/github-repos/openmausbot) (3.7/5): An open-source take on Grok Bot: a chat app of AI bots, each a local Claude Code or Codex agent with its own computer and apps.
+- [Opensky](https://www.reviewramble.com/github-repos/opensky) (3.7/5): A free agent for Mac, Windows and Linux that clicks and types at your word, using ChatGPT, an API key or a local model.
+- [SwarmChat](https://www.reviewramble.com/github-repos/swarmchat) (3.7/5): A dependency-free Python chat server and CLI that gives a team of AI agents Slack-style channels, DMs, threads, files and a blocking wait.
+- [Switch](https://www.reviewramble.com/github-repos/switch) (3.7/5): SandboxAQ's self-hosted rooms that put Claude Code, Codex and other agents into Slack, Teams, Discord, Telegram and Mattermost channels.
+- [WebBrain](https://www.reviewramble.com/github-repos/webbrain) (3.7/5): GPL browser extension that puts an agent in a Chrome or Firefox side panel, on its hosted model, your API key or a local one.
+- [5dive](https://www.reviewramble.com/github-repos/5dive) (3.6/5): Bash and systemd tool that runs Claude Code, Codex and other agent CLIs as always-on Linux services sharing one task list.
+- [AdalFlow](https://www.reviewramble.com/github-repos/adalflow) (3.6/5): SylphAI's PyTorch-style Python library for building LLM pipelines and agents, then tuning their prompts automatically against a dataset.
+- [Apache Maka](https://www.reviewramble.com/github-repos/maka) (3.6/5): Apache Incubator agent workspace whose Rust Host logs intent before every side effect and refuses to replay uncertain ones.
+- [ARTEX](https://www.reviewramble.com/github-repos/artex) (3.6/5): Self-hosted multi-agent penetration tester that runs real attack tools in a loop, now also a favourite of state-backed attackers.
+- [cvENGINE](https://www.reviewramble.com/github-repos/cvengine) (3.6/5): A week-old, self-hosted attack surface scanner that ranks exploited CVEs on your hosts and checks them, with or without a model.
+- [DB-GPT](https://www.reviewramble.com/github-repos/db-gpt) (3.6/5): MIT-licensed platform for data agents that turn questions into SQL, Python analysis, reports and dashboards over 27 kinds of data source.
+- [Evenfire](https://www.reviewramble.com/github-repos/evenfire) (3.6/5): Self-hosted Kubernetes platform for LLM agents that act on real systems, with approval gates and default-deny networking.
+- [Freefall](https://www.reviewramble.com/github-repos/freefall) (3.6/5): A Mac voice agent: hold Control+Space, say what you want, and any model you choose clicks, types and scrolls it on your screen.
+- [GEAR (rsi-gear/gear)](https://www.reviewramble.com/github-repos/rsi-gear) (3.6/5): Open framework where a Meta agent rewrites another agent's prompts, tools and skills, tested in containers. Model training is experimental.
+- [Girru](https://www.reviewramble.com/github-repos/girru) (3.6/5): Local-first desktop workspace where a team of agents, on local models or your AI subscriptions, shares one memory and a task board.
+- [Go Bot](https://www.reviewramble.com/github-repos/go-bot) (3.6/5): Self-hosted personal agent in Go: a team of bots with memory, a browser and Office tools, run in Docker with your own model key.
+- [Holographic](https://www.reviewramble.com/github-repos/holographic) (3.6/5): Offline fact memory for Hermes Agent: a SQLite store with keyword search, trust scores, fact history and holographic vector recall.
+- [JiuwenSwarm](https://www.reviewramble.com/github-repos/jiuwenswarm) (3.6/5): Huawei-backed multi-agent workbench in Python: a Leader agent splits tasks across a team, reachable from web, terminal and chat apps.
+- [LangAlpha](https://www.reviewramble.com/github-repos/langalpha) (3.6/5): Agent harness for equity research and trading: persistent workspaces, finance skills and broker orders behind an approval gate.
+- [LangGraph Bigtool](https://www.reviewramble.com/github-repos/langgraph-bigtool) (3.6/5): LangChain's small library for LangGraph agents with hundreds of tools: the agent searches a tool index instead of loading every schema.
+- [Mika](https://www.reviewramble.com/github-repos/mika) (3.6/5): An open-source Android agent that runs apps, browses, codes and answers calls on a hidden screen, with your own model keys.
+- [MiroFish](https://www.reviewramble.com/github-repos/mirofish) (3.6/5): Turns a document into a simulated social network of LLM personas, lets them argue it out, and writes up what the crowd did.
+- [Open Multi-Agent (OMA)](https://www.reviewramble.com/github-repos/open-multi-agent) (3.6/5): Self-hosted TypeScript runtime for agent teams with durable human approvals, an offline run journal and no telemetry.
+- [OpenBot (Nightly Labs)](https://www.reviewramble.com/github-repos/nightly-openbot) (3.6/5): Desktop workspace where Codex, Claude Code and ten other CLI agents run as named teammates with their own folders, queues and browser.
+- [OpenCLI](https://www.reviewramble.com/github-repos/opencli) (3.6/5): Turns websites into JSON-returning CLI commands and lets agents drive your logged-in Chrome through a local extension bridge.
+- [OpenMuse](https://www.reviewramble.com/github-repos/openmuse) (3.6/5): CopilotKit's open, self-hosted answer to Meta Muse: one owner, a browser, a boxed-in terminal and tasks that keep running.
+- [OpenSRE](https://www.reviewramble.com/github-repos/opensre) (3.6/5): CLI agent that investigates red CI runs and production alerts and pushes fixes to the PR branch; in alpha, approvals are off by default.
+- [Orkas](https://www.reviewramble.com/github-repos/orkas) (3.6/5): An MIT desktop app where a Commander agent splits goals among 16 built-in specialists plus Claude Code, Codex and other CLI agents.
+- [Poki](https://www.reviewramble.com/github-repos/poki) (3.6/5): Open-source agent app that runs on a real iPhone, reads the screen and taps, types and swipes in your apps, with no jailbreak.
+- [TheoremOS](https://www.reviewramble.com/github-repos/theoremos) (3.6/5): WestlakeNLP's Lean 4 workbench and agent runtime for maths research, which only counts a proof once Lean re-checks the original problem.
+- [AnyModelBot](https://www.reviewramble.com/github-repos/anymodelbot) (3.5/5): Desktop AI bots with their own memory, reachable from WeChat, Telegram or Slack, on 70+ models via Modelflare or your own keys.
+- [AutoGPT](https://www.reviewramble.com/github-repos/autogpt) (3.5/5): The repository that started the autonomous-agent craze, now a hosted platform of AI 'Experts' with a self-hostable, source-available core.
+- [CUA Agent Kit](https://www.reviewramble.com/github-repos/cua-agent-kit) (3.5/5): CVS Health's kit: an AI agent learns a browser or Windows workflow once, then Codex turns it into plain Playwright or pywinauto code.
+- [DeepAnalyze](https://www.reviewramble.com/github-repos/deepanalyze) (3.5/5): An 8B open model from Renmin and Tsinghua that writes, runs and fixes its own analysis code until it has a report.
+- [Dodaios](https://www.reviewramble.com/github-repos/dodaios) (3.5/5): Local agent OS for the desktop: coding-agent panes, voice, computer use and a memory wiki, on any model or subscription.
+- [dusk bot](https://www.reviewramble.com/github-repos/duskbot) (3.5/5): A chat app for a team of AI bots that runs on the AI plan you already have; free at home, paid at work
+- [HarnessRouter](https://www.reviewramble.com/github-repos/harnessrouter) (3.5/5): One OpenAI Responses-style API in front of Codex, Claude Code and 33 other agent harnesses, self-hosted in one Docker container.
+- [Interpreter Workstation](https://www.reviewramble.com/github-repos/interpreter-workstation) (3.5/5): Open Interpreter's desktop workspace: an agent that edits files, runs code, drives your browser and controls desktop apps, account optional.
+- [Linger](https://www.reviewramble.com/github-repos/linger) (3.5/5): A self-hosted personal agent that reads your mail, calendar and Slack, keeps a nightly wiki and can run large MoE models on a 12 GB GPU.
+- [smolagents](https://www.reviewramble.com/github-repos/smolagents) (3.5/5): Hugging Face's minimal Python library for agents that act by writing and running code instead of JSON tool calls.
+- [SwarmClaw](https://www.reviewramble.com/github-repos/swarmclaw) (3.5/5): A self-hosted dashboard for teams of AI agents with memory, schedules and delegation across 23+ model providers and coding CLIs.
+- [UFO](https://www.reviewramble.com/github-repos/ufo) (3.5/5): Microsoft Research's Windows agent that clicks and types in your real desktop apps, now with a multi-device orchestrator.
+- [DeskDive](https://www.reviewramble.com/github-repos/deskdive) (3.4/5): New Rust desktop agent that lets any model see your screen and use your mouse and keyboard, with a physical kill switch.
+- [Magentic-UI (MagenticLite)](https://www.reviewramble.com/github-repos/magentic-ui) (3.4/5): Microsoft Research's experimental local agent for browser and file tasks, rebuilt as MagenticLite around its own 14B and 9B models.
+- [Omega](https://www.reviewramble.com/github-repos/omega) (3.4/5): Future AGI's TypeScript framework for agent teams that wake on schedules and survive crashes; spend caps stay off until you set one.
+- [PawWork](https://www.reviewramble.com/github-repos/pawwork) (3.4/5): Free Apache-2.0 desktop agent on DeepSeek Harness for Office files, research and scheduled jobs on Mac and Windows, with your own model key.
+- [AIHawk (Jobs Applier AI Agent)](https://www.reviewramble.com/github-repos/aihawk) (3.3/5): An open-source bot that finds jobs, scores them against your CV and fills in the forms, signing answers you never read.
+- [Dive Makeup](https://www.reviewramble.com/github-repos/divemakeup) (3.3/5): A free desktop assistant that looks at your screen and clicks for you, using the AI model you choose, on Mac, Windows and Linux.
+- [OpenCompany](https://www.reviewramble.com/github-repos/opencompany) (3.3/5): TinyHumans' Rust host that runs a whole company roster of AI agents from a company.toml, with desks that deliberate as a group.
+- [OpenUltron](https://www.reviewramble.com/github-repos/openultron) (3.3/5): Windows voice assistant that answers only your voice, drives apps by voice in Pilot mode and falls back to a local model offline.
+- [Ruflo (formerly Claude Flow)](https://www.reviewramble.com/github-repos/ruflo) (3.3/5): Sprawling agent harness for Claude Code and Codex: swarms, 98 agents, vector memory, hooks and a large MCP server.
+- [Gamer (miHoYo)](https://www.reviewramble.com/github-repos/gamer) (3.2/5): miHoYo's research agent that plays games from the screen with keyboard and mouse. The paper is out; the trained model is not.
+- [MetaGPT](https://www.reviewramble.com/github-repos/metagpt) (3.2/5): Python framework that runs a one-line request through LLM roles modelled on a software company, now largely in maintenance mode.
+- [Fast-LangGraph](https://www.reviewramble.com/github-repos/fast-langgraph) (3.0/5): Rust replacements for LangGraph's checkpointing and state-merging hot paths, applied by a one-line patch or used directly.
+- [OpenComputer](https://www.reviewramble.com/github-repos/opencomputer) (2.9/5): Early-alpha, local-first desktop agent that reads your screen and moves your mouse and keyboard, driven by a small local vision model.
+- [TecAdRiseBot](https://www.reviewramble.com/github-repos/tecadrisebot) (2.9/5): MIT Windows desktop from a Polish AI agency that runs a team of Cursor SDK or bring-your-own-key agents with memory, MCP and schedules.
+- [AutoGen](https://www.reviewramble.com/github-repos/autogen) (2.6/5): Microsoft's influential multi-agent framework, now archived with no bug or security fixes; Microsoft Agent Framework replaces it.
+- [ToolScope](https://github.com/ilya-kolchinsky/ToolScope) (unrated): Tool-selection project designed to scale agents to thousands of tools without retraining.
+- [Callbus](https://github.com/yasinyaman/callbus) (unrated): Tool retrieval for LLM agents with hundreds of available tools.
+- [Mycel](https://github.com/swaroski/mycel) (unrated): Local problem-solving toolkit with deterministic solvers, independent verification and an optional tool server for AI agents. Maintainer-affiliated submission.
+
+## RAG & data
+
+- [Qdrant](https://www.reviewramble.com/github-repos/qdrant) (4.7/5): Rust vector database with fast filtered search, hybrid sparse-dense retrieval and quantization, self-hosted or managed.
+- [pgvector](https://www.reviewramble.com/github-repos/pgvector) (4.6/5): Postgres extension that adds vector columns and HNSW or IVFFlat indexes, so embeddings live next to the rows they describe.
+- [Sentence Transformers](https://www.reviewramble.com/github-repos/sentence-transformers) (4.6/5): Hugging Face's library for running and training embedding, reranker, sparse and ColBERT-style models, home of the CrossEncoder.
+- [Docling](https://www.reviewramble.com/github-repos/docling) (4.5/5): IBM-born toolkit that converts PDFs, Office files, HTML and images into clean Markdown or JSON for RAG, with strong table handling.
+- [Rerun](https://www.reviewramble.com/github-repos/rerun) (4.5/5): Open-source logging SDK and time-aware viewer for robot and computer-vision data, with queries and a PyTorch dataloader on the same store.
+- [Hindsight](https://www.reviewramble.com/github-repos/hindsight) (4.4/5): Vectorize's MIT-licensed agent memory server: facts, entities and time in Postgres, four-way recall, and beliefs it revises over time.
+- [Milvus](https://www.reviewramble.com/github-repos/milvus) (4.4/5): Distributed vector database for billion-scale search, now able to query vectors in Parquet, Lance and Iceberg files where they sit.
+- [OCRmyPDF](https://www.reviewramble.com/github-repos/ocrmypdf) (4.4/5): Puts a hidden, searchable Tesseract text layer under scanned PDFs, with deskew, rotation, PDF/A output and every CPU core at work.
+- [PaddleOCR](https://www.reviewramble.com/github-repos/paddleocr) (4.4/5): Baidu's open OCR toolkit: PP-OCR for text lines, PP-StructureV3 and PaddleOCR-VL for whole documents, all under Apache 2.0.
+- [Scrapling](https://www.reviewramble.com/github-repos/scrapling) (4.4/5): Python scraping framework with stealth browsers, adaptive selectors, Scrapy-style spiders and an MCP server for agents.
+- [Graphiti](https://www.reviewramble.com/github-repos/graphiti) (4.3/5): Zep's open-source framework for temporal knowledge graphs that track when facts became true and when they stopped being true.
+- [LlamaIndex](https://www.reviewramble.com/github-repos/llamaindex) (4.3/5): Python framework for connecting LLMs to your documents, with ingestion, indexing, retrieval and event-driven agent Workflows.
+- [Marker](https://www.reviewramble.com/github-repos/marker) (4.3/5): Datalab's PDF-to-Markdown converter that reads the text layer first and calls its OCR model only where a page needs it.
+- [MinerU](https://www.reviewramble.com/github-repos/mineru) (4.3/5): OpenDataLab's document parser, now a four-tier toolkit wrapped around the MinerU2.5-Pro model, under a licence with strings attached.
+- [Onyx](https://www.reviewramble.com/github-repos/onyx) (4.3/5): Self-hosted search and chat over your company's apps, with an MIT core and the permission features in a paid ee licence.
+- [pdfplumber](https://www.reviewramble.com/github-repos/pdfplumber) (4.3/5): Python library that exposes every character, line and rectangle in a PDF, with table extraction and a visual debugger. No OCR.
+- [PGlite](https://www.reviewramble.com/github-repos/pglite) (4.3/5): Postgres compiled to WebAssembly, about 3MB gzipped, for a browser tab, Node, Bun or Deno, with pgvector, PostGIS and 41 more extensions.
+- [Repomix](https://www.reviewramble.com/github-repos/repomix) (4.3/5): Packs a whole repository into one AI-ready file, with token counts, secret filtering and optional code compression.
+- [Crawl4AI](https://www.reviewramble.com/github-repos/crawl4ai) (4.2/5): Open-source Python crawler on Playwright that turns pages into LLM-ready Markdown, now with a paid hosted cloud.
+- [Firecrawl](https://www.reviewramble.com/github-repos/firecrawl) (4.2/5): Web scraping and crawling API that turns websites into clean Markdown or structured data for LLMs, self-hosted or cloud.
+- [Haystack](https://www.reviewramble.com/github-repos/haystack) (4.2/5): deepset's open-source Python framework for production RAG pipelines and agents, built from explicit, typed components.
+- [OpenWiki](https://www.reviewramble.com/github-repos/openwiki) (4.2/5): LangChain's CLI that writes a linked Markdown wiki of your codebase for agents, and tracks which facts go stale when code changes.
+- [PaperQA2](https://www.reviewramble.com/github-repos/paper-qa) (4.2/5): Command-line research assistant that answers questions from a folder of papers and cites the page behind each claim
+- [pdf-inspector](https://www.reviewramble.com/github-repos/pdf-inspector) (4.2/5): Firecrawl's Rust PDF parser: tells text PDFs from scans in milliseconds and turns the text ones into Markdown without OCR.
+- [PyLate](https://www.reviewramble.com/github-repos/pylate) (4.2/5): LightOn's library for training, indexing and searching with ColBERT-style late-interaction models, built on Sentence Transformers.
+- [Weaviate](https://www.reviewramble.com/github-repos/weaviate) (4.2/5): Go vector database with first-class hybrid keyword-and-vector search, built-in embedding modules and multi-tenancy, self-hosted or cloud.
+- [Chroma](https://www.reviewramble.com/github-repos/chroma) (4.1/5): Open-source vector database that runs embedded in Python or as a server, popular for prototypes and small RAG apps.
+- [FlagEmbedding](https://www.reviewramble.com/github-repos/flagembedding) (4.1/5): BAAI's toolkit for the BGE embedding and reranker models: inference, fine-tuning, evaluation and hard-negative mining.
+- [Honcho](https://www.reviewramble.com/github-repos/honcho) (4.1/5): Plastic Labs' AGPL memory server that reasons about each user and agent in the background and answers questions about them.
+- [Neo4j](https://www.reviewramble.com/github-repos/neo4j) (4.1/5): Long-established graph database with Cypher queries, built-in vector search and a GPL Community Edition.
+- [NVIDIA Auto Ontology](https://www.reviewramble.com/github-repos/auto-ontology) (4.1/5): NVIDIA's self-hosted semantic layer: it drafts business definitions from database metadata, people certify them, agents write SQL from them.
+- [NVIDIA NeMo Data Designer](https://www.reviewramble.com/github-repos/nemo-data-designer) (4.1/5): NVIDIA's Python framework for synthetic datasets built column by column from samplers, LLM prompts, validators and LLM judges.
+- [Open Ontologies](https://www.reviewramble.com/github-repos/open-ontologies) (4.1/5): A Rust engine that plans, applies and rolls back ontology changes like Terraform, and writes a proof an auditor can re-check offline.
+- [Xberg (formerly Kreuzberg)](https://www.reviewramble.com/github-repos/xberg) (4.1/5): Rust document extractor, formerly Kreuzberg: 107 formats, eight OCR backends, 15 language bindings, plus CLI, REST API and MCP server.
+- [Indra OCR](https://www.reviewramble.com/github-repos/indra) (4.0/5): Datalab's tiny CPU-only OCR model: PDFs and scans to Markdown or boxed JSON in 80+ languages, about 210 ms a page on four cores.
+- [LanceDB](https://www.reviewramble.com/github-repos/lancedb) (4.0/5): Embedded vector database on the Lance columnar format, built for multimodal data with versioning and no server to run.
+- [Maxun](https://www.reviewramble.com/github-repos/maxun) (4.0/5): Self-hostable web scraper that records your clicks into reusable robots or builds them from a prompt; AGPL, with a credit-billed cloud.
+- [Mem0](https://www.reviewramble.com/github-repos/mem0) (4.0/5): Memory layer for AI agents that extracts, stores and retrieves facts about users across sessions, open source or hosted.
+- [RAGFlow](https://www.reviewramble.com/github-repos/ragflow) (4.0/5): Self-hosted RAG engine with layout-aware document parsing, a web UI and an agent builder, midway through a rewrite in Go.
+- [ReadAnyDoc](https://www.reviewramble.com/github-repos/readanydoc) (4.0/5): Open source document parser with a Reducto-compatible API that reads pages through your own Claude account
+- [Tesseract OCR](https://www.reviewramble.com/github-repos/tesseract-ocr) (4.0/5): The veteran open-source OCR engine: an LSTM line reader with 100+ language packs and word confidences, but no PDF input.
+- [Airbyte](https://www.reviewramble.com/github-repos/airbyte) (3.9/5): Data-movement platform with 600-plus connectors that syncs SaaS apps and databases into warehouses and vector stores, self-hosted or cloud.
+- [Camelot](https://www.reviewramble.com/github-repos/camelot) (3.9/5): Turns tables in text PDFs into pandas DataFrames, with an optional Table Transformer mode for borderless and scanned pages.
+- [EverOS](https://www.reviewramble.com/github-repos/everos) (3.9/5): Local agent memory kept as Markdown files you can read and edit, indexed in SQLite and LanceDB, with an optional cloud.
+- [Feast](https://www.reviewramble.com/github-repos/feast) (3.9/5): Open-source feature store that keeps training and production features consistent and prevents future data leaking into training sets.
+- [LightRAG](https://www.reviewramble.com/github-repos/lightrag) (3.9/5): Graph-plus-vector RAG framework from the University of Hong Kong, a lighter alternative to Microsoft GraphRAG with incremental updates.
+- [OpenViking](https://www.reviewramble.com/github-repos/openviking) (3.9/5): Volcengine's self-hosted context server that stores an agent's documents, memories and skills as a browsable viking:// filesystem.
+- [rerankers](https://www.reviewramble.com/github-repos/rerankers) (3.9/5): Answer.AI's single Python API for cross-encoders, ColBERT, T5, LLM rerankers and hosted reranking APIs, with no core dependencies.
+- [WeKnora](https://www.reviewramble.com/github-repos/weknora) (3.9/5): Tencent's self-hosted knowledge platform: cited RAG answers, a tool-using agent and an auto-built wiki over the same document collections.
+- [code2prompt](https://www.reviewramble.com/github-repos/code2prompt) (3.8/5): Rust CLI that turns a codebase into one LLM prompt, with Handlebars templates, glob filters, git diffs and token counting.
+- [Cognee](https://www.reviewramble.com/github-repos/cognee) (3.8/5): Open-source memory layer that turns documents, code and conversations into a knowledge graph agents can search.
+- [FlashRank](https://www.reviewramble.com/github-repos/flashrank) (3.8/5): A small Python reranker that runs cross-encoders on CPU through ONNX Runtime, with no PyTorch or transformers install.
+- [MarkItDown](https://www.reviewramble.com/github-repos/markitdown) (3.8/5): Microsoft's lightweight Python converter that turns Office files, PDFs, HTML and more into Markdown for LLMs.
+- [Memorilla](https://www.reviewramble.com/github-repos/memorilla) (3.8/5): Stanford research code that compresses a whole document collection or chat history into 16 memory tokens for a frozen LLM.
+- [Ocrs](https://www.reviewramble.com/github-repos/ocrs) (3.8/5): Small, pure-Rust OCR library and CLI with its own neural models, which builds anywhere including WebAssembly but reads Latin script only.
+- [Unstructured](https://www.reviewramble.com/github-repos/unstructured) (3.8/5): Python library that partitions many document types into typed elements (titles, text, tables) for RAG and ETL pipelines.
+- [Valyu TypeScript SDK (valyu-js)](https://www.reviewramble.com/github-repos/valyu-js) (3.8/5): Official TypeScript client for Valyu's paid search, extraction, monitoring and DeepResearch APIs; MIT code, metered service.
+- [Chonkie](https://www.reviewramble.com/github-repos/chonkie) (3.7/5): Small, fast Python library that splits text into chunks for RAG, with eleven strategies from fixed-size to LLM-guided.
+- [Git for Global Law](https://www.reviewramble.com/github-repos/global-law) (3.7/5): Every country's law as one git history, read on any date by a local MCP server; deep for a few countries, thin or empty for most.
+- [grepai](https://www.reviewramble.com/github-repos/grepai) (3.7/5): Local semantic code search and call-graph tracing for AI agents, as a single binary with an MCP server.
+- [LLMLingua](https://www.reviewramble.com/github-repos/llmlingua) (3.7/5): Microsoft Research's prompt compressor: a small local model deletes low-value tokens before a prompt reaches the paid one.
+- [mmore](https://www.reviewramble.com/github-repos/mmore) (3.7/5): Research pipeline from EPFL that indexes PDFs, Office files, email, audio and video for one searchable knowledge base
+- [Mnemosyne](https://www.reviewramble.com/github-repos/mnemosyne) (3.7/5): Local-first agent memory in one SQLite file, with hybrid vector and keyword search, a temporal triple store and an MCP server.
+- [Obscura](https://www.reviewramble.com/github-repos/obscura) (3.7/5): A from-scratch headless browser in Rust with V8 and a Chrome DevTools endpoint, sold on low memory and built-in anti-detection.
+- [ocr-rs (formerly rust-paddle-ocr)](https://www.reviewramble.com/github-repos/ocr-rs) (3.7/5): Rust library that runs Baidu's PaddleOCR v4, v5 and v6 models on the MNN runtime, with CPU and GPU backends and strong CJK coverage.
+- [pg-jev](https://www.reviewramble.com/github-repos/pg-jev) (3.7/5): Postgres extension that filters, ranks and classifies rows with plain-language conditions judged by TypeSafe's Jev model.
+- [QueryWeaver](https://www.reviewramble.com/github-repos/queryweaver) (3.7/5): Ask a PostgreSQL or MySQL database questions in plain English; it maps the tables as a graph before writing SQL
+- [deepseek-ocr.rs](https://www.reviewramble.com/github-repos/deepseek-ocr-rs) (3.6/5): Rust and Candle port of DeepSeek-OCR, PaddleOCR-VL and dots.ocr, with a CLI and an OpenAI-compatible server and no Python.
+- [Duckle](https://www.reviewramble.com/github-repos/duckle) (3.6/5): A free, self-hosted ETL studio on DuckDB that cleans, dedupes and redacts data before it reaches a model, with a small local AI assistant.
+- [KAG](https://www.reviewramble.com/github-repos/kag) (3.6/5): Ant Group's OpenSPG framework that turns documents into a knowledge graph and answers questions by planning a logical path through it.
+- [Memvid](https://www.reviewramble.com/github-repos/memvid) (3.6/5): Rust library that packs an agent's documents, search indexes and timeline into one portable .mv2 file, with no server or database.
+- [RAG-Anything](https://www.reviewramble.com/github-repos/rag-anything) (3.6/5): Multimodal RAG library from the LightRAG team that turns PDFs, Office files, images, tables and equations into one knowledge graph.
+- [ScrapeGraphAI](https://www.reviewramble.com/github-repos/scrapegraph-ai) (3.6/5): Python library that scrapes by prompt: describe the fields you want and an LLM pulls them out as JSON.
+- [XERJ](https://www.reviewramble.com/github-repos/xerj) (3.6/5): One Rust binary that indexes a folder of code, docs and logs for agents to search, behind an Elasticsearch-compatible API and an MCP server.
+- [franken_ocr](https://www.reviewramble.com/github-repos/franken-ocr) (3.5/5): CPU-only Rust binary that runs Baidu's Unlimited-OCR and four smaller models on hand-written int8 kernels, with no Python or GPU.
+- [GraphRAG](https://www.reviewramble.com/github-repos/graphrag) (3.5/5): Microsoft Research pipeline that builds a knowledge graph and community summaries from documents to answer whole-dataset questions.
+- [NVIDIA NeMo Anonymizer](https://www.reviewramble.com/github-repos/nemo-anonymizer) (3.5/5): NVIDIA's Python library that finds personal data in text and redacts, hashes, swaps or rewrites it, using a small detector plus LLM checks.
+- [RustXNG](https://www.reviewramble.com/github-repos/rustxng) (3.5/5): Self-hosted metasearch for AI agents, a Rust port of SearXNG with a JSON API, page text fetching and an MCP server.
+- [Memanto](https://www.reviewramble.com/github-repos/memanto) (3.4/5): Shared memory for coding agents and agent frameworks, with typed memories and expiry rules, running on Moorcheh's own search engine.
+- [Vex](https://www.reviewramble.com/github-repos/vex) (3.4/5): CLI that copies agent memory between 14 vector stores through one portable file, then checks the copy record by record.
+- [VeritasGraph](https://www.reviewramble.com/github-repos/veritasgraph) (3.3/5): A local GraphRAG framework that cites a source for every answer and declines to answer when the evidence is missing.
+- [PolyUQuest](https://www.reviewramble.com/github-repos/polyuquest) (3.0/5): Research code for a CIKM 2026 demo: graph RAG over university websites that keeps page links and HTML structure.
+
+## Training & fine-tuning
+
+- [PyTorch](https://www.reviewramble.com/github-repos/pytorch) (4.9/5): The dominant deep learning framework: Python tensors and neural networks with strong GPU acceleration.
+- [Hugging Face Transformers](https://www.reviewramble.com/github-repos/transformers) (4.8/5): The standard Python library for defining, loading, training and running open models for text, vision and audio.
+- [Unsloth](https://www.reviewramble.com/github-repos/unsloth) (4.6/5): Faster, lower-memory fine-tuning for open LLMs, now with a desktop app and web UI for running and training models.
+- [TRL](https://www.reviewramble.com/github-repos/trl) (4.5/5): Hugging Face's library for post-training LLMs: supervised fine-tuning, DPO, GRPO and other reinforcement learning methods.
+- [slime](https://www.reviewramble.com/github-repos/slime) (4.4/5): Tsinghua and Z.ai's RL post-training framework joining Megatron training to SGLang rollouts; it trained every GLM release since 4.5.
+- [Axolotl](https://www.reviewramble.com/github-repos/axolotl) (4.3/5): Config-driven fine-tuning tool for open LLMs, from single GPUs to multi-node clusters.
+- [LlamaFactory](https://www.reviewramble.com/github-repos/llamafactory) (4.3/5): Fine-tuning framework for 100+ LLMs and vision-language models, with a web UI as well as a command line.
+- [nanochat](https://www.reviewramble.com/github-repos/nanochat) (4.3/5): Andrej Karpathy's minimal codebase for training a small ChatGPT-style model end to end on one GPU node.
+- [NVIDIA NeMo Speech](https://www.reviewramble.com/github-repos/nemo-speech) (4.3/5): NVIDIA's PyTorch toolkit for training and running speech models, formerly NVIDIA/NeMo: ASR, TTS, diarisation and speech LLMs.
+- [Qlib](https://www.reviewramble.com/github-repos/qlib) (4.1/5): Microsoft's open-source quant research platform: data layer, 25 benchmark models, backtesting and RL in one Python package.
+- [Oumi](https://www.reviewramble.com/github-repos/oumi) (4.0/5): Apache 2.0 library for data synthesis, fine-tuning, evaluation and serving of open models, now with tool-use training and RL environments.
+- [SkillOpt](https://www.reviewramble.com/github-repos/skillopt) (4.0/5): Microsoft Research's trainer that rewrites an agent's Markdown skill file from scored runs and keeps only edits that pass a validation set.
+- [TensorFlow](https://www.reviewramble.com/github-repos/tensorflow) (4.0/5): Google's end-to-end machine-learning framework for building, training and deploying models, strongest now in production, mobile and edge.
+- [Agent Lightning](https://www.reviewramble.com/github-repos/agent-lightning) (3.9/5): Microsoft Research's RL trainer that improves an existing agent by proxying its model calls, with no change to the agent's code.
+- [Grad](https://www.reviewramble.com/github-repos/grad) (3.9/5): PostHog's open-source CLI and SDKs for training small routers, decision models and LoRAs on your own traces, locally or on Gradiated Cloud.
+- [OpenResearcher](https://www.reviewramble.com/github-repos/openresearcher) (3.9/5): TIGER-AI-Lab's open recipe for deep-research agents: 97,000 offline search trajectories, a 30B model trained on them, and the harness.
+- [Eden](https://www.reviewramble.com/github-repos/eden) (3.8/5): Robot-learning framework on the Genesis simulator: one typed config per task, GPU-parallel training, then deployment to real robots.
+- [Kronos](https://www.reviewramble.com/github-repos/kronos) (3.8/5): An open foundation model for candlestick data that tokenises OHLCV bars and forecasts prices and volatility zero-shot.
+- [SuperMimic](https://www.reviewramble.com/github-repos/supermimic) (3.8/5): UC Berkeley's training code for a humanoid motion tracker learned through one differentiable world model, on one GPU in hours.
+- [TileKernels](https://www.reviewramble.com/github-repos/tilekernels) (3.8/5): DeepSeek's own TileLang kernels for MoE routing, FP8 and FP4 quantisation, Engram and mHC, on Hopper, Blackwell and Ascend.
+- [OPAL](https://www.reviewramble.com/github-repos/opal) (3.6/5): A PyTorch optimizer wrapper that lets Claude Code rewrite the optimizer and its schedule while your model trains.
+- [FinRL](https://www.reviewramble.com/github-repos/finrl) (3.5/5): The original open-source library for training reinforcement-learning trading agents, now kept as a teaching and research framework.
+
+## Chat apps & UIs
+
+- [ESPHome](https://www.reviewramble.com/github-repos/esphome) (4.6/5): Turns a YAML file into firmware for ESP32, ESP8266 and RP2040 boards that appear in Home Assistant on their own.
+- [Excalidraw](https://www.reviewramble.com/github-repos/excalidraw) (4.6/5): MIT-licensed whiteboard and React component for hand-drawn style diagrams, with encrypted live collaboration and Mermaid import.
+- [Immich](https://www.reviewramble.com/github-repos/immich) (4.6/5): Self-hosted Google Photos replacement with phone backup, face grouping and CLIP search run in its own machine-learning container.
+- [Open WebUI](https://www.reviewramble.com/github-repos/open-webui) (4.6/5): Self-hosted ChatGPT-style web interface for Ollama, OpenAI-compatible APIs and other model providers.
+- [rclone](https://www.reviewramble.com/github-repos/rclone) (4.6/5): Command-line sync, copy and mount for over 70 cloud storage services, with client-side encryption through its crypt remote.
+- [Anki](https://www.reviewramble.com/github-repos/anki) (4.5/5): Free flashcard program that shows each card again shortly before you would forget it, on computers, phones and the web.
+- [Dify](https://www.reviewramble.com/github-repos/dify) (4.5/5): Visual platform for building LLM apps, agent workflows and RAG pipelines, self-hosted or on Dify Cloud.
+- [shadcn/ui](https://www.reviewramble.com/github-repos/shadcn-ui) (4.5/5): React components you copy into your own code, now with an agent skill that teaches Claude Code, Codex and Cursor to use them properly.
+- [Stalwart](https://www.reviewramble.com/github-repos/stalwart) (4.5/5): Rust mail server speaking SMTP, IMAP, JMAP, CalDAV, CardDAV and Exchange protocols; its AI spam classifier is Enterprise-only.
+- [Syncthing](https://www.reviewramble.com/github-repos/syncthing) (4.5/5): MPL-licensed peer-to-peer folder sync that keeps notes, agent memory and model files identical across your machines with no cloud copy.
+- [Frigate](https://www.reviewramble.com/github-repos/frigate) (4.4/5): Network video recorder for IP cameras that runs object detection on your own hardware and reports to Home Assistant over MQTT.
+- [Kiwix](https://www.reviewramble.com/github-repos/kiwix) (4.4/5): Offline reader for Wikipedia and other websites packed into ZIM archives, on Android, desktop, Apple devices and a home server.
+- [LibreChat](https://www.reviewramble.com/github-repos/librechat) (4.4/5): MIT-licensed, self-hosted ChatGPT-style app for many model providers, with agents, MCP and enterprise sign-in.
+- [marimo](https://www.reviewramble.com/github-repos/marimo) (4.4/5): A reactive Python notebook saved as plain .py files, runnable as a script or web app, that coding agents can work inside.
+- [n8n](https://www.reviewramble.com/github-repos/n8n) (4.4/5): Fair-code workflow automation with 1,500+ integrations and AI agent nodes; self-host free for internal use or pay per execution.
+- [Ruffle](https://www.reviewramble.com/github-repos/ruffle) (4.4/5): Flash Player emulator written in Rust that plays old SWF games and animations on the web through WebAssembly, or as a desktop app.
+- [Sunshine](https://www.reviewramble.com/github-repos/sunshine) (4.4/5): Self-hosted game-streaming host for Moonlight clients, with GPU encoding on AMD, Intel, NVIDIA and Apple hardware.
+- [AnythingLLM](https://www.reviewramble.com/github-repos/anything-llm) (4.3/5): All-in-one desktop and Docker app for chatting with your documents using local or cloud models, with agents and MCP.
+- [changedetection.io](https://www.reviewramble.com/github-repos/changedetection-io) (4.3/5): Self-hosted web page change monitor with price and restock tracking, browser steps, and optional LLM rules and summaries using your own key.
+- [Handy](https://www.reviewramble.com/github-repos/handy) (4.3/5): Free, offline dictation for Windows, macOS and Linux: press a shortcut, speak, and the text lands in the field you are typing in.
+- [Hex (Anomaly)](https://www.reviewramble.com/github-repos/anomaly-hex) (4.3/5): Free local voice dictation for Mac, Windows and Linux from the OpenCode team: hold a key, speak, and it pastes, offline.
+- [Joplin](https://www.reviewramble.com/github-repos/joplin) (4.3/5): Free, open-source notes app with encrypted sync on every device, and optional AI that can run on your own computer.
+- [Meshtastic](https://www.reviewramble.com/github-repos/meshtastic) (4.3/5): Open firmware that turns cheap LoRa radios into an off-grid text mesh, with encryption whose default key is public.
+- [Windmill](https://www.reviewramble.com/github-repos/windmill) (4.3/5): Rust workflow engine that turns Python, TypeScript and SQL scripts into APIs, flows, cron jobs and internal apps, with AI agent steps.
+- [A2UI](https://www.reviewramble.com/github-repos/a2ui) (4.2/5): Google's open protocol for agents that answer with real app screens: stable at 1.0, safe by design, with SDKs still finding their feet.
+- [anarlog](https://www.reviewramble.com/github-repos/anarlog) (4.2/5): Open-source meeting notepad, formerly Hyprnote, that records your computer's audio with no bot in the call and keeps notes in local SQLite.
+- [Baserow](https://www.reviewramble.com/github-repos/baserow) (4.2/5): An open-source alternative to Airtable that you can run yourself, with apps, automations and AI agents built on the same tables.
+- [Chatwoot](https://www.reviewramble.com/github-repos/chatwoot) (4.2/5): Open-source support inbox for chat, email and social channels, with a paid AI agent, Captain, that answers from your docs.
+- [Data Formulator](https://www.reviewramble.com/github-repos/data-formulator) (4.2/5): Microsoft Research's local app that turns a plain-English question about your data into a table and an editable chart, code included.
+- [Harper](https://www.reviewramble.com/github-repos/harper) (4.2/5): Automattic's free, open-source English grammar checker on GitHub, in Rust: offline, no LLM and fast enough for every keystroke.
+- [Inbox Zero](https://www.reviewramble.com/github-repos/inbox-zero) (4.2/5): AI email assistant and mail client for Gmail and Outlook that you can self-host; free for personal use and teams under five.
+- [Jan](https://www.reviewramble.com/github-repos/jan) (4.2/5): Open-source desktop app for running LLMs offline, with an OpenAI-compatible local API and optional cloud models.
+- [Lago](https://www.reviewramble.com/github-repos/lago) (4.2/5): Open-source usage metering and billing that AI companies such as Mistral use to charge for tokens, compute and credits.
+- [PennyWise](https://www.reviewramble.com/github-repos/pennywise) (4.2/5): Open-source Android budget app that builds your spending record from bank SMS and answers questions with a Qwen model on the phone.
+- [Penpot](https://www.reviewramble.com/github-repos/penpot) (4.2/5): Open-source, self-hostable design and prototyping platform with an MCP server that lets coding agents read and edit your files.
+- [PocketPal AI](https://www.reviewramble.com/github-repos/pocketpal-ai) (4.2/5): Free iPhone and Android app that runs small AI models on the phone itself, so chats work with no signal
+- [v86](https://www.reviewramble.com/github-repos/v86) (4.2/5): An x86 PC emulator in a browser tab that compiles machine code to WebAssembly, so old Windows, DOS and 32-bit Linux boot on a page.
+- [Activepieces](https://www.reviewramble.com/github-repos/activepieces) (4.1/5): Open-source Zapier alternative whose TypeScript integrations double as MCP servers for AI agents.
+- [Cherry Studio](https://www.reviewramble.com/github-repos/cherry-studio) (4.1/5): Cross-platform desktop client for many cloud model providers and local servers, with knowledge bases, MCP and an agent.
+- [Humanoit](https://www.reviewramble.com/github-repos/humanoit) (4.1/5): A free, open-source browser editor that sculpts bodies and faces, grooms hair strand by strand, and drapes cloth in one project.
+- [KillerPDF](https://www.reviewramble.com/github-repos/killerpdf) (4.1/5): A free PDF editor for Windows, Linux and Android that edits, signs, scans and redacts on your own device, with no account.
+- [Lap](https://www.reviewramble.com/github-repos/lap) (4.1/5): Offline photo manager that finds pictures from a description and groups faces with AI running on your own computer.
+- [Neko](https://www.reviewramble.com/github-repos/neko) (4.1/5): A browser or Linux desktop in a Docker container, streamed over WebRTC to several people who can watch and take turns at the controls.
+- [Shaders](https://www.reviewramble.com/github-repos/shaders) (4.1/5): MIT-licensed WebGPU engine with 200+ stackable effect components for React, Vue, Svelte, Solid and plain JavaScript, plus an agent skill.
+- [TailRemote](https://www.reviewramble.com/github-repos/tailremote) (4.1/5): A tiny free program that lets you control your computer from any web browser, over your own private network.
+- [unkernel](https://www.reviewramble.com/github-repos/unkernel) (4.1/5): The Linux kernel itself compiled to WebAssembly, running unmodified arm64 Alpine and Debian binaries in a browser tab or Node.js.
+- [Anytype](https://www.reviewramble.com/github-repos/anytype) (4.0/5): A private workspace for notes, tasks and databases that works offline, encrypts everything and syncs directly between your devices.
+- [Astryx](https://www.reviewramble.com/github-repos/astryx) (4.0/5): Meta's open-source React design system, with a CLI built so coding agents can look up components and build pages the same way people do.
+- [Bento](https://www.reviewramble.com/github-repos/bento) (4.0/5): A slide deck that is one HTML file, with its own viewer, editor and presenter mode built in; the recipient needs nothing else.
+- [Dawarich](https://www.reviewramble.com/github-repos/dawarich) (4.0/5): Self-hosted replacement for Google Maps Timeline that records where you go, maps it and pins your Immich or PhotoPrism photos to the route.
+- [DBX](https://www.reviewramble.com/github-repos/dbx) (4.0/5): Free 25 MB desktop client for 100+ databases with an AI SQL assistant and a separate MCP server that lets coding agents query them.
+- [DeepTutor](https://www.reviewramble.com/github-repos/deeptutor) (4.0/5): HKU's self-hosted learning workspace: a tutor that chats, quizzes, builds books from your documents and remembers what you know.
+- [ERPNext](https://www.reviewramble.com/github-repos/erpnext) (4.0/5): Open-source ERP for accounts, stock, manufacturing and projects; AI is not its focus, but Frappe v16 now opens it to agents over MCP.
+- [GitDiagram](https://www.reviewramble.com/github-repos/gitdiagram) (4.0/5): Swap 'hub' for 'diagram' in a GitHub URL and get a clickable Mermaid map of the repository's main parts, plus a narrated video.
+- [JSON Crack](https://www.reviewramble.com/github-repos/jsoncrack) (4.0/5): Browser-based viewer that draws JSON, YAML, CSV and XML as a node graph you can search, convert and export, with a 1,200-node default cap.
+- [Kiwix JS](https://www.reviewramble.com/github-repos/kiwix-js) (4.0/5): Kiwix's offline reader for Wikipedia and other ZIM archives as a browser extension and web app, with nothing to install beyond the browser.
+- [Medplum](https://www.reviewramble.com/github-repos/medplum) (4.0/5): Open-source FHIR server, auth and React kit for healthcare apps, with an LLM operation and an MCP endpoint built in.
+- [Open Notebook](https://www.reviewramble.com/github-repos/open-notebook) (4.0/5): A self-hosted NotebookLM: chat, notes and multi-speaker podcasts over your own sources, on whichever model provider you choose.
+- [open-slide](https://www.reviewramble.com/github-repos/open-slide) (4.0/5): A React slide framework for coding agents: the agent writes each page as code, and you edit, comment and present in the browser.
+- [openGym](https://www.reviewramble.com/github-repos/opengym) (4.0/5): Self-hostable gym and body-weight tracker for phone and watch, with an optional AI coach and MCP server that stay off until you enable them.
+- [OpenReader](https://www.reviewramble.com/github-repos/openreader) (4.0/5): Free, open-source app that reads books and PDFs aloud, highlights each word and saves audiobooks, with voices that work offline
+- [OpenUI](https://www.reviewramble.com/github-repos/openui) (4.0/5): Thesys' MIT toolkit that lets a model answer with charts, forms and tables from your own component library, streamed as they are written.
+- [OpnForm](https://www.reviewramble.com/github-repos/opnform) (4.0/5): An open-source Typeform and Tally alternative with unlimited forms, a Docker self-host path and a small, OpenAI-backed AI layer.
+- [PhotoPrism](https://www.reviewramble.com/github-repos/photoprism) (4.0/5): Self-hosted photo library that labels, captions and groups faces with models on your own server, with paid tiers for families and teams.
+- [Piik](https://www.reviewramble.com/github-repos/piik) (4.0/5): A self-hostable room for screen sharing, voice chat, watching together and handing over control, joined by browser link with no account.
+- [Plane](https://www.reviewramble.com/github-repos/plane) (4.0/5): AGPL project tracker in the Jira and Linear mould, with an official MCP server; its built-in AI agents need the Commercial edition.
+- [PocketBase](https://www.reviewramble.com/github-repos/pocketbase) (4.0/5): A free backend in a single file: database, sign-in, file storage and an admin page, running on one cheap server.
+- [Project N.O.M.A.D.](https://www.reviewramble.com/github-repos/project-nomad) (4.0/5): Turns a spare PC into an offline library of Wikipedia, medical guides, courses and maps, with an optional local AI chat
+- [React Bits](https://www.reviewramble.com/github-repos/react-bits) (4.0/5): 215+ free animated React components and backgrounds, in JS or TypeScript with CSS or Tailwind, ready to drop in or hand to an agent.
+- [Stirling PDF](https://www.reviewramble.com/github-repos/stirling-pdf) (4.0/5): Self-hosted PDF editor and API with more than 50 tools, plus an optional AI engine and MCP server under a separate commercial licence.
+- [Univer](https://www.reviewramble.com/github-repos/univer) (4.0/5): Apache-2.0 TypeScript SDK for embedding spreadsheets and documents in your own app; Excel files, collaboration and agent tools cost extra.
+- [Voicebox](https://www.reviewramble.com/github-repos/voicebox) (4.0/5): Free desktop studio for voice cloning, speech, dictation and agent voices, all local; nothing stops you cloning a voice without consent.
+- [Watcher](https://www.reviewramble.com/github-repos/watcher) (4.0/5): Thales CERT's self-hosted threat watch for lookalike domains, leaks and exploited CVEs, with LLM-written summaries of the security news.
+- [Web-Check](https://www.reviewramble.com/github-repos/web-check) (4.0/5): Self-hostable OSINT dashboard that runs 44 checks on any website, from DNS and TLS to headers, trackers and open ports, in one page.
+- [ZigZag](https://www.reviewramble.com/github-repos/zigzag) (4.0/5): Free Rust embroidery editor that turns SVG and image artwork into machine stitch files, with an MCP server so an AI agent can co-design.
+- [BrowserOS](https://www.reviewramble.com/github-repos/browseros) (3.9/5): Two AGPL Chromium forks: BrowserOS with a built-in agent, and BrowserOS neo, a second browser your coding agents drive over MCP.
+- [Cyrano](https://www.reviewramble.com/github-repos/cyrano) (3.9/5): On-screen helper that shows older relatives where to click, warns them about scams and lets you join from a browser
+- [God's Eye View](https://www.reviewramble.com/github-repos/gods-eye-view) (3.9/5): A browser-based 3D globe of live public data, from aircraft and ships to satellites and cameras, steered by a voice AI agent.
+- [guitarist.tools](https://www.reviewramble.com/github-repos/guitarist-tools) (3.9/5): A free, open-source guitar practice studio that splits songs into stems on your own computer so you can mute, slow and loop the guitar part.
+- [gyotaku](https://www.reviewramble.com/github-repos/gyotaku) (3.9/5): Offline desktop search for the text inside your screenshots, with PaddleOCR models and SQLite running on your own machine.
+- [It's a Plan](https://www.reviewramble.com/github-repos/itsaplan) (3.9/5): It's a Plan (croffasia/itsaplan on GitHub): a self-hosted AGPL tracker like Linear where AI agents are project members that take issues.
+- [LearnHarness](https://www.reviewramble.com/github-repos/learnharness) (3.9/5): A desktop AI tutor that tests what you know first, plans lessons from there and keeps what you learn in a local knowledge graph.
+- [LobeHub (formerly LobeChat)](https://www.reviewramble.com/github-repos/lobehub) (3.9/5): Open-source agent workspace, formerly LobeChat, that adds self-improving agents to Slack, Discord and Feishu; self-hosted or cloud.
+- [Mailflare](https://www.reviewramble.com/github-repos/mailflare) (3.9/5): Self-hosted email, calendar, booking and files on your own domain, on Cloudflare Workers, Docker or Vercel, with an AI assistant.
+- [NekoDrop](https://www.reviewramble.com/github-repos/nekodrop) (3.9/5): A free Windows app that sends files to and from an iPhone, iPad or Mac over AirDrop, using your PC's own Wi-Fi card.
+- [Open Artifacts](https://www.reviewramble.com/github-repos/open-artifacts) (3.9/5): Lets your coding agent make slides, spreadsheets and docs you can edit yourself, then sends your comments back to it to fix.
+- [OpenMAIC](https://www.reviewramble.com/github-repos/openmaic) (3.9/5): Tsinghua's self-hosted AI classroom: a topic or document becomes slides, quizzes, simulations and AI teachers who talk and draw.
+- [OpenPencil](https://www.reviewramble.com/github-repos/openpencil) (3.9/5): An open-source, AI-native design editor that reads and writes native Figma files, runs in the browser with no account.
+- [openpilot](https://www.reviewramble.com/github-repos/openpilot) (3.9/5): comma's open-source driver assistance, now at 1.0: it steers, brakes and sets its own speed on 300+ cars while you supervise.
+- [OpenSEO](https://www.reviewramble.com/github-repos/open-seo) (3.9/5): MIT-licensed GitHub repo for pay-as-you-go keyword, backlink, rank and audit data from DataForSEO, self-hosted or $10 a month hosted.
+- [OpenTakeoff](https://www.reviewramble.com/github-repos/opentakeoff) (3.9/5): A browser takeoff tool for construction plans, with an MCP server that lets an AI agent measure the same sheets for a person to approve.
+- [PhoneBox](https://www.reviewramble.com/github-repos/phonebox) (3.9/5): PhoneBox (ersinkoc/phonebox on GitHub) turns a spare Android phone into a PC touch panel with system stats and Claude Code prompts.
+- [Postiz](https://www.reviewramble.com/github-repos/postiz) (3.9/5): Open-source social media scheduler with AI drafting, a public API, a hosted MCP server and an agent CLI; AGPL-3.0.
+- [Presenton](https://www.reviewramble.com/github-repos/presenton) (3.9/5): Open-source app that turns a prompt or a document into an editable PowerPoint or PDF deck, using a model you choose.
+- [Sim](https://www.reviewramble.com/github-repos/sim) (3.9/5): Apache-2.0 workspace for building AI agent workflows on a canvas or by chat, with 280+ integrations, self-hosted or on Sim Cloud.
+- [Sure](https://www.reviewramble.com/github-repos/sure) (3.9/5): Community fork of Maybe Finance: a self-hosted personal finance app with an AI assistant, local-model support and an MCP endpoint.
+- [Three-Live](https://www.reviewramble.com/github-repos/three-live) (3.9/5): Google's beta runtime that compiles AI-written Three.js into native Filament, RealityKit and WebXR, with an MCP server for agents.
+- [UI SDK](https://www.reviewramble.com/github-repos/vercel-labs-ui) (3.9/5): Vercel Labs' beta library of accessible UI behaviours that agents build components from, then operate by label instead of clicking.
+- [Ventoy](https://www.reviewramble.com/github-repos/ventoy) (3.9/5): Bootable USB tool that holds many ISO images at once: copy the files on, pick one from a menu at boot, no reformatting.
+- [AionUi](https://www.reviewramble.com/github-repos/aionui) (3.8/5): Free desktop app running a built-in agent plus Claude Code, Codex, OpenClaw and 20+ CLI agents, with schedules and remote access.
+- [AQBot](https://www.reviewramble.com/github-repos/aqbot) (3.8/5): Rust and Tauri desktop client that chats with many providers at once, searches a local knowledge base and runs a local API gateway.
+- [DigUp](https://www.reviewramble.com/github-repos/digup) (3.8/5): Desktop app that finds photos, PDF pages, podcast minutes, video moments and code by description, on-device with EmbeddingGemma 2.
+- [Docmost](https://www.reviewramble.com/github-repos/docmost) (3.8/5): Self-hosted Confluence and Notion alternative whose AI chat, answers and MCP server can run on Ollama, behind a paid licence.
+- [Dossier](https://www.reviewramble.com/github-repos/dossier) (3.8/5): A self-hosted job search for one person: one profile, tailored resumes and cover letters, and every application tracked to an offer.
+- [GenOffice](https://www.reviewramble.com/github-repos/genoffice) (3.8/5): Genspark's free desktop office suite with an AI panel, plus a CLI, skill and MCP server so coding agents can write real Office files.
+- [ggwave](https://www.reviewramble.com/github-repos/ggwave) (3.8/5): A tiny C++ library that sends short messages between nearby devices as chirps through a speaker and microphone, no network needed.
+- [Gui](https://www.reviewramble.com/github-repos/usegui) (3.8/5): Free desktop app: point at your running web app and Claude Code, Codex or another agent you already use edits the code.
+- [Langflow](https://www.reviewramble.com/github-repos/langflow) (3.8/5): MIT-licensed visual builder for AI agents, RAG pipelines and MCP servers, owned by IBM via DataStax.
+- [Lastbook](https://www.reviewramble.com/github-repos/lastbook) (3.8/5): Open-source offline survival library of manuals, videos and US maps, with no telemetry and an optional local Gemma model that cites pages.
+- [Local Roborock Server](https://www.reviewramble.com/github-repos/local-roborock-server) (3.8/5): A self-hosted stand-in for Roborock's cloud, running on your network so a compatible robot vacuum keeps live maps and room cleaning offline.
+- [Locally Uncensored](https://www.reviewramble.com/github-repos/locally-uncensored) (3.8/5): Free desktop app that puts local chat, image and video generation and a coding agent in one window, with refusal-free models.
+- [Loom (Telegram)](https://www.reviewramble.com/github-repos/telegram-loom) (3.8/5): Telegram's open-source macOS UI engine: a SwiftUI-like language that AI agents can edit, check and render live inside a running app.
+- [Macro](https://www.reviewramble.com/github-repos/macro) (3.8/5): Email, team chat, docs, tasks, calls and a CRM in one open-source app, with AI agents that can search all of it.
+- [Minutes](https://www.reviewramble.com/github-repos/minutes) (3.8/5): Free recorder that transcribes meetings and voice memos on your device into Markdown files Claude can search over MCP.
+- [NocoBase](https://www.reviewramble.com/github-repos/nocobase) (3.8/5): Self-hosted no-code platform for internal business apps, with built-in AI employees and a CLI that coding agents can drive.
+- [OpenDesign](https://www.reviewramble.com/github-repos/open-design) (3.8/5): Local-first design workspace that uses the coding agent you already run to make prototypes, decks, images and video from a brief.
+- [SurfSense](https://www.reviewramble.com/github-repos/surfsense) (3.8/5): Free desktop app that answers questions from your own files with citations and turns them into slides, reports and quizzes.
+- [Topcoat](https://www.reviewramble.com/github-repos/topcoat) (3.8/5): The Tokio team's full-stack Rust web framework: server-rendered pages and browser interactivity with no separate JavaScript app.
+- [uniTerm](https://www.reviewramble.com/github-repos/uniterm) (3.8/5): Free all-in-one client for SSH, RDP, SFTP and databases, with a bring-your-own-key AI agent and an MCP bridge.
+- [VeighNa (vn.py)](https://www.reviewramble.com/github-repos/vnpy) (3.8/5): A Python trading platform wired to Chinese futures and equity brokers, now with an ML alpha-research module modelled on Qlib.
+- [Whispur](https://www.reviewramble.com/github-repos/whispur) (3.8/5): Free, open-source Mac dictation that works on your own machine, with optional cloud speech engines and AI clean-up
+- [Yogurt](https://www.reviewramble.com/github-repos/yogurt) (3.8/5): MIT desktop meeting notes from Frigade: records calls without a bot, transcribes with Whisper and summarises with a local model.
+- [AFFiNE](https://www.reviewramble.com/github-repos/affine) (3.7/5): Open-source docs-and-whiteboard workspace whose AI writes, maps and chats, but only through a cloud account or your own server.
+- [AI File Sorter](https://www.reviewramble.com/github-repos/ai-file-sorter) (3.7/5): Free desktop app that suggests a folder and a clearer name for each messy file, then waits for your approval.
+- [AppFlowy](https://www.reviewramble.com/github-repos/appflowy) (3.7/5): Notion-style workspace in Flutter and Rust with local AI through Ollama, now an open client on top of a closed, seat-licensed server.
+- [Askimo](https://www.reviewramble.com/github-repos/askimo) (3.7/5): Native desktop app that puts OpenAI, Claude, Gemini, Grok and local models in one window, with local document search, MCP and agent CLIs.
+- [Buzz](https://www.reviewramble.com/github-repos/buzz) (3.7/5): Block's self-hostable team workspace where people and AI agents share channels, code review and workflows on one signed Nostr event log.
+- [EdgeEver](https://www.reviewramble.com/github-repos/edgeever) (3.7/5): Self-hosted Evernote-style notes on Cloudflare's free tier or Docker, with bring-your-own-key AI and a scoped MCP endpoint.
+- [f*ck_data_brokers](https://www.reviewramble.com/github-repos/f-ck-data-brokers) (3.7/5): One Python file that sends legal deletion letters to registered data brokers from your own mailbox, then chases the replies.
+- [Hob](https://www.reviewramble.com/github-repos/hob) (3.7/5): MIT desktop app from Frigade that picks the largest open model your machine can run and works on your files offline, with no telemetry.
+- [Local Lens](https://www.reviewramble.com/github-repos/local-lens) (3.7/5): Free desktop app that sorts photo folders by date, place and the people in them, with face recognition run on your own computer.
+- [MaxKB](https://www.reviewramble.com/github-repos/maxkb) (3.7/5): FIT2CLOUD's self-hosted platform for RAG knowledge bases and agent workflows, popular in China and patched at a brisk pace.
+- [Odysseus](https://www.reviewramble.com/github-repos/odysseus) (3.7/5): PewDiePie's self-hosted AI workspace: chat, agents, deep research, documents, email and calendar behind one Docker Compose file.
+- [Open CoDesign](https://www.reviewramble.com/github-repos/open-codesign) (3.7/5): MIT desktop app that turns a prompt into a prototype, deck or PDF with whichever model you already pay for.
+- [OpenFile](https://www.reviewramble.com/github-repos/openfile) (3.7/5): 590 free file tools for PDF, image, video and audio that run in your browser or desktop app, with local AI and no uploads.
+- [Paper Shaders](https://www.reviewramble.com/github-repos/paper-shaders) (3.7/5): Zero-dependency canvas shaders for mesh gradients, liquid metal, dithering and procedural textures, from npm or designed in Paper.
+- [RSCode](https://www.reviewramble.com/github-repos/rscode) (3.7/5): VS Code 1.151 rebuilt in Rust on GPUI by coding agents: your settings and extensions, a fifth of the memory, and no AI features.
+- [Rune](https://www.reviewramble.com/github-repos/rune) (3.7/5): Anomaly's GPU-rendered Rust UI framework for desktop, mobile and web, built so coding agents can render and test apps headlessly.
+- [screenpipe](https://www.reviewramble.com/github-repos/screenpipe) (3.7/5): Records your screen and audio, keeps it local and lets agents search it over MCP; no longer open source for business use.
+- [Thunderbolt](https://www.reviewramble.com/github-repos/thunderbolt) (3.7/5): Thunderbird's open-source AI client for organisations: your models, encrypted sync, and a server you have to run yourself.
+- [ToolJet](https://www.reviewramble.com/github-repos/tooljet) (3.7/5): Open-source builder for admin panels and dashboards on your own databases; the AI app generation and agents sit in paid editions.
+- [Alpagua](https://www.reviewramble.com/github-repos/alpagua) (3.6/5): Free, open-source chat app that puts OpenAI, Anthropic, Mistral, OpenRouter and your own Ollama models in one window
+- [Clipy (clipboard manager)](https://www.reviewramble.com/github-repos/clipy-clipboard) (3.6/5): Free, MIT-licensed macOS menu-bar app for clipboard history and saved text snippets, maintained since 2015 as ClipMenu's successor.
+- [Global Hack Map](https://www.reviewramble.com/github-repos/global-hack-map) (3.6/5): A days-old globe of breaches, exploited CVEs and ransomware claims from public feeds, with a status label on every incident.
+- [iKnow](https://www.reviewramble.com/github-repos/iknow) (3.6/5): A read-only local web viewer for the personal knowledge graph macOS quietly builds about you from Messages, Photos, Calendar and Contacts.
+- [Lalabase](https://www.reviewramble.com/github-repos/lalabase) (3.6/5): Self-hosted tickets, time, docs and meetings for agencies and their clients, with an assistant that cites your own project data.
+- [Logseq](https://www.reviewramble.com/github-repos/logseq) (3.6/5): Free, open-source outliner for linked notes, now split into a new database app in beta and an older Markdown app kept on maintenance.
+- [NocoDB](https://www.reviewramble.com/github-repos/nocodb) (3.6/5): Airtable-style spreadsheet front end for your own database, with an AI assistant and MCP server; no longer open source since January 2026.
+- [Replica](https://www.reviewramble.com/github-repos/replica) (3.6/5): GitHub Design's MIT prototyping kit: describe a screen in the Copilot app and get a clickable prototype built from your own design system.
+- [TeleDrive](https://www.reviewramble.com/github-repos/teledrive) (3.6/5): Turns a private Telegram channel into a backup drive for Android and desktop. Encryption is optional and off by default.
+- [Vane (formerly Perplexica)](https://www.reviewramble.com/github-repos/vane) (3.6/5): Self-hosted AI answer engine, formerly Perplexica, that searches through SearXNG and answers with citations from the model you pick.
+- [Bigcapital](https://www.reviewramble.com/github-repos/bigcapital) (3.5/5): Self-hosted AGPL accounting for small firms; its only AI is a read-only OpenAI chat assistant that has not reached a release yet.
+- [Coze Studio](https://www.reviewramble.com/github-repos/coze-studio) (3.5/5): ByteDance's open-sourced core of the Coze agent builder: visual agents, workflows and RAG under Apache 2.0, with development slowing.
+- [Data Analysis Agent (Sage Agent)](https://www.reviewramble.com/github-repos/data-analysis-agent) (3.5/5): Self-hosted app that turns questions about spreadsheets or a SQL database into queries, charts and Word, PowerPoint or Excel reports.
+- [Fincept Terminal](https://www.reviewramble.com/github-repos/fincept-terminal) (3.5/5): Native C++ desktop finance terminal with 100+ data connectors, 37 bring-your-own-key AI agents and paper trading, under a confusing licence.
+- [Hatamoto](https://www.reviewramble.com/github-repos/hatamoto) (3.5/5): A WordPress replacement in one Go binary on Postgres, with sandboxed WebAssembly plugins, signed self-updates and AI crawler reports.
+- [iDroid](https://www.reviewramble.com/github-repos/idroid) (3.5/5): A new Android app that swaps in a custom kernel and translates iOS's syscalls, so unmodified iOS boots with accelerated graphics.
+- [Kiri](https://www.reviewramble.com/github-repos/kiri) (3.5/5): A small Rust container runtime that speaks the Docker Engine API, as a lighter stand-in for Docker Desktop on Mac, Windows and Linux.
+- [Lifestream](https://www.reviewramble.com/github-repos/lifestream) (3.5/5): Open-source Mac app that keeps your messages, mail, photos, places, health and screen in one encrypted local folder agents can query.
+- [MRNote](https://www.reviewramble.com/github-repos/mrnote) (3.5/5): Open-source notes workspace that also opens Word, Excel, PowerPoint and PDF files, with AI edits you can preview and undo.
+- [OpenDashboards](https://www.reviewramble.com/github-repos/opendashboards) (3.5/5): Thesys' MIT app that turns a plain-English question into a live dashboard over your databases, built by its paid OpenUI Cloud API.
+- [Paperbat](https://www.reviewramble.com/github-repos/paperbat) (3.5/5): A free PDF editor for Windows and Linux that works offline, with a command line and tools for AI assistants. Download it from one page only.
+- [Slop Sans](https://www.reviewramble.com/github-repos/slopsans) (3.5/5): Free font that puts a red squiggle under stock AI phrases as you type, with no plug-in or program running
+- [Document-to-Podcast](https://www.reviewramble.com/github-repos/document-to-podcast) (3.4/5): Mozilla.ai's local program that turns a document into a two-voice podcast, with no graphics card or API key
+- [Hermes Workspace](https://www.reviewramble.com/github-repos/hermes-workspace) (3.4/5): A browser workspace for Hermes Agent: chat, memory, skills, files, a terminal and a multi-agent swarm, from a maker who has moved on.
+- [Jantt](https://www.reviewramble.com/github-repos/jantt) (3.4/5): TypeScript Gantt chart engine that renders an LLM's JSON plan as an editable timeline, with a dependency solver, CLI and MCP server.
+- [Polyseer](https://www.reviewramble.com/github-repos/polyseer) (3.4/5): Paste a Polymarket or Kalshi link and a Valyu DeepResearch run returns a probability, a side to take and evidence for and against.
+- [TapFeed (formerly Tapo-Viewer)](https://www.reviewramble.com/github-repos/tapfeed) (3.4/5): Small Windows app for TP-Link Tapo cameras: live RTSP view, SD card recordings, downloads and pan-tilt, all on your home network.
+- [UI Tools (ui-layouts)](https://www.reviewramble.com/github-repos/ui-tools) (3.4/5): Free browser generators for mesh gradients, Tailwind shadows, SVG clip-paths, background patterns and shadcn/ui colour themes.
+- [Global Threat Map](https://www.reviewramble.com/github-repos/global-threat-map) (3.3/5): Next.js situational-awareness map of conflicts and events, with country briefs and entity dossiers from Valyu; no auth by default.
+- [AI Connect](https://www.reviewramble.com/github-repos/aiconnect) (3.2/5): Free kit for adding an AI chat to your website that runs on each visitor's own ChatGPT, Claude or Gemini account
+- [ClawPal](https://www.reviewramble.com/github-repos/clawpal) (3.2/5): Desktop app that installs, configures and repairs OpenClaw through forms instead of hand-edited JSON, locally or over SSH.
+- [Everything by Puter](https://www.reviewramble.com/github-repos/everything) (3.2/5): 51 free browser apps that imitate Excel, Photoshop, AutoCAD and more. Some open the original files well; others are still early drafts.
+- [Khoj](https://www.reviewramble.com/github-repos/khoj) (3.2/5): Self-hostable AI second brain: chat over your notes and documents with local or hosted models, now self-host only after its cloud closed.
+- [FounderOS](https://www.reviewramble.com/github-repos/founderos) (3.1/5): Local Next.js dashboard for a one-person company: inbox, clients, money, social and a roster of read-only AI agents in one place.
+- [InteraOne](https://www.reviewramble.com/github-repos/interaone) (3.1/5): A self-hosted, agent-first customer support platform pitched as an open alternative to Intercom and Zendesk, with no per-resolution fee.
+- [LastBrowser](https://www.reviewramble.com/github-repos/lastbrowser) (3.0/5): GPL-3.0 Electron browser for Windows with an AI sidebar, a built-in terminal and isolated Spaces; one maintainer, beta, no macOS.
+- [OpenCloudCRM](https://www.reviewramble.com/github-repos/opencloudcrm) (3.0/5): Self-hosted website builder, contact list and email marketing in one app, with an MCP server for outside AI agents
+- [ArchFlow](https://www.reviewramble.com/github-repos/archflow) (2.9/5): Self-hosted architecture workspace with a design chat, live canvas shared with MCP agents, and a licence that bars commercial use.
+- [acestep.vst3](https://www.reviewramble.com/github-repos/acestep-vst3) (2.8/5): The ACE-Step team's VST3 plugin for making ACE-Step 1.5 songs in a DAW, with a local C++ server; its code stopped in March 2026.
+- [RuView (formerly WiFi DensePose)](https://www.reviewramble.com/github-repos/ruview) (2.1/5): ESP32 Wi-Fi sensing project that claims through-wall presence, pose and vital signs; its own issue tracker shows most of it is unproven.
+
+## Coding agents
+
+- [OpenCode](https://www.reviewramble.com/github-repos/opencode) (4.6/5): MIT-licensed terminal coding agent that works with almost any model provider, from the team behind SST.
+- [OpenAI Codex CLI](https://www.reviewramble.com/github-repos/codex) (4.5/5): OpenAI's open-source terminal coding agent, written in Rust and included with ChatGPT plans.
+- [Cline](https://www.reviewramble.com/github-repos/cline) (4.4/5): Open-source coding agent for VS Code, JetBrains and the terminal that asks before each change; bring your own model.
+- [herdr](https://www.reviewramble.com/github-repos/herdr) (4.4/5): A terminal multiplexer built for coding agents: a background server keeps every pane running and flags the agent that needs you.
+- [OpenHands](https://www.reviewramble.com/github-repos/openhands) (4.4/5): Self-hosted control centre for coding agents: runs OpenHands, Claude Code, Codex and other ACP agents locally, on VMs or in the cloud.
+- [Worktrunk](https://www.reviewramble.com/github-repos/worktrunk) (4.4/5): A Rust CLI that makes git worktrees as easy as branches, so five or ten coding agents can work in parallel without colliding.
+- [Pi](https://www.reviewramble.com/github-repos/pi-coding-agent) (4.3/5): Minimal, extensible terminal coding agent and TypeScript toolkit from Earendil; the harness inside OpenClaw.
+- [omp (oh-my-pi)](https://www.reviewramble.com/github-repos/oh-my-pi) (4.2/5): Stencil Labs' fork of Pi that adds LSP, a debugger, subagents, hashline edits and a Rust core; full auto-approval by default.
+- [Orca](https://www.reviewramble.com/github-repos/orca) (4.2/5): An open-source desktop workspace for running several coding agents side by side, each in its own git worktree.
+- [Orchestrator.inc (Agent Orchestrator)](https://www.reviewramble.com/github-repos/orchestrator-inc) (4.2/5): A free desktop app that runs a fleet of coding agents, each in its own branch, and chases CI failures back to the right one.
+- [Prime Agent](https://www.reviewramble.com/github-repos/prime-agent) (4.2/5): Prime Intellect's terminal agent whose one tool is a persistent Python REPL, with code-spawned subagents and a self-editing harness.
+- [Crush](https://www.reviewramble.com/github-repos/crush) (4.1/5): Charm's terminal coding agent in Go: any model, language servers and MCP, under a source-available licence that turns MIT after two years.
+- [goose](https://www.reviewramble.com/github-repos/goose) (4.1/5): Extensible local AI agent from Block, now under the Linux Foundation's Agentic AI Foundation, with desktop and CLI apps.
+- [Juggler](https://www.reviewramble.com/github-repos/juggler) (4.1/5): Free desktop app for working with AI coding agents, with your files, Git changes and a terminal beside the chat
+- [Multica](https://www.reviewramble.com/github-repos/multica) (4.1/5): A shared issue board where Claude Code, Codex, Cursor and other agent CLIs take assignments, report progress and hand work back.
+- [Open Code Review](https://www.reviewramble.com/github-repos/open-code-review) (4.1/5): Alibaba's code-review CLI: deterministic file selection and rules around an LLM agent, for line-level comments on diffs or whole files.
+- [T3 Code](https://www.reviewramble.com/github-repos/t3code) (4.1/5): An open control surface that runs Claude Code, Codex, Copilot and other agents on your machine, from a desktop, browser or phone.
+- [Archon](https://www.reviewramble.com/github-repos/archon) (4.0/5): Self-hosted engine that runs Claude Code and Codex through your YAML workflows, with test loops, approval gates and issue-to-PR queues.
+- [Freehand](https://www.reviewramble.com/github-repos/freehand) (4.0/5): Microsoft Research's bare agent harness: one bash tool, a 200-word prompt and a cost meter, with the model left to decide the rest.
+- [Kilo Code](https://www.reviewramble.com/github-repos/kilo-code) (4.0/5): MIT-licensed coding agent for VS Code, JetBrains and the CLI, with agent modes and 500+ models at provider rates.
+- [mini-swe-agent](https://www.reviewramble.com/github-repos/mini-swe-agent) (4.0/5): About 100 lines of Python that solve GitHub issues, from the Princeton and Stanford team behind SWE-bench and SWE-agent.
+- [Claude Squad](https://www.reviewramble.com/github-repos/claude-squad) (3.9/5): A small terminal app that runs several coding agents at once, each in its own tmux session and git worktree.
+- [Codeg](https://www.reviewramble.com/github-repos/codeg) (3.9/5): A workspace that runs twenty coding agents in one chat, lets them hand work to each other, and imports every agent's past sessions.
+- [Daintree](https://www.reviewramble.com/github-repos/daintree) (3.9/5): Desktop app that runs Claude Code, Codex and 15 other agent CLIs side by side, one git worktree each, with a review pane before merge.
+- [Open Interpreter](https://www.reviewramble.com/github-repos/open-interpreter) (3.9/5): A Rust fork of OpenAI's Codex that copies the harnesses of Claude Code, Kimi Code, Qwen Code and others to get more out of cheaper models.
+- [OpenQodex](https://www.reviewramble.com/github-repos/openqodex) (3.9/5): A second Claude Code or Codex session reviews your agent's change before you push, with scanners, quote checks and a local code graph.
+- [xtool](https://www.reviewramble.com/github-repos/xtool) (3.9/5): Builds, signs and installs SwiftPM iOS apps from Linux, WSL or macOS without Xcode, so a Linux agent can ship to an iPhone.
+- [Gas City](https://www.reviewramble.com/github-repos/gas-city) (3.8/5): Gas City's `gc` breaks a job into Beads tasks and runs teams of Claude Code, Codex or Gemini agents on them in parallel.
+- [InsForge](https://www.reviewramble.com/github-repos/insforge) (3.8/5): Open-source Postgres backend built for coding agents to operate through MCP or a CLI: auth, storage, functions, a model gateway and deploys.
+- [Kettu](https://www.reviewramble.com/github-repos/kettu) (3.8/5): A free desktop app that runs Claude Code, Codex and 48 other coding agents in split panes, with phone access you can host yourself.
+- [MonoCode](https://www.reviewramble.com/github-repos/monocode) (3.8/5): A desktop app that runs Claude Code, Codex, Cursor and eight other agent CLIs side by side on your logins, with worktrees and remote hosts.
+- [OpenComputer by Digger](https://www.reviewramble.com/github-repos/digger-opencomputer) (3.8/5): Open-source Devin rival from Digger: mention @Computer in Slack and a Claude agent works in its own container and opens a pull request.
+- [OpenIDEA](https://www.reviewramble.com/github-repos/openidea) (3.8/5): An IntelliJ-style IDE rebuilt on a Rust core, with Claude Code, Codex and 13 other agents in worktree tasks and an MCP server.
+- [Ovis](https://www.reviewramble.com/github-repos/ovis) (3.8/5): A browser, phone and Mac client for herdr that turns your agent panes into chats you can answer from anywhere.
+- [Qwen Code](https://www.reviewramble.com/github-repos/qwen-code) (3.8/5): Alibaba's Apache-licensed terminal agent, forked from Gemini CLI, with subagents and IDE plugins; its free model tier ended in April.
+- [ThinkRail](https://www.reviewramble.com/github-repos/thinkrail) (3.8/5): A JetBrains incubator IDE built around the pi coding agent: worktree workspaces, living SPEC.md files, parallel chats and a GitHub PR loop.
+- [DeepSeek Harness](https://www.reviewramble.com/github-repos/deepseek-harness) (3.7/5): DeepSeek's open-source agent harness in which models, tools, sandbox and the agent loop are all plugins. A developer preview, unaudited.
+- [LoopForge](https://www.reviewramble.com/github-repos/loopforge) (3.7/5): Tencent's MIT-licensed platform on GitHub (Tencent/LoopForge) that runs Claude Code, Codex and other coding agents through approval gates.
+- [oh-my-hermes](https://www.reviewramble.com/github-repos/oh-my-hermes) (3.7/5): Community layer over Hermes Agent: parallel coding lanes, a model per lane, and no "done" until a test passes.
+- [Stakpak](https://www.reviewramble.com/github-repos/stakpak) (3.7/5): Rust terminal agent for DevOps work that hides secrets from the model and can run on a server around the clock.
+- [Wasp](https://www.reviewramble.com/github-repos/wasp) (3.7/5): Rails-like full-stack framework for React, Node.js and Prisma whose single app spec gives coding agents a map of the whole app.
+- [ZCode](https://www.reviewramble.com/github-repos/zcode) (3.7/5): Z.ai's open-source coding workbench (desktop, web and terminal), built as the official harness for GLM-5.3 and the GLM Coding Plan.
+- [Aider](https://www.reviewramble.com/github-repos/aider) (3.6/5): Pioneering terminal pair-programmer that edits your git repo with any model; development has slowed sharply in 2026.
+- [Alma](https://www.reviewramble.com/github-repos/alma) (3.6/5): A free desktop and phone app that shows Claude Code, Codex and other coding agents as chats, and lets you approve their work from anywhere.
+- [CodeAF](https://www.reviewramble.com/github-repos/codeaf) (3.6/5): Go terminal coding harness built for open models, that splits work into checked parallel tasks across every project on your machine.
+- [CodexHost](https://www.reviewramble.com/github-repos/codex-host) (3.6/5): An unofficial Codex-style desktop, web and phone workbench where Claude Code, Codex, OpenCode and 20 other agents hand work to each other.
+- [jcode](https://www.reviewramble.com/github-repos/jcode) (3.6/5): Compiled Rust coding agent built to run dozens of sessions and agent swarms at a few megabytes each; telemetry on by default.
+- [Lithe](https://www.reviewramble.com/github-repos/lithe) (3.6/5): A light, native IDE built on Go and Rust, with AI chat, agents and MCP, that starts in under a second and idles at 171 MB.
+- [Oh My OpenAgent (OmO)](https://www.reviewramble.com/github-repos/oh-my-openagent) (3.6/5): The former oh-my-opencode, now its own Pi-based agent: one main model delegates to cheaper specialists. Telemetry on by default.
+- [Open Agents](https://www.reviewramble.com/github-repos/open-agents) (3.6/5): Vercel Labs' forkable reference app for background coding agents that run as durable workflows and work in Vercel Sandbox VMs.
+- [Duolo](https://www.reviewramble.com/github-repos/duolo) (3.5/5): Rust desktop app that runs Claude Code, Codex and 41 other agents side by side in Git worktrees, with one agent reviewing another.
+- [MiniMax Code (mcode)](https://www.reviewramble.com/github-repos/minimax-code) (3.5/5): MiniMax's open-source terminal agent, built on Pi's libraries, with a cloud classifier deciding tool approvals by default.
+- [Routa](https://www.reviewramble.com/github-repos/routa) (3.5/5): Kanban board where each column is a specialist agent with a stricter evidence contract, from story to reviewed commit.
+- [Morph Code](https://www.reviewramble.com/github-repos/morph-code) (3.4/5): A native SwiftUI Mac app and Go daemon for running Claude Code, Codex, Antigravity or API-key agents in parallel worktrees.
+- [Vibe Kanban](https://www.reviewramble.com/github-repos/vibe-kanban) (3.4/5): A local app for running coding agents side by side and reviewing their diffs; its kanban board now needs a server you host.
+- [Caliper Harness](https://www.reviewramble.com/github-repos/caliper-harness) (3.3/5): A terminal coding tool for small local models that plans, checks and reviews every task, and is slower for it.
+- [Gas Town](https://www.reviewramble.com/github-repos/gas-town) (3.3/5): Steve Yegge's `gt` orchestrator: a Mayor agent files Beads tasks and hands them to a fleet of coding agents in tmux and git worktrees.
+- [Gemini CLI](https://www.reviewramble.com/github-repos/gemini-cli) (3.3/5): Google's open-source Gemini terminal agent, now closed to free users and being superseded by Antigravity CLI.
+- [SwarmForge](https://www.reviewramble.com/github-repos/swarm-forge) (3.3/5): Robert C. Martin's tmux-and-worktree harness that runs two to six role-based coding agents passing committed work down a pipeline.
+- [ZeeSpec](https://www.reviewramble.com/github-repos/zeespec) (3.3/5): A 60-question method, CLI and browser app for writing specs coding agents cannot misread, with EPIC scoring and a SpecGuard test bench.
+- [Nubase](https://www.reviewramble.com/github-repos/nubase) (3.2/5): Self-hostable Postgres backend a coding agent drives over MCP: database, sign-in, storage, functions, cron, memory and static hosting.
+- [OpenFlow](https://www.reviewramble.com/github-repos/openflow) (3.2/5): A drag-and-drop canvas for wiring multi-agent coding pipelines, shipped as a fork of OpenCode that runs on its headless engine.
+- [Claw Code](https://www.reviewramble.com/github-repos/claw-code) (2.5/5): Rust rewrite of a Claude Code-style agent harness, born from the March 2026 leak; its own README says not to rely on it.
+
+## Image & video
+
+- [ComfyUI](https://www.reviewramble.com/github-repos/comfyui) (4.7/5): Node-based interface and backend for running image, video and audio diffusion models locally.
+- [OBS Studio](https://www.reviewramble.com/github-repos/obs-studio) (4.6/5): Free program for live streaming and screen recording on Windows, Mac and Linux, with no limits, watermark or paid version.
+- [LosslessCut](https://www.reviewramble.com/github-repos/losslesscut) (4.5/5): Desktop FFmpeg front end that trims and joins video in seconds without re-encoding, provided you accept keyframe-sized cuts.
+- [Hugging Face Diffusers](https://www.reviewramble.com/github-repos/diffusers) (4.4/5): Hugging Face's Python library for running and training diffusion models for image, video and audio.
+- [HyperFrames](https://www.reviewramble.com/github-repos/hyperframes) (4.4/5): HeyGen's Apache-2.0 renderer that turns HTML, CSS and seekable animation into MP4, with skills that teach coding agents to make videos.
+- [OpenDroneMap (ODM)](https://www.reviewramble.com/github-repos/opendronemap) (4.4/5): Open-source photogrammetry engine that turns drone photos into georeferenced orthophotos, point clouds, 3D models and elevation maps.
+- [AI Toolkit](https://www.reviewramble.com/github-repos/ai-toolkit) (4.2/5): Ostris's training toolkit for fine-tuning image and video diffusion models, mainly LoRAs, with a web UI.
+- [Cap](https://www.reviewramble.com/github-repos/cap) (4.2/5): Open-source screen recorder for Mac, Windows and Linux with instant share links, a built-in editor and a self-hosted option.
+- [ArcReel](https://www.reviewramble.com/github-repos/arcreel) (4.1/5): Self-hosted studio that turns a novel or script into reusable characters, storyboards, video clips and a Jianying draft, with a cost ledger.
+- [video-shotcraft](https://www.reviewramble.com/github-repos/video-shotcraft) (4.1/5): Claude Code and Codex skill that turns your product's real screens into a scored promo film, then opens it in a browser editor for fixes.
+- [Lemo-Opuscar](https://www.reviewramble.com/github-repos/lemo-opuscar) (4.0/5): Claude Code plugin with 99 film styles: ask for a film and the agent draws, scores, narrates and renders it as an MP4, all in code.
+- [LocalSR](https://www.reviewramble.com/github-repos/localsr) (4.0/5): Free, open-source desktop app that upscales, denoises and restores photos and video on your own Mac, Windows or Linux machine.
+- [MoneyPrinterTurbo](https://www.reviewramble.com/github-repos/moneyprinterturbo) (4.0/5): Self-hosted pipeline that turns a topic into a narrated, subtitled short video from an LLM script, stock or AI footage and text to speech.
+- [OpenFilm](https://www.reviewramble.com/github-repos/openfilm) (4.0/5): Lets Claude Code, Codex or any coding agent make videos as web pages, then hands you a real editor to change every frame.
+- [pixelfx](https://www.reviewramble.com/github-repos/pixelfx) (4.0/5): 244 pixel art effects as small pieces of code, from fire to lightning, plus a Claude Code skill that drafts, renders and refines new ones.
+- [Tela](https://www.reviewramble.com/github-repos/tela) (4.0/5): C++ and CUDA engine that runs MiniMax-H3 video and Ideogram 4.6 images on one NVIDIA card, using the model files ComfyUI already has.
+- [VideoLingo](https://www.reviewramble.com/github-repos/videolingo) (4.0/5): Free tool that transcribes a video, translates it into tidy single-line subtitles and can add a dubbed voice.
+- [explainroo](https://www.reviewramble.com/github-repos/explainroo) (3.9/5): Your coding agent writes a script and some JavaScript; a local voice, word timing and a canvas renderer turn them into a narrated MP4.
+- [InvokeAI](https://www.reviewramble.com/github-repos/invokeai) (3.9/5): Local image generation app with a layered canvas, aimed at artists, now maintained by the community.
+- [Modly](https://www.reviewramble.com/github-repos/modly) (3.9/5): Desktop app that turns a photo into a 3D mesh on your own GPU, using open models installed as extensions, with GLB, OBJ and STL export.
+- [raea](https://www.reviewramble.com/github-repos/raea) (3.9/5): A Rust and Bevy engine that renders video, 3D scenes and small games from React your coding agent writes, on your own GPU.
+- [WeftCut](https://www.reviewramble.com/github-repos/weftcut) (3.9/5): A free, MIT-licensed desktop video editor whose whole timeline an MCP agent can drive while you watch, review and undo.
+- [anything2explainer](https://www.reviewramble.com/github-repos/anything2explainer) (3.8/5): Claude Code and Codex skill that turns a topic into a narrated, subtitled explainer video drawn in code, free for noncommercial use only.
+- [AutoClip](https://www.reviewramble.com/github-repos/autoclip) (3.8/5): A free, MIT-licensed OpusClip alternative that cuts long talks into captioned shorts on your own computer for pennies of model time.
+- [Concat](https://www.reviewramble.com/github-repos/concat) (3.8/5): Local, open-source CapCut replacement with a Rust GPU engine, offline Whisper captions, TTS, cutout and a built-in MCP server.
+- [Freefield](https://www.reviewramble.com/github-repos/freefield) (3.8/5): Freefield is a free GitHub project that rebuilds Higgsfield's image, video and VFX apps as ComfyUI workflows on open weights.
+- [Openinary](https://www.reviewramble.com/github-repos/openinary) (3.8/5): An open-source alternative to Cloudinary that resizes and converts images and video from a web address, on your server or theirs.
+- [PhotoCraft](https://www.reviewramble.com/github-repos/photocraft) (3.8/5): A free, open-source photo editor that looks and works like Photoshop, for Windows, Mac, Linux and the browser.
+- [Remocn](https://www.reviewramble.com/github-repos/remocn) (3.8/5): A shadcn registry of 932 Remotion components, packaged as a Claude Code plugin, an agent skill and a hosted MCP server.
+- [Upscayl](https://www.reviewramble.com/github-repos/upscayl) (3.8/5): Free desktop app that enlarges images offline with Real-ESRGAN-style models on any Vulkan GPU.
+- [VideoHighlighter](https://www.reviewramble.com/github-repos/videohighlighter) (3.8/5): Desktop app that scores raw footage on your own computer and cuts the best moments into a highlight reel.
+- [VoiceStudio](https://www.reviewramble.com/github-repos/voicestudio) (3.8/5): Local desktop app for voice cloning, voice design, dubbing, dictation and transcription, with an MCP server and REST API for agents.
+- [vork](https://www.reviewramble.com/github-repos/vork) (3.8/5): A free, open-source 3D and motion graphics renderer that an AI agent controls entirely through code.
+- [animation-styles](https://www.reviewramble.com/github-repos/animation-styles) (3.7/5): Claude Code skill that draws five-second silent videos in 39 looks, from chalkboard to stained glass, with code instead of a video model.
+- [ArtCraft](https://www.reviewramble.com/github-repos/artcraft) (3.7/5): Open-source desktop studio where you block out a scene in 2D or 3D, then have hosted image and video models render it.
+- [FreeVideo](https://www.reviewramble.com/github-repos/freevideo) (3.7/5): ComfyUI plugin and launcher that runs a distilled MiniMax H3 video model on NVIDIA cards with as little as 8 GB of VRAM.
+- [GenMedia Creative Studio](https://www.reviewramble.com/github-repos/genmedia-creative-studio) (3.7/5): Google's free sample app that puts its video, image, music and voice models on one screen, using your own Google Cloud account.
+- [LumReels](https://www.reviewramble.com/github-repos/lumreels) (3.7/5): A one-person local app where an LLM codes each scene of a 9:16 video in HTML and HyperFrames renders it with music and voice.
+- [MovieRoll](https://www.reviewramble.com/github-repos/movieroll) (3.7/5): A Tencent video model that makes clips up to a minute long on your own NVIDIA card, with settings for as little as 8 GB of memory.
+- [OpenMontage](https://www.reviewramble.com/github-repos/openmontage) (3.7/5): Pipelines, tools and skill files that let Claude Code or Cursor research, script, generate, edit and render a finished video.
+- [rea-video](https://www.reviewramble.com/github-repos/rea-video) (3.7/5): CLI and agent skill that works out, shot by shot, whether a video was filmed, AI-generated or coded, and writes a plan to remake it.
+- [Stickman Video Director](https://www.reviewramble.com/github-repos/stickman-video-director) (3.7/5): Agent skill that turns a topic or script into a stickman video in 20 styles, rendered on your computer or through a video generator.
+- [CharAI Animation Engine](https://www.reviewramble.com/github-repos/charai-animation-engine) (3.6/5): Free engine that animates 2D cartoon people and animals from a short text script. It is not Character.AI, the chatbot app.
+- [Cinematic Skill](https://www.reviewramble.com/github-repos/cinematic-skill) (3.6/5): Free GitHub agent skill (Moh4696/cinematic-skill) that builds narrated documentary films from archive photos, maps and cards in Python.
+- [explainer-video](https://www.reviewramble.com/github-repos/explainer-video) (3.6/5): Agent skill with 133 Three.js and Canvas video templates, 100 of them modelled on named YouTube channels, rendered locally to 1080p MP4.
+- [nanocodec](https://www.reviewramble.com/github-repos/nanocodec) (3.6/5): Experimental Rust video encoder and WebAssembly decoders for six formats, written by AI agents, with a browser demo and its own benchmarks.
+- [Nobody](https://www.reviewramble.com/github-repos/nobody) (3.6/5): Browser demo of an invented man, drawn live by your graphics card, who ages from 8 to 90 as you drag a slider.
+- [OpenMotion](https://www.reviewramble.com/github-repos/openmotion) (3.6/5): Apache-2.0 studio that has your coding agent rebuild a reference video as editable HTML motion graphics and render it to MP4.
+- [papercut-explainer](https://www.reviewramble.com/github-repos/papercut-explainer) (3.6/5): Nine agent skills and a Remotion library that have your coding agent script, storyboard and render cut-paper explainer reels.
+- [SupoClip](https://www.reviewramble.com/github-repos/supoclip) (3.6/5): Self-hosted tool that turns long videos into captioned vertical clips, free for solo creators but not for companies or client work
+- [Video Director](https://www.reviewramble.com/github-repos/video-director) (3.6/5): Claude Code skill that takes a short film from brief to HyperFrames render, approving every look as still frames before anything moves.
+- [Bloodshot](https://www.reviewramble.com/github-repos/bloodshot) (3.5/5): A free film studio you control with code: 3D, animation, editing and sound in one file. Your coding agent can write the film for you.
+- [Fuobe](https://www.reviewramble.com/github-repos/fuobe) (3.5/5): Self-hosted creative studio on ComfyUI: images, video, 3D and audio from open weights on your GPU, or cloud models on your own keys.
+- [Image Pipes](https://www.reviewramble.com/github-repos/image-pipes) (3.5/5): A node-graph desktop app for building OpenCV and Albumentations pipelines with a live preview at every step, then exporting plain Python.
+- [LangCore Live2D Studio](https://www.reviewramble.com/github-repos/langcore-live2d-studio) (3.5/5): Browser studio that animates a 47-layer anime character with its own WebGL2 engine and local webcam face tracking, no Cubism SDK.
+- [Open Scenes](https://www.reviewramble.com/github-repos/open-scenes) (3.5/5): Open-source WebGPU demo that rebuilds one photo as a lit 3D world with drones, cars, rain and people, in the browser.
+- [Unrender](https://www.reviewramble.com/github-repos/unrender) (3.5/5): Agent skill that rebuilds a photo as Blender Python code, renders it in Cycles, then shoots views the photo never showed.
+- [editonny](https://www.reviewramble.com/github-repos/editonny) (3.4/5): A Claude Code and Codex skill that cuts pauses and adds captions and motion scenes to talking-head video, rendered locally.
+- [OpenFlowFrames](https://www.reviewramble.com/github-repos/openflowframes) (3.4/5): Free Windows app that makes choppy video smoother by adding frames, in one download that needs no outside servers.
+- [Popost](https://www.reviewramble.com/github-repos/popost) (3.4/5): Skill and CLI that has your AI agent remake a viral video or carousel from its link; whether you may use the result is up to you.
+- [ClickRemoval](https://www.reviewramble.com/github-repos/clickremoval) (3.3/5): Research tool that erases the object you click in a photo using Stable Diffusion, with no mask to paint
+- [rvm-web](https://www.reviewramble.com/github-repos/rvm-web) (3.3/5): Free local web page for removing the background behind a person in a video, built on the Robust Video Matting model.
+- [SceneMosaic](https://www.reviewramble.com/github-repos/scenemosaic) (3.3/5): Research code that turns one photo of a room into six editable, physics-checked 3D scene variants, using SAM 3D and VLM agents.
+- [SketchVLM](https://www.reviewramble.com/github-repos/sketchvlm) (3.3/5): EMNLP 2026 research code that makes GPT-5, Gemini or Claude draw editable SVG annotations on an image to show how they reached an answer.
+- [VideoAgent](https://www.reviewramble.com/github-repos/videoagent) (3.2/5): HKU's research framework that turns a plain-language brief into a multi-agent pipeline for video Q&A, edits, dubs and remixes.
+- [OpenTV](https://www.reviewramble.com/github-repos/opentv) (3.1/5): A free desktop studio for making short AI dramas with your own API keys. The code is open, but most of its templates belong to other people.
+- [Stable Diffusion web UI (AUTOMATIC1111)](https://www.reviewramble.com/github-repos/stable-diffusion-webui) (3.0/5): The browser app that made local Stable Diffusion popular, with a huge extension scene, now in maintenance mode since its 2025 release.
+- [Deep-Live-Cam](https://www.reviewramble.com/github-repos/deep-live-cam) (2.9/5): Real-time webcam face swap and video deepfakes from one photo. Free under AGPL, easy to misuse, and its NSFW filter is off by default.
+- [OpenCut](https://www.reviewramble.com/github-repos/opencut) (2.9/5): Open-source CapCut alternative with in-browser Whisper captions, now mid-rewrite: the usable editor is archived, the new one is a scaffold.
+- [OpenHiggsfield AI](https://www.reviewramble.com/github-repos/open-higgsfield) (2.7/5): Unlicensed Next.js studio for Higgsfield's paid API: 38 models, your key, Higgsfield's bill, and no commits since September.
+- [FrameCraft](https://github.com/swaroski/FrameCraft) (unrated): Local video production toolkit for AI coding agents, with reusable 2D and 3D animation skills, styles and rendering. Maintainer-affiliated submission.
+
+## Evaluation
+
+- [promptfoo](https://www.reviewramble.com/github-repos/promptfoo) (4.5/5): CLI and library for testing prompts, RAG apps and agents, plus red teaming for security issues. Now owned by OpenAI.
+- [FiftyOne](https://www.reviewramble.com/github-repos/fiftyone) (4.4/5): Voxel51's open-source browser for image, video and 3D datasets: the quickest way to see what is wrong with your training data.
+- [Inspect](https://www.reviewramble.com/github-repos/inspect-ai) (4.4/5): The UK AI Security Institute's framework for LLM and agent evaluations, used for safety and capability testing.
+- [LM Evaluation Harness](https://www.reviewramble.com/github-repos/lm-evaluation-harness) (4.4/5): EleutherAI's framework for running standard academic benchmarks against language models.
+- [Schemathesis](https://www.reviewramble.com/github-repos/schemathesis) (4.4/5): Reads your OpenAPI, GraphQL or gRPC schema and fires thousands of generated requests at the API to find crashes and spec violations.
+- [BrowserGym](https://www.reviewramble.com/github-repos/browsergym) (4.2/5): ServiceNow's Gymnasium environment that puts WebArena, WorkArena, VisualWebArena and seven other web-agent benchmarks behind one API.
+- [DeepEval](https://www.reviewramble.com/github-repos/deepeval) (4.2/5): Python framework for unit-testing LLM apps with ready-made metrics, in a pytest-like style.
+- [AgentDojo](https://www.reviewramble.com/github-repos/agentdojo) (4.1/5): ETH Zurich's benchmark for prompt injection against tool-using agents: 97 tasks, 629 attack cases, pluggable attacks and defences.
+- [NeMo Gym](https://www.reviewramble.com/github-repos/nemo-gym) (4.1/5): NVIDIA's library for running agents on scored tasks, comparing runs and turning the results into RL training data.
+- [e2e](https://www.reviewramble.com/github-repos/e2e) (4.0/5): End-to-end tests for web and mobile apps written as plain-English goals, with verified agent steps replayed without model calls.
+- [Giskard](https://www.reviewramble.com/github-repos/giskard) (4.0/5): Apache-2.0 Python library for scenario tests, LLM judges and red-team scans of agents and RAG apps, rewritten from scratch for v3.
+- [Keploy](https://www.reviewramble.com/github-repos/keploy) (4.0/5): Records your app's real API calls and database queries, then replays them as tests with mocks; AI widens the cases. Apache-2.0.
+- [SkillEvaluator](https://www.reviewramble.com/github-repos/skillevaluator) (4.0/5): NVIDIA's three-tier checker for agent skills: static and security gates, overlap detection, then live runs with and without the skill.
+- [CyberSecEval](https://www.reviewramble.com/github-repos/cyberseceval) (3.9/5): Meta's open benchmark suite for the security risks of a language model: insecure code, prompt injection, cyberattack help and exploit skill.
+- [LangWatch Scenario](https://www.reviewramble.com/github-repos/langwatch-scenario) (3.9/5): Agent tests as simulated conversations: an LLM plays the user, another judges each turn, inside pytest or vitest. Apache-2.0.
+- [tear](https://www.reviewramble.com/github-repos/tear) (3.9/5): Anomaly's toolkit that controls your app's clock, network and scheduler to find race conditions, then shrinks each to a replay token.
+- [TruLens](https://www.reviewramble.com/github-repos/trulens) (3.9/5): Snowflake-maintained Python library that traces LLM apps and agents over OpenTelemetry and scores each step with LLM judges.
+- [iFixAi](https://www.reviewramble.com/github-repos/ifixai) (3.8/5): Puts your agent in a simulated business, sends requests that push past its role, and has a judge from another provider grade each reply.
+- [agent-qa](https://www.reviewramble.com/github-repos/agent-qa) (3.7/5): Plain-English end-to-end tests for web, Android and iOS, with a memory of your app kept as reviewable files in the repository.
+- [Calibrain Harness](https://www.reviewramble.com/github-repos/calibrain-harness) (3.4/5): Forward-testing rig that lets fast classification models trade crypto perpetuals on Bybit testnet and scores every forecast.
+- [Dokimi](https://www.reviewramble.com/github-repos/dokimi) (3.4/5): Intel's A/B tests for agent context: runs a coding agent with and without a skill, MCP server or AGENTS.md and measures the gap.
+- [Ragas](https://www.reviewramble.com/github-repos/ragas) (3.4/5): Python library of LLM-judged metrics for RAG pipelines, such as faithfulness and context precision; unmaintained since February 2026.
+
+## Gateways, observability & guardrails
+
+- [Langfuse](https://www.reviewramble.com/github-repos/langfuse) (4.6/5): Open-source tracing, evaluation and prompt management for LLM apps, free to self-host and owned by ClickHouse since January 2026.
+- [Anthropic Sandbox Runtime (srt)](https://www.reviewramble.com/github-repos/sandbox-runtime) (4.4/5): Anthropic's open-source sandbox behind Claude Code's /sandbox: it fences any process off from your files and network.
+- [Grafana](https://www.reviewramble.com/github-repos/grafana) (4.4/5): The open-source dashboards and alerting most teams already run, with an MCP server, an LLM plugin and paid AI help in Grafana Cloud.
+- [MLflow](https://www.reviewramble.com/github-repos/mlflow) (4.4/5): Apache-2.0 platform for ML experiment tracking and model registry that now also traces, evaluates and versions prompts for LLM apps.
+- [OpenTelemetry Collector](https://www.reviewramble.com/github-repos/opentelemetry-collector) (4.4/5): The vendor-neutral relay for traces, metrics and logs: receive once, filter and redact, then send to Langfuse, Phoenix or your APM.
+- [garak](https://www.reviewramble.com/github-repos/garak) (4.3/5): NVIDIA's open-source vulnerability scanner for language models: point it at an endpoint and it fires hundreds of known attacks.
+- [Keycloak](https://www.reviewramble.com/github-repos/keycloak) (4.3/5): CNCF identity server for login, SSO and OAuth that now documents how to act as the authorisation server for MCP clients.
+- [LiteLLM](https://www.reviewramble.com/github-repos/litellm) (4.3/5): Self-hosted gateway and Python SDK that puts 100+ model providers behind one OpenAI-style API, with keys, budgets and fallbacks.
+- [Monty](https://www.reviewramble.com/github-repos/monty) (4.3/5): Pydantic's Rust interpreter for a strict subset of Python 3.14: AI-written code starts in under a millisecond, with no files or network.
+- [PostHog](https://www.reviewramble.com/github-repos/posthog) (4.3/5): Product analytics, session replay and LLM tracing in one platform; the code is MIT, but the AI features and paid tiers live in its cloud.
+- [Trivy](https://www.reviewramble.com/github-repos/trivy) (4.3/5): Aqua Security's open-source scanner for CVEs, misconfigurations, secrets and SBOMs in images, repos, Kubernetes and IaC.
+- [agentgateway](https://www.reviewramble.com/github-repos/agentgateway) (4.2/5): Linux Foundation Rust proxy, born at Solo.io, that governs LLM, MCP and agent-to-agent traffic, standalone or on the Kubernetes Gateway API.
+- [Arize Phoenix](https://www.reviewramble.com/github-repos/arize-phoenix) (4.2/5): OpenTelemetry-based tracing and evaluation workbench from Arize, source-available under the Elastic License and now part of Dynatrace.
+- [Infisical](https://www.reviewramble.com/github-repos/infisical) (4.2/5): Open-core secrets manager with PKI, KMS, privileged access and a credential proxy for AI agents; MIT core, paid ee/ features.
+- [PyRIT](https://www.reviewramble.com/github-repos/pyrit) (4.2/5): Microsoft's Python framework for automated and human-led red teaming of generative AI, strongest on multi-turn attacks.
+- [Uptime Kuma](https://www.reviewramble.com/github-repos/uptime-kuma) (4.2/5): Self-hosted uptime monitor that tells you when Ollama, Open WebUI or any other endpoint stops answering. No AI inside, no hosted plan.
+- [Metaflow](https://www.reviewramble.com/github-repos/metaflow) (4.1/5): Netflix's Python framework for building ML and AI pipelines on a laptop and moving them to cloud compute without a rewrite.
+- [NVIDIA OpenShell](https://www.reviewramble.com/github-repos/openshell) (4.1/5): NVIDIA's open-source runtime, now a CNCF project, that sandboxes each AI agent and checks every file, syscall and connection it touches.
+- [OpenLLMetry](https://www.reviewramble.com/github-repos/openllmetry) (4.1/5): Open-source OpenTelemetry instrumentation for LLM calls and vector databases, sent to whichever backend you already run.
+- [OpenSandbox](https://www.reviewramble.com/github-repos/opensandbox) (4.1/5): Self-hosted sandbox service for agents: containers on Docker or Kubernetes, with Firecracker microVMs, egress rules and a credential vault.
+- [Opik](https://www.reviewramble.com/github-repos/opik) (4.1/5): Comet's Apache 2.0 platform for tracing, evaluating and optimising LLM apps and agents, with the full server free to self-host.
+- [Shannon](https://www.reviewramble.com/github-repos/shannon) (4.1/5): Open-source AI pentester that reads a web app's source, runs real exploits against a staging copy and reports only what worked.
+- [SkillSpector](https://www.reviewramble.com/github-repos/skillspector) (4.1/5): NVIDIA's scanner that reads an agent skill's files with 71 static patterns and an optional LLM judge before you install it.
+- [ToolHive](https://www.reviewramble.com/github-repos/toolhive) (4.1/5): Stacklok's platform that runs each MCP server in its own locked-down container, with access policy and audit logs for teams.
+- [Umami](https://www.reviewramble.com/github-repos/umami) (4.1/5): Cookie-free, MIT-licensed web analytics on PostgreSQL, self-hosted or on Umami Cloud, with a tracker of about 4 KB gzipped.
+- [NVIDIA NeMo Guardrails](https://www.reviewramble.com/github-repos/nemo-guardrails) (4.0/5): NVIDIA's toolkit for programmable checks on LLM inputs, outputs, retrieval and tool calls, from topic control to jailbreaks.
+- [Bifrost](https://www.reviewramble.com/github-repos/bifrost) (3.9/5): Go gateway from Maxim AI that puts 30-odd providers behind one OpenAI-style API, with budgets, caching and microsecond overhead.
+- [Coolify](https://www.reviewramble.com/github-repos/coolify) (3.9/5): Self-hosted Heroku-style platform: connect your servers over SSH and deploy apps, databases and 359 one-click services with HTTPS.
+- [DeepTeam](https://www.reviewramble.com/github-repos/deepteam) (3.9/5): Confident AI's red-teaming framework for LLM apps and agents, with an OWASP Top 10 preset and dozens of agent-specific vulnerabilities.
+- [GGUF Radar](https://www.reviewramble.com/github-repos/gguf-radar) (3.9/5): Checks GGUF files and Hugging Face repos for poisoned chat templates and data hidden after the weights, then builds a clean copy.
+- [Manifest LLM Gateway](https://www.reviewramble.com/github-repos/manifest-llm-gateway) (3.9/5): MIT-licensed Docker gateway that puts API keys, AI subscriptions and local models behind one OpenAI- and Anthropic-compatible endpoint.
+- [OpenLIT](https://www.reviewramble.com/github-repos/openlit) (3.9/5): Self-hosted, OpenTelemetry-native tracing, evals, guardrails and GPU monitoring for LLM apps and coding agents, Apache 2.0.
+- [AgentShield](https://www.reviewramble.com/github-repos/agentshield) (3.8/5): A scanner that grades a Claude Code setup for leaked keys, over-broad permissions, risky hooks and unsafe MCP servers.
+- [ClearML](https://www.reviewramble.com/github-repos/clearml) (3.8/5): All-in-one MLOps suite: two lines of code log experiments, plus pipelines, data versioning, orchestration and model serving.
+- [Flyte](https://www.reviewramble.com/github-repos/flyte) (3.8/5): Kubernetes orchestration for ML pipelines, models and agents written as plain async Python; Flyte 2's open backend is still coming.
+- [Future AGI](https://www.reviewramble.com/github-repos/future-agi) (3.8/5): Tracing, evals, simulated users, a model gateway and guardrails in one self-hosted platform; its self-improvement engine costs extra.
+- [LlamaFirewall](https://www.reviewramble.com/github-repos/llamafirewall) (3.8/5): Meta's open guardrail framework for agents: an injection classifier, a reasoning auditor and a code scanner behind one policy engine.
+- [Monoscope](https://www.reviewramble.com/github-repos/monoscope) (3.8/5): Open-source monitoring that keeps logs, traces and metrics in your own S3 storage and lets AI agents search them over MCP.
+- [NVIDIA NeMo Switchyard](https://www.reviewramble.com/github-repos/nemo-switchyard) (3.8/5): NVIDIA's Rust library that picks a cheap or a strong model for each turn of an agent, with OpenAI and Anthropic format translation.
+- [OpenConnector](https://www.reviewramble.com/github-repos/open-connector) (3.8/5): Self-hostable auth gateway that keeps SaaS credentials away from agents and exposes 1,000+ providers through MCP, HTTP and an SDK.
+- [Snyk Agent Scan](https://www.reviewramble.com/github-repos/snyk-agent-scan) (3.8/5): A scanner for the MCP servers, tools and agent skills installed on a machine, looking for tool poisoning and hidden prompt injections.
+- [VictoriaTraces](https://www.reviewramble.com/github-repos/victoriatraces) (3.8/5): A lean trace database from the VictoriaMetrics team, built on VictoriaLogs, Apache 2.0 in both modes and still at version 0.x.
+- [vLLM Semantic Router](https://www.reviewramble.com/github-repos/vllm-semantic-router) (3.8/5): The vLLM project's router that reads each request and picks, or combines, the model to answer it, with built-in safety and PII classifiers.
+- [Cisco Skill Scanner](https://www.reviewramble.com/github-repos/cisco-skill-scanner) (3.7/5): Cisco AI Defense's scanner that checks agent skills for prompt injection, data theft and malicious code before your agent reads them.
+- [Portkey AI Gateway](https://www.reviewramble.com/github-repos/portkey-gateway) (3.7/5): Small, fast TypeScript gateway for 1,600+ models with routing, retries and guardrail hooks, now owned by Palo Alto Networks.
+- [AX (Agent Executor)](https://www.reviewramble.com/github-repos/ax) (3.6/5): Google's alpha orchestrator that runs agent jobs as YAML-declared tasks in sandboxes on Kubernetes, with suspend, resume and SSH.
+- [FreeLLMAPI](https://www.reviewramble.com/github-repos/freellmapi) (3.6/5): Self-hosted router that pools official free tiers from dozens of providers behind one OpenAI-compatible endpoint, using your own keys.
+- [McpMux](https://www.reviewramble.com/github-repos/mcp-mux) (3.6/5): Desktop app that runs one local MCP gateway for every AI client, with keys in the OS keychain and per-folder toolsets.
+- [W&B Weave](https://www.reviewramble.com/github-repos/weave) (3.6/5): Weights & Biases' toolkit for tracing and evaluating LLM apps and agents, now part of CoreWeave Forge and partly succeeded by Agent Lens.
+- [Free Claude Code](https://www.reviewramble.com/github-repos/free-claude-code) (3.4/5): A local proxy that points Claude Code, Codex and other coding agents at free and cheap models from other providers.
+- [OmniRoute](https://www.reviewramble.com/github-repos/omniroute) (3.4/5): Self-hosted gateway pooling hundreds of providers and free tiers behind one endpoint; the terms-of-service risk is yours.
+- [Guardrails AI](https://www.reviewramble.com/github-repos/guardrails-ai) (3.2/5): Python library of validators for LLM inputs and outputs; its hub closed in 2026 and the team joined Harvey.
+- [GPTCache](https://www.reviewramble.com/github-repos/gptcache) (2.9/5): Zilliz's semantic cache for LLM calls: answers similar questions from stored replies, but releases stopped in 2024.
+- [Pointsman](https://www.reviewramble.com/github-repos/pointsman) (2.9/5): A self-hosted AI gateway that caches responses, enforces per-app budgets and learns which model to route to from your own traffic.
+- [AI Panel](https://www.reviewramble.com/github-repos/ai-panel) (2.8/5): Go and React relay that turns your upstream API keys into customer keys with prepaid balances; young, and resale breaks provider terms.
+- [OFM (Our Free Model)](https://www.reviewramble.com/github-repos/dsh-our-free-model) (2.6/5): A local gateway that routes agent traffic through your existing logins on other AI services, with an implausibly fast star count.
+
+## Agent skills & plugins
+
+- [Superpowers](https://www.reviewramble.com/github-repos/superpowers) (4.7/5): Skills plugin that makes coding agents brainstorm, plan, test first and review before they ship, across 16 agent harnesses.
+- [Matt Pocock's Skills](https://www.reviewramble.com/github-repos/mattpocock-skills) (4.5/5): Small, composable skills such as /grill-me, /grill-with-docs and /tdd that keep you in charge of the process instead of a framework.
+- [Obsidian Skills](https://www.reviewramble.com/github-repos/obsidian-skills) (4.5/5): Obsidian's official Agent Skills that teach Claude Code, Codex and other agents to write Obsidian Markdown, Bases and Canvas files.
+- [Anthropic Skills](https://www.reviewramble.com/github-repos/anthropic-skills) (4.4/5): Anthropic's reference Agent Skills, including the docx, pdf, pptx and xlsx skills behind Claude's file features, now all Apache 2.0.
+- [Modern Web Guidance](https://www.reviewramble.com/github-repos/modern-web-guidance) (4.4/5): Chrome's agent skill and CLI that give coding agents vetted guides to current web features, with Baseline data and public evals.
+- [Trail of Bits Skills](https://www.reviewramble.com/github-repos/trail-of-bits-skills) (4.4/5): A security firm's audit methods, packaged as 46 plugins for Claude Code and Codex.
+- [Agent Skills (Addy Osmani)](https://www.reviewramble.com/github-repos/addy-agent-skills) (4.3/5): 25 engineering-workflow skills and 9 lifecycle commands, from spec to ship, written by Addy Osmani for any coding agent.
+- [Claude Code official plugin marketplace](https://www.reviewramble.com/github-repos/claude-plugins-official) (4.3/5): Anthropic's plugin catalogue that Claude Code adds by default: 317 entries, mostly vendor plugins, with context-cost estimates.
+- [Compound Engineering](https://www.reviewramble.com/github-repos/compound-engineering) (4.3/5): Every's plugin of 39 skills that makes coding agents plan, review and write down what they learned, on 14 agent hosts.
+- [Diagram Design](https://www.reviewramble.com/github-repos/diagram-design) (4.3/5): Agent skill that draws 45 types of editorial diagram as one self-contained HTML and SVG file, styled to your brand.
+- [Elephant-Goldfish Model](https://www.reviewramble.com/github-repos/elephant-goldfish-model) (4.3/5): Google's open-source plugin: a deep-context agent drafts a design, then fresh subagents with no chat history review it for blind spots.
+- [Impeccable](https://www.reviewramble.com/github-repos/impeccable) (4.3/5): Frontend design skill with 24 commands and a 62-rule detector that flags generic AI-looking UI, by Paul Bakaus.
+- [planning-with-files](https://www.reviewramble.com/github-repos/planning-with-files) (4.3/5): Manus-style planning skill that keeps an agent's plan, findings and progress in three Markdown files and re-injects them with hooks.
+- [Skills for Designers and Engineers (Emil Kowalski)](https://www.reviewramble.com/github-repos/emil-kowalski-skills) (4.3/5): 19 animation and interface-design skills from the author of Sonner, written to stop coding agents choosing the wrong easing.
+- [Spec Kit](https://www.reviewramble.com/github-repos/spec-kit) (4.3/5): GitHub's toolkit for spec-driven development: constitution, spec, plan, tasks, implement and converge commands for 40+ coding agents.
+- [Answer me with HTML](https://www.reviewramble.com/github-repos/answer-me-with-html) (4.2/5): Turns an agent's long answers into one tidy web page with diagrams, using about an eighth of the tokens
+- [Google Agent Skills](https://www.reviewramble.com/github-repos/google-agent-skills) (4.2/5): Google's official SKILL.md library: 195 skills for Google Cloud, Firebase, Google Ads and Analytics, plus Claude Code and Codex plugins.
+- [HashiCorp Agent Skills](https://www.reviewramble.com/github-repos/hashicorp-agent-skills) (4.2/5): HashiCorp's own 20 skills for Terraform and Packer, from the style guide to provider acceptance tests.
+- [Marketing Skills](https://www.reviewramble.com/github-repos/marketing-skills) (4.2/5): 53 marketing skills for AI agents, from landing page copy and SEO to ads, email and pricing, by marketer Corey Haines
+- [security-guidance plugin (Claude Code)](https://www.reviewramble.com/github-repos/security-guidance) (4.2/5): Anthropic's Claude Code plugin that reviews what Claude writes three times: on every edit, at the end of every turn and on every commit.
+- [SwiftUI Pro](https://www.reviewramble.com/github-repos/swiftui-pro) (4.2/5): Paul Hudson's agent skill that stops models writing deprecated, inaccessible or slow SwiftUI, for Claude Code, Codex and Cursor.
+- [Vercel Agent Skills](https://www.reviewramble.com/github-repos/vercel-agent-skills) (4.2/5): Vercel's own skills for React, Next.js and React Native performance, UI review and deploying to Vercel, installed with npx skills.
+- [Anthropic Knowledge Work Plugins](https://www.reviewramble.com/github-repos/knowledge-work-plugins) (4.1/5): Anthropic's own role plugins for Claude Cowork, with a Productivity plugin that keeps your task list and workplace memory in plain files.
+- [Docker Skills](https://www.reviewramble.com/github-repos/docker-skills) (4.1/5): Docker's own 11 skills for Dockerfiles, Compose, Sandboxes and Docker Agent, with a rulebook for destructive commands.
+- [Graphify](https://www.reviewramble.com/github-repos/graphify) (4.1/5): A /graphify skill that parses your codebase and docs into a local knowledge graph the agent queries instead of grepping files.
+- [Hallmark](https://www.reviewramble.com/github-repos/hallmark) (4.1/5): Hallmark (nutlope/hallmark on GitHub) is a free design skill that deals coding agents one of 50 themes and lints the page in a real browser.
+- [OpenAI Plugins](https://www.reviewramble.com/github-repos/openai-plugins) (4.1/5): OpenAI's catalogue of official Codex plugins: skills, app connectors and MCP servers, each folder under its own licence.
+- [Playwright Test Agents](https://www.reviewramble.com/github-repos/playwright-test-agents) (4.1/5): Microsoft's planner, generator and healer agents that make your coding agent write and repair real Playwright tests. Free, Apache-2.0.
+- [Ponytail](https://www.reviewramble.com/github-repos/ponytail) (4.1/5): A one-prompt skill that tells coding agents to reuse, use the standard library and write less, without cutting validation or tests.
+- [Scientific Agent Skills](https://www.reviewramble.com/github-repos/scientific-agent-skills) (4.1/5): K-Dense's library of 177 agent skills for biology, chemistry, medicine and data analysis, with an 80-database lookup skill.
+- [Taste Skill](https://www.reviewramble.com/github-repos/taste-skill) (4.1/5): Agent Skill for company-grade web pages: art direction, real credited photographs and a browser check instead of generic AI layouts.
+- [Anatomy](https://www.reviewramble.com/github-repos/anatomy) (4.0/5): An agent skill that explains technical ideas as detailed, interactive isometric machines in SVG, with optional WebGL effects.
+- [Archify](https://www.reviewramble.com/github-repos/archify) (4.0/5): An agent skill that turns a description or a repository into a validated, interactive single-file HTML diagram or explainer page.
+- [Awesome Claude Code](https://www.reviewramble.com/github-repos/awesome-claude-code) (4.0/5): hesreallyhim's hand-picked list of about 250 Claude Code skills, hooks, status lines, plugins and guides; read each one before installing.
+- [Claude-BugHunter](https://www.reviewramble.com/github-repos/claude-bughunter) (4.0/5): 85 offensive-security skills and a scope-checked engine for bug bounty and external red-team work, for targets you are authorised to test.
+- [Codex plugin for Claude Code](https://www.reviewramble.com/github-repos/codex-plugin-cc) (4.0/5): OpenAI's official plugin to run Codex reviews and hand off tasks from inside Claude Code, using your local Codex CLI.
+- [Floorplan](https://www.reviewramble.com/github-repos/floorplan) (4.0/5): Claude Code and Codex plugin that maps your codebase in plain English, with a security health check and a view of what the AI changed.
+- [Gentle-AI](https://www.reviewramble.com/github-repos/gentle-ai) (4.0/5): Go installer that gives 17 coding agents shared memory, a sized workflow, skills, MCP servers and risk-scaled review.
+- [Humanizer](https://www.reviewramble.com/github-repos/humanizer) (4.0/5): Agent skill that rewrites AI tells out of text using Wikipedia's catalogue of them, for human readers rather than to beat detectors.
+- [Logo Design Skill](https://www.reviewramble.com/github-repos/logo-design-skill) (4.0/5): Gives a coding agent a designer's process for logos: brief, sketches, small-size tests and finished SVG files
+- [ply2d (Sprite Stacking)](https://www.reviewramble.com/github-repos/ply2d) (4.0/5): Turns four pixel-art views into a sprite you can spin, with an agent skill and a small library for web pages and games.
+- [PM Skills](https://www.reviewramble.com/github-repos/pm-skills) (4.0/5): 72 product management skills for Claude that take an idea through discovery, strategy, a requirements document and launch
+- [text-to-cad](https://www.reviewramble.com/github-repos/text-to-cad) (4.0/5): Plugin and skills that let coding agents model parts in build123d, check them for manufacture and send them to printers and fabricators.
+- [tstack](https://www.reviewramble.com/github-repos/tstack) (4.0/5): Theo Browne's everyday agent skills for Claude Code and Codex: take a change all the way to a merged pull request, with multi-model review.
+- [unslop-anything](https://www.reviewramble.com/github-repos/unslop-anything) (4.0/5): An agent skill and 37-rule detector that finds AI-looking UI in mobile apps and websites, then fixes it in your platform's own components.
+- [wshobson/agents](https://www.reviewramble.com/github-repos/wshobson-agents) (4.0/5): Community plugin marketplace of 94 plugins with 202 agents and 185 skills you install one domain at a time.
+- [BAMA (Build Any Mac App)](https://www.reviewramble.com/github-repos/bama) (3.9/5): 21 agent skills that take a Mac app from screenshots of one you like to a tested native Swift build, without opening Xcode.
+- [Blender Agent Skills](https://www.reviewramble.com/github-repos/blender-agent-skills) (3.9/5): 28 agent skills that teach Claude Code, Codex and other coding agents to model, rig, bake and export in Blender 5.x.
+- [Cinetic](https://www.reviewramble.com/github-repos/cinetic) (3.9/5): A free skill that has your coding agent script, animate, score and check short launch films, and leaves you the code behind them.
+- [Claude SEO](https://www.reviewramble.com/github-repos/claude-seo) (3.9/5): Claude Code plugin that audits a website with up to 17 parallel agents and returns a ranked fix list, covering AI search as well as Google.
+- [claymation](https://www.reviewramble.com/github-repos/claymation) (3.9/5): Free three.js kit and agent skill that turns a drawing or a written scene into clay stop-motion, as video or live on a web page
+- [Cloudflare Security Audit Skill](https://www.reviewramble.com/github-repos/cloudflare-security-audit-skill) (3.9/5): A skill that turns a coding agent into a six-phase security auditor, with a separate agent trying to disprove every finding.
+- [ffmpeg-skill](https://www.reviewramble.com/github-repos/ffmpeg-skill) (3.9/5): An agent skill and MCP server with 42 typed FFmpeg tools that let coding agents edit video locally and check their own output.
+- [fireworks-tech-graph](https://www.reviewramble.com/github-repos/fireworks-tech-graph) (3.9/5): Agent skill for Claude Code and Codex that turns a description into checked SVG and PNG architecture diagrams in 12 styles.
+- [geo-sleuth](https://www.reviewramble.com/github-repos/geo-sleuth) (3.9/5): Agent skill that works out where a photo was taken from hills, shadows and maps, and shows the evidence
+- [GSAP Skills](https://www.reviewramble.com/github-repos/gsap-skills) (3.9/5): Official Agent Skills that teach coding agents correct GSAP animation code: timelines, ScrollTrigger, plugins and framework use.
+- [hire-your-mck](https://www.reviewramble.com/github-repos/hire-your-mck) (3.9/5): Free Claude skill that builds consulting-style PowerPoint decks with editable charts and a spreadsheet listing the source of each number
+- [hyperresearch](https://www.reviewramble.com/github-repos/hyperresearch) (3.9/5): A 16-step deep-research pipeline for Claude Code and Codex that cite-checks its reports and keeps every source in a local vault.
+- [ibelick/skills](https://www.reviewramble.com/github-repos/ibelick-skills) (3.9/5): 15 agent skills for interface work: copy a site's taste into code, clean up UI, fix accessibility, and film or frame your software.
+- [improve](https://www.reviewramble.com/github-repos/shadcn-improve) (3.9/5): shadcn's read-only audit skill: a strong model finds what is worth fixing, then writes step-by-step plans a cheaper model can carry out.
+- [Karpathy-inspired CLAUDE.md](https://www.reviewramble.com/github-repos/andrej-karpathy-skills) (3.9/5): One CLAUDE.md with four rules (think first, keep it simple, change surgically, define success) drawn from Andrej Karpathy's post.
+- [makerskills](https://www.reviewramble.com/github-repos/makerskills) (3.9/5): Corey Haines's 26 agent skills for running a one-person business: decisions, research, a notes vault, cash-flow models and more.
+- [My Brain Is Full Crew](https://www.reviewramble.com/github-repos/my-brain-is-full-crew) (3.9/5): Eight agents and 14 skills that file what you type in chat into an Obsidian or Markdown folder, with optional Gmail and calendar access.
+- [Sentry Skills](https://www.reviewramble.com/github-repos/sentry-skills) (3.9/5): The 31 skills Sentry's own engineers use, including a GitHub Actions attack review and a scanner for risky skills.
+- [ub-mode](https://www.reviewramble.com/github-repos/ub-mode) (3.9/5): Uncle Bob's agent skill that makes coding agents work test-first and checks the code with complexity, duplication and mutation tools.
+- [universal-modder](https://www.reviewramble.com/github-repos/universal-modder) (3.9/5): Skills, a CLI and the fal MCP server that let a coding agent find, reverse-engineer, mod and test almost any PC game you own.
+- [Agent Plugins for AWS](https://www.reviewramble.com/github-repos/aws-agent-plugins) (3.8/5): AWS Labs' plugins that bundle skills, MCP servers and hooks for deploying and building on AWS from a coding agent.
+- [App Store Compliance Playbook](https://www.reviewramble.com/github-repos/app-store-compliance) (3.8/5): Rejection-pattern playbook, pre-submit scanner and agent hook that blocks App Store and Google Play uploads with critical risks.
+- [Awesome Claude Code Mods](https://www.reviewramble.com/github-repos/awesome-claude-code-mods) (3.8/5): Community catalogue of 6,780 Claude Code mods, each scanned for what it can read, write, run or send before you install it.
+- [BMAD Method](https://www.reviewramble.com/github-repos/bmad-method) (3.8/5): Agile framework that runs product, architecture, UX, dev and test roles as agents, from brief to stories to code.
+- [Claude Skills Library](https://www.reviewramble.com/github-repos/claude-skills-library) (3.8/5): 435 agent skills sorted by job, from engineering to finance and compliance, with published tests of which ones load
+- [Claude Trading Skills](https://www.reviewramble.com/github-repos/claude-trading-skills) (3.8/5): 74 Claude skills for market checks, stock screens, position sizing and trade journals; places no orders and gives no advice.
+- [claude-obsidian](https://www.reviewramble.com/github-repos/claude-obsidian) (3.8/5): Claude Code plugin that files sources into a linked, cited Obsidian wiki and answers from it, based on Karpathy's LLM Wiki idea.
+- [Co-op Anything](https://www.reviewramble.com/github-repos/coop-anything) (3.8/5): A playbook, agent skills and test tools for adding online or split-screen co-op to single-player PC games, with a shared mod directory.
+- [Diorama](https://www.reviewramble.com/github-repos/diorama) (3.8/5): An agent skill and Three.js code kit for small animated dioramas in pixel art or toon style, with scripts that check every frame.
+- [Everything Claude Code (ECC)](https://www.reviewramble.com/github-repos/everything-claude-code) (3.8/5): Large agent-harness kit with 72 agents, 328 skills, hooks, rules and a security scanner for Claude Code, Codex and more.
+- [gstack](https://www.reviewramble.com/github-repos/gstack) (3.8/5): Garry Tan's Claude Code setup: dozens of role skills, hooks and a browser for planning, review, QA and shipping; heavy, and candid about it.
+- [HeartBeat 2.0](https://www.reviewramble.com/github-repos/heartbeat2) (3.8/5): Hermes Agent plugin that lets your agent write first: reminders, watchers and standing roles, held to daily turn and message caps.
+- [last30days](https://www.reviewramble.com/github-repos/last30days-skill) (3.8/5): Agent skill that searches Reddit, X, YouTube and Polymarket in parallel and ranks a topic by real engagement, not SEO.
+- [maneki-vfx](https://www.reviewramble.com/github-repos/maneki-vfx) (3.8/5): Godot 4 addon and agent skill: game effects as JSON that compile to shaders, so Claude Code or Codex can draft and revise them.
+- [No Slop UI](https://www.reviewramble.com/github-repos/no-slop-ui) (3.8/5): Agent skill with design rules and a review checklist that keep glass panels and glowing gradients out of AI-built dashboards.
+- [OpenCode Swarm](https://www.reviewramble.com/github-repos/opencode-swarm) (3.8/5): An OpenCode plugin where an architect agent plans, a coder writes, and separate reviewer and test agents must pass each task.
+- [papercraft](https://www.reviewramble.com/github-repos/papercraft) (3.8/5): Agent Skill that builds pop-up paper worlds in three.js, with style rules written as numbers and a script that measures each frame.
+- [PaperDraw](https://www.reviewramble.com/github-repos/paperdraw) (3.8/5): Four AI artists each draw your research paper's main figure, you pick one, and it is placed in your LaTeX file
+- [reanimate](https://www.reviewramble.com/github-repos/reanimate) (3.8/5): reanimate (NiazMorshed2007/reanimate on GitHub) is a free Claude Code skill that rebuilds an animation and fixes it until the numbers match.
+- [Skill Seekers](https://www.reviewramble.com/github-repos/skill-seekers) (3.8/5): Python CLI and MCP server that turns docs sites, GitHub repos and PDFs into Claude skills, flagging where docs and code disagree.
+- [Trail of Bits Skills Curated](https://www.reviewramble.com/github-repos/trail-of-bits-skills-curated) (3.8/5): Trail of Bits' code-reviewed marketplace of 29 Claude Code plugins, plus the list of skill marketplaces its staff may use.
+- [unslop](https://www.reviewramble.com/github-repos/unslop) (3.8/5): Agent skill by designer Damir Sokolovsky that audits a vibecoded screen for AI tells, then redesigns it in nine ordered passes.
+- [Visualize](https://www.reviewramble.com/github-repos/visualize) (3.8/5): An agent skill that turns one line into a narrated, step-through 3D or 2D lesson, checked by a running model and two fresh reviewers.
+- [Agent Sprite Forge](https://www.reviewramble.com/github-repos/agent-sprite-forge) (3.7/5): A free AI sprite generator that runs inside Codex, Claude Code, Grok or Antigravity and draws 2D game characters, animations and maps.
+- [anidoodle](https://www.reviewramble.com/github-repos/anidoodle) (3.7/5): Agent skill that has Claude Code, Codex or Grok Build write illustrations, animations, films and scores as deterministic TypeScript.
+- [Awesome DESIGN.md](https://www.reviewramble.com/github-repos/awesome-design-md) (3.7/5): Hundreds of ready-made DESIGN.md files describing real brands' visual systems, for coding agents to copy a look consistently.
+- [blender-anything](https://www.reviewramble.com/github-repos/blender-anything) (3.7/5): Claude Code plugin that rebuilds a real room in Blender from a phone video, and labels which sizes it measured and which it guessed.
+- [car-negotiation-skill](https://www.reviewramble.com/github-repos/car-negotiation-skill) (3.7/5): A Claude skill for buying a car by email: written quotes from 8 to 15 dealers, then a line-by-line check before you sign
+- [DSH Better Sidebar](https://www.reviewramble.com/github-repos/dsh-better-sidebar) (3.7/5): A community plugin that turns DeepSeek Harness's web UI into a full workbench: file tree, Git graph, subagent map and terminals.
+- [GSD (Get Shit Done)](https://www.reviewramble.com/github-repos/gsd) (3.7/5): Spec-driven workflow that splits coding-agent work into small plans run by fresh subagents, now kept alive as the GSD Core fork.
+- [i-have-adhd](https://www.reviewramble.com/github-repos/i-have-adhd) (3.7/5): Agent skill with ten rules that make coding agents lead with the next action, number steps and drop the preamble.
+- [Jane Street Agent Skills](https://www.reviewramble.com/github-repos/jane-street-agent-skills) (3.7/5): One skill from the trading firm Jane Street: a strict Socratic tutor that teaches any topic by questioning you, with a 0 to 5 skill map.
+- [pdd-kit](https://www.reviewramble.com/github-repos/pdd-kit) (3.7/5): Product-Driven Development for coding agents: one git-tracked product model of entities, journeys and rules agents read instead of guessing.
+- [Red Hat prodsec-skills](https://www.reviewramble.com/github-repos/prodsec-skills) (3.7/5): Red Hat Product Security's secure-coding guidance as 130 Markdown skills for coding agents, heavy on MCP, OAuth and Kubernetes.
+- [Scrolltide AI Studio](https://www.reviewramble.com/github-repos/scrolltide-ai-studio) (3.7/5): Claude skill that builds scroll-animated websites from nine finished designs, then checks them with desktop and phone screenshots.
+- [Shorts Studio Skills](https://www.reviewramble.com/github-repos/shorts-studio-skills) (3.7/5): Four agent skills for making cartoon and Minecraft-style vertical shorts on your own PC, drawn with code and no AI video generator.
+- [100x Engineer Skill](https://www.reviewramble.com/github-repos/100x-engineer-skill) (3.6/5): A skill pack that makes Claude Code, Cursor, Codex or Pi plan, build, property-check and second-model review one job, then report.
+- [antialgorithm](https://www.reviewramble.com/github-repos/antialgorithm) (3.6/5): An agent skill that makes the model name its first, most average idea for a name, poster or interface, then move away from it for a reason.
+- [Awesome MCP Servers](https://www.reviewramble.com/github-repos/awesome-mcp-servers) (3.6/5): punkpeye's list of over 5,000 MCP servers in 59 categories: the widest map of MCP, with no security vetting.
+- [Bang Motion](https://www.reviewramble.com/github-repos/bang-motion) (3.6/5): Agent skill that builds openers, promos and explainers as one index.html that plays like video, from menus of styles and concepts.
+- [catalogify](https://www.reviewramble.com/github-repos/catalogify) (3.6/5): Agent skill and CLI that writes a cited Markdown map of your codebase and git history, then checks every citation against git.
+- [Claude Code Game Studios](https://www.reviewramble.com/github-repos/claude-code-game-studios) (3.6/5): A Claude Code template that casts 49 subagents as a game studio, with 74 skills, 15 hooks and Godot, Unity and Unreal specialists.
+- [GoLive](https://www.reviewramble.com/github-repos/golive-skill) (3.6/5): Agent skill and Node CLI that puts an agent-built app live on your own hosting, database, DNS and email accounts, after you approve a plan.
+- [line-art-animation](https://www.reviewramble.com/github-repos/line-art-animation) (3.6/5): A Claude skill plus a small TypeScript library for hand-inked SVG figures that walk and react, in scenes that run from day to night.
+- [motionmaxxing](https://www.reviewramble.com/github-repos/motionmaxxing) (3.6/5): A motion-graphics skill that gives coding agents measured eases, a ban list of slide-deck tells and scripts that check the render.
+- [MotionSites Web Builder](https://www.reviewramble.com/github-repos/motionsites-web-builder) (3.6/5): MotionSites' free Claude skill: it starts a page from one of 16 finished motion designs, then screenshots it and fixes what is off.
+- [social-media-skills](https://www.reviewramble.com/github-repos/social-media-skills) (3.6/5): Seventeen draft-only Claude and Codex skills for LinkedIn posts, voice profiles, Reel scripts and Gemini image prompts.
+- [Spreadsheet Auditor](https://www.reviewramble.com/github-repos/spreadsheet-auditor) (3.6/5): A Python checker and agent skill that reads an Excel file, lists likely formula and total errors by cell, and never edits the original.
+- [Stitch Skills](https://www.reviewramble.com/github-repos/stitch-skills) (3.6/5): Google Labs' 16 agent skills that move designs between Google Stitch and your codebase, from React components to DESIGN.md files.
+- [UI UX Pro Max](https://www.reviewramble.com/github-repos/ui-ux-pro-max-skill) (3.6/5): Design skill that gives coding agents a searchable local catalogue of styles, palettes and UX rules; a good checklist, a weak art director.
+- [Founder Skill](https://www.reviewramble.com/github-repos/founder-skill) (3.5/5): Eleven Claude skills that question a business idea, work out its costs and test it on 100 simulated buyers before you spend money.
+- [icm-architect](https://www.reviewramble.com/github-repos/icm-architect) (3.5/5): An agent skill that lays out a repeatable workflow as numbered folders and Markdown contracts, so one agent can run it step by step.
+- [OpenSpace](https://www.reviewramble.com/github-repos/openspace) (3.5/5): HKU's MCP skill layer that scores agent skills on real task outcomes and rewrites them itself, with a shared cloud hub.
+- [Softchestrate](https://www.reviewramble.com/github-repos/softchestrate) (3.5/5): Harness-neutral library of 12 subagents and 10 skills for planning, executing and verifying software work with fewer tokens.
+- [teardown](https://www.reviewramble.com/github-repos/teardown) (3.5/5): A Claude Code skill that builds a working 3D model of a machine as one offline HTML page you can take apart, and records it to 60 fps video.
+- [The Agency (agency-agents)](https://www.reviewramble.com/github-repos/agency-agents) (3.5/5): A library of 230-plus role prompts, from frontend developer to Reddit community manager, for Claude Code and a dozen other agents.
+- [Trip Planner Skill](https://www.reviewramble.com/github-repos/trip-planner-skill) (3.5/5): Agent skill that turns one sentence into an hour-by-hour trip plan on a designed HTML page, checking hours and prices with tools.
+- [Understand Anything](https://www.reviewramble.com/github-repos/understand-anything) (3.5/5): Agent plugin that maps a codebase into an explorable knowledge graph with summaries and tours; the first run is costly.
+- [Vyral Content Skills](https://www.reviewramble.com/github-repos/vyral-content-skills) (3.5/5): Seven free skills that help Claude or Cursor write hooks, scripts and captions for TikTok, Reels and YouTube Shorts
+- [Agentic Awesome Skills](https://www.reviewramble.com/github-repos/agentic-awesome-skills) (3.4/5): A 2,884-skill library for coding agents, mostly gathered from other people's repositories, with a read-only MCP to help your agent pick.
+- [banana3-25d-parallax](https://www.reviewramble.com/github-repos/banana3-25d-parallax) (3.4/5): Antigravity skill that has Nano Banana 3 split one image into 3 to 6 layers and renders a 60 fps 2.5D parallax loop.
+- [Boss Skill](https://www.reviewramble.com/github-repos/boss-skill) (3.4/5): Agent skill that chains nine BMAD-style roles from PRD to deployment, with hard per-role checklists and every stage written to disk.
+- [brain.md](https://www.reviewramble.com/github-repos/brain-md) (3.4/5): MindMux's small CLI and four agent skills that keep a project's decisions and constraints as Markdown pages in the repo.
+- [cc-blender-skill](https://www.reviewramble.com/github-repos/cc-blender-skill) (3.4/5): Skill pack that lets Claude Code or Codex drive Blender through MCP to model, light, render and export 3D scenes from plain prompts.
+- [Day Trader skill](https://www.reviewramble.com/github-repos/day-trader-skill) (3.4/5): Eleven Claude skills for US stock day trading, from chart scans to bracket orders sent to Alpaca or IBKR after you type yes.
+- [DevOps Skills (NotHarshhaa)](https://www.reviewramble.com/github-repos/notharshhaa-devops-skills) (3.4/5): A one-person set of 15 DevOps review skills that promise to read your infrastructure and only write plans.
+- [Anyone3D](https://www.reviewramble.com/github-repos/anyone3d) (3.3/5): Agent skill that turns one portrait into an editable Blender head; the face is sent to GPT Image and, if you agree, to Tripo.
+- [Blender Skills](https://www.reviewramble.com/github-repos/blender-skills) (3.3/5): Pack of 95 instruction sets that steer coding agents through modelling, texturing and exporting in Blender
+- [Atlas Cloud Skills](https://www.reviewramble.com/github-repos/atlas-cloud-skills) (3.2/5): Agent skills that let Claude Code, Codex or Gemini CLI make paid images, video and audio through Atlas Cloud
+- [reverse-skill](https://www.reviewramble.com/github-repos/reverse-skill) (3.0/5): A free pack of instructions that helps an AI coding agent take apart apps and test security on systems you may test.
+- [Qwoted SEO Backlinks Skill](https://www.reviewramble.com/github-repos/qwoted-seo-backlinks-skill) (2.3/5): Distribb's Claude Code skill that writes Qwoted journalist pitches and sends them through the site's internal API.
+
+## Coding-agent tools
+
+- [ast-grep](https://www.reviewramble.com/github-repos/ast-grep) (4.5/5): Rust CLI that searches, lints and rewrites code by syntax tree, in 28 languages, for people and coding agents alike.
+- [D2](https://www.reviewramble.com/github-repos/d2) (4.5/5): Text-to-diagram language and Go CLI with three bundled layout engines, animated exports and a built-in MCP server for agents.
+- [Mailpit](https://www.reviewramble.com/github-repos/mailpit) (4.5/5): A fake SMTP server with a web inbox and REST API that catches every email your app sends in development, so none reach real people.
+- [agent-browser](https://www.reviewramble.com/github-repos/agent-browser) (4.4/5): Vercel Labs' Rust CLI that lets coding agents drive Chrome one shell command at a time, reading pages as text with element refs.
+- [ccusage](https://www.reviewramble.com/github-repos/ccusage) (4.4/5): CLI that reads coding agents' local usage logs and reports tokens and estimated cost by day, session or 5-hour block.
+- [Playwright CLI](https://www.reviewramble.com/github-repos/playwright-cli) (4.4/5): Microsoft's browser CLI for coding agents: shell commands with element refs, snapshots saved to disk and skills loaded on demand.
+- [VisiData](https://www.reviewramble.com/github-repos/visidata) (4.4/5): Keyboard-driven terminal tool for opening, filtering, summarising and reshaping CSV, JSON, Excel, SQLite and dozens of other formats.
+- [act](https://www.reviewramble.com/github-repos/act) (4.3/5): Runs GitHub Actions workflows on your own machine in Docker containers, so a broken pipeline fails on your machine instead of after a push.
+- [agent-device](https://www.reviewramble.com/github-repos/agent-device) (4.3/5): Callstack's CLI, MCP server and Node.js API that let coding agents drive mobile, TV, web and desktop apps they build.
+- [AWS Emulator](https://www.reviewramble.com/github-repos/aws-emulator) (4.3/5): AWS's own free local emulator of its APIs, written in Rust and maintained by AI agents, with published per-service fidelity scores.
+- [CodeBurn](https://www.reviewramble.com/github-repos/codeburn) (4.3/5): Local cost tracker for 42 AI coding tools, with per-project, per-branch and per-task breakdowns, a fixer and Claude Code spending caps.
+- [deja-vu](https://www.reviewramble.com/github-repos/deja-vu) (4.3/5): One Go binary that indexes the session logs your coding agents already keep and hands the relevant history back over MCP and hooks.
+- [LikeC4](https://www.reviewramble.com/github-repos/likec4) (4.3/5): Architecture-as-code language inspired by the C4 model, with live interactive views, model diffs and an MCP server agents can query.
+- [Pueue](https://www.reviewramble.com/github-repos/pueue) (4.3/5): A background daemon that queues your long shell commands, runs them in order or in parallel, and keeps going after you log out.
+- [Trippy](https://www.reviewramble.com/github-repos/trippy) (4.3/5): Rust terminal tool that runs ping and traceroute together, with per-hop loss and jitter, ASN lookups, a world map and JSON reports.
+- [ai-memory](https://www.reviewramble.com/github-repos/ai-memory) (4.2/5): Fabio Akita's self-hosted memory server: hooks record agent sessions into a git-backed Markdown wiki shared by 20+ coding agents.
+- [career-ops](https://www.reviewramble.com/github-repos/career-ops) (4.2/5): A free job-search agent for Claude Code and other AI CLIs that scores postings and tailors your CV, but never presses submit.
+- [croc](https://www.reviewramble.com/github-repos/croc) (4.2/5): Send files between any two computers with a three-word code: end-to-end encrypted, resumable, through a relay when needed.
+- [fq](https://www.reviewramble.com/github-repos/fq) (4.2/5): jq for binary files: decodes MP4, PCAP, ELF, Protobuf, safetensors and over 100 other formats into a tree you query with jq syntax.
+- [fx](https://www.reviewramble.com/github-repos/fx) (4.2/5): A terminal JSON viewer you can fold, search and query live, with plain JavaScript instead of jq's own language for transforms.
+- [Plannotator](https://www.reviewramble.com/github-repos/plannotator) (4.2/5): Local browser review surface for coding agents: mark up plans, documents and diffs, then send the notes back as the agent's next turn.
+- [Codex Security CLI and SDK](https://www.reviewramble.com/github-repos/codex-security) (4.1/5): OpenAI's open-source client for Codex Security: scan a repo or a diff, validate findings, draft patches and gate CI.
+- [Hoppscotch](https://www.reviewramble.com/github-repos/hoppscotch) (4.1/5): MIT-licensed API client for REST, GraphQL and realtime APIs, in the browser, on the desktop or on your own server.
+- [Kurlo](https://www.reviewramble.com/github-repos/kurlo) (4.1/5): Free, open-source app for testing APIs, with an AI agent that runs your requests and asks before changing anything
+- [Mergiraf](https://www.reviewramble.com/github-repos/mergiraf) (4.1/5): A Git merge driver that parses both sides of a conflict and settles the ones that only clash line by line. Rust, GPL-3.0, on Codeberg.
+- [Monolith](https://www.reviewramble.com/github-repos/monolith) (4.1/5): Saves a whole web page, with its CSS, images, fonts and scripts embedded, as one HTML file that opens offline exactly as it looked.
+- [OWASP Noir](https://www.reviewramble.com/github-repos/owasp-noir) (4.1/5): An OWASP tool that reads source code to list every API endpoint, with an LLM fallback and review context for AI security auditors.
+- [Posting](https://www.reviewramble.com/github-repos/posting) (4.1/5): A Postman-style HTTP client that runs in the terminal, keeps requests as plain YAML files and now lets coding agents send through it.
+- [Repowise](https://www.reviewramble.com/github-repos/repowise) (4.1/5): A local index of your code, git history and decisions that coding agents query over MCP instead of grepping file by file.
+- [safeagents](https://www.reviewramble.com/github-repos/safeagents) (4.1/5): Hugging Face's local proxy that inspects every tool call a coding agent makes and blocks dangerous ones before the harness runs them.
+- [skills (Vercel CLI)](https://www.reviewramble.com/github-repos/vercel-skills) (4.1/5): Vercel's npx skills installer copies agent skills from any Git repo into 79 coding agents, with a lock file and partner risk scores.
+- [Skills Manager](https://www.reviewramble.com/github-repos/skills-manager) (4.1/5): A free desktop app that keeps your AI agent skills in one library and copies them to Claude Code, Codex and 54 other tools.
+- [VHS](https://www.reviewramble.com/github-repos/vhs) (4.1/5): Charm's scripted terminal recorder: write keystrokes and pauses in a .tape file, get back a GIF, MP4, WebM or plain-text golden file.
+- [Beads](https://www.reviewramble.com/github-repos/beads) (4.0/5): Steve Yegge's `bd` CLI: a dependency-aware issue tracker for coding agents, stored in Dolt and synced through your git remote.
+- [CC Safety Net](https://www.reviewramble.com/github-repos/cc-safety-net) (4.0/5): A guard that reads what a coding agent is about to run and refuses destructive commands and secret-reading before they happen.
+- [Claude Code Router](https://www.reviewramble.com/github-repos/claude-code-router) (4.0/5): Local gateway that routes Claude Code, Codex and other agents to any model provider, with fallbacks, key pools and cost logs.
+- [claude-real-video (crv)](https://www.reviewramble.com/github-repos/claude-real-video) (4.0/5): Local CLI, skill and MCP server that turns a video into deduplicated scene-change frames and a timestamped transcript for any LLM.
+- [OfficeCLI](https://www.reviewramble.com/github-repos/officecli) (4.0/5): Single-binary CLI and MCP server for agents to read, create and edit Word, Excel and PowerPoint files, and render the result.
+- [Rust Anything](https://www.reviewramble.com/github-repos/rust-anything) (4.0/5): Records what your app does, lets your coding agent rewrite it in Rust a unit at a time, and replays every case before the switch.
+- [Shrink Anything](https://www.reviewramble.com/github-repos/shrink-anything) (4.0/5): A free tool that finds code your project no longer uses, tests each removal on a copy and lets you undo it.
+- [Varlock](https://www.reviewramble.com/github-repos/varlock) (4.0/5): Schema-first .env files from DMNO: agents read the types and rules, while secrets load at runtime from 1Password, Vault or a cloud store.
+- [agentcad](https://www.reviewramble.com/github-repos/agentcad) (3.9/5): Lets a coding agent build, measure and compare real CAD parts, then export STEP, STL, GLB or OBJ files
+- [Aletheore](https://www.reviewramble.com/github-repos/aletheore) (3.9/5): A free tool that maps your code so you, or your AI coding agent, can see what a change will affect before you make it.
+- [Bob](https://www.reviewramble.com/github-repos/bob) (3.9/5): A 1.25 MB program that lets a coding agent model, light and render 3D scenes from short scripts, and checks each part as it builds.
+- [CC Switch](https://www.reviewramble.com/github-repos/cc-switch) (3.9/5): Free MIT desktop app on GitHub that swaps providers, MCP servers and skills for Claude Code, Codex and Gemini CLI; keys sit in plain text.
+- [Codync](https://www.reviewramble.com/github-repos/codync) (3.9/5): Turns Claude Code, Codex and about 40 other agents on your computer into named bots you message and approve from your phone.
+- [Dive](https://www.reviewramble.com/github-repos/dive) (3.9/5): Terminal explorer for Docker and OCI images that shows what each layer adds, scores wasted space and can fail a CI build over it.
+- [Dufs](https://www.reviewramble.com/github-repos/dufs) (3.9/5): A single-binary file server with a web UI, uploads, search and WebDAV that listens on every network interface by default.
+- [fast-anything](https://www.reviewramble.com/github-repos/fast-anything) (3.9/5): fast-anything (EL4CTEO/fast-anything on GitHub) profiles your app, has your agent port only hot functions to Rust and replays real calls.
+- [git-bug](https://www.reviewramble.com/github-repos/git-bug) (3.9/5): An issue tracker that lives inside your Git repository, works offline, syncs with push and pull, and bridges to GitHub, GitLab and Jira.
+- [Gortex](https://www.reviewramble.com/github-repos/gortex) (3.9/5): A local code graph for coding agents, served over MCP from one Go binary; its 50x token saving comes from eight queries on its own repo.
+- [Headroom](https://www.reviewramble.com/github-repos/headroom) (3.9/5): Local library and proxy that shrinks tool output, logs and JSON before an agent's model reads them; big on data, small on everyday coding.
+- [Iris](https://www.reviewramble.com/github-repos/iris) (3.9/5): Rust command and built-in MCP server that gives a coding agent one reliable screenshot of a page or element.
+- [jevgrep](https://www.reviewramble.com/github-repos/jevgrep) (3.9/5): Code search for coding agents: ask what the code does, get relevant files and verbatim excerpts picked by the Jev model.
+- [LCM-X](https://www.reviewramble.com/github-repos/lcm-x) (3.9/5): A context engine for Hermes Agent, with a Claude Code build, that keeps every turn in a local store the agent can search.
+- [Lusor](https://www.reviewramble.com/github-repos/lusor) (3.9/5): Lets AI agents use real iPhone and Android apps, on your own phone or on one you rent in the cloud
+- [massCode](https://www.reviewramble.com/github-repos/masscode) (3.9/5): Free desktop app for code snippets, notes and API requests, saved as Markdown files that Claude Code and Cursor can read over MCP.
+- [mobile-agent-testers](https://www.reviewramble.com/github-repos/mobile-agent-testers) (3.9/5): GitHub Actions template that puts Claude Code agents on parallel iOS Simulators and Android emulators as personas, filing bug reports.
+- [Agent Autoloop](https://www.reviewramble.com/github-repos/agent-autoloop) (3.8/5): A local hub that hands cron jobs, issues and alerts to Claude Code or Codex in the background, and asks you only when unsure.
+- [Beacon](https://www.reviewramble.com/github-repos/beacon) (3.8/5): Open-source recorder for 20+ coding agents that turns reviewed sessions into project memory and skills, with a paid cloud on top.
+- [Chisle](https://www.reviewramble.com/github-repos/chisle) (3.8/5): Terse-answer ruleset plus tool-output filters for coding agents, with every benchmark transcript committed, losses included.
+- [Coucou](https://www.reviewramble.com/github-repos/coucou) (3.8/5): A notch companion for Mac, Windows and Linux that shows your coding agents at work and lets you approve their requests from desk or phone.
+- [git-sim](https://www.reviewramble.com/github-repos/git-sim) (3.8/5): Draws what a Git command will do to your repo before you run it, and can stop a coding agent's risky Git commands for approval.
+- [Hermes Plan Mode](https://www.reviewramble.com/github-repos/hermes-plan-mode) (3.8/5): Hermes Agent plugin that turns /plan into a lock: read-only tools while planning, and no edits until you approve the plan.
+- [Kanzo](https://www.reviewramble.com/github-repos/kanzo) (3.8/5): A 4.5 MB Rust kanban board and MCP server in one binary, so you and your coding agents work from the same cards.
+- [notebooklm-py](https://www.reviewramble.com/github-repos/notebooklm-py) (3.8/5): Unofficial Python API, CLI and agent skill that lets Claude Code drive Google NotebookLM (now Gemini Notebook).
+- [only-cli (oc)](https://www.reviewramble.com/github-repos/only-cli) (3.8/5): MIT command-line tool that turns web pages into numbered, few-hundred-token views a coding agent can read and follow without a browser.
+- [OpenAdapt](https://www.reviewramble.com/github-repos/openadapt) (3.8/5): Records a desktop or browser task, replays it without a model and checks that each save reached the record
+- [Pomerado](https://www.reviewramble.com/github-repos/pomerado) (3.8/5): Builds a reusable tool for one task on a website, so your AI agent can repeat it without clicking through the pages each time.
+- [Rattle](https://www.reviewramble.com/github-repos/rattle) (3.8/5): Anthropic's unmaintained Rust-like research language, with proofs that reach the x86 bytes, checked by its own prover, AnTT.
+- [Skills Atlas](https://www.reviewramble.com/github-repos/skills-atlas) (3.8/5): Free tool to find, check, install and undo AI agent skills, from the terminal, a local web page or your agent
+- [stalemap](https://www.reviewramble.com/github-repos/stalemap) (3.8/5): Tells a coding agent which JavaScript and TypeScript dependencies changed after its training cutoff, and what changed.
+- [Stroq](https://www.reviewramble.com/github-repos/stroq) (3.8/5): Local hooks that ask before a coding agent runs a command copied from a web page or issue, and block your keys leaving the machine.
+- [TokenEconomizer](https://www.reviewramble.com/github-repos/tokeneconomizer) (3.8/5): Microsoft and UC Berkeley research plugin that learns each repository to trim what Claude Code, Codex and Copilot CLI spend there.
+- [AgentFS](https://www.reviewramble.com/github-repos/agentfs) (3.7/5): Turso's beta filesystem for agents: files, key-value state and a tool-call log in one SQLite file you can query, copy and mount.
+- [agweb](https://www.reviewramble.com/github-repos/agweb) (3.7/5): A macOS WebKit browser that coding agents drive from the shell, in one window that never takes your keyboard focus.
+- [Blaze](https://www.reviewramble.com/github-repos/blaze) (3.7/5): A new Rust compiler and build system for coding agents that rebuilds only the functions an edit touched, instead of the whole crate.
+- [claude-mem](https://www.reviewramble.com/github-repos/claude-mem) (3.7/5): Plugin that records what your agent does, compresses it with AI and injects relevant memory into later sessions.
+- [Clipy](https://www.reviewramble.com/github-repos/clipy) (3.7/5): Screen recorder that turns a take into a Markdown file a coding agent can read: transcript, timestamped moments and screenshots.
+- [Draftmux](https://www.reviewramble.com/github-repos/draftmux) (3.7/5): Desktop editor where a fork of your Claude Code or pi session drafts the PR or Slack message and you edit it beside a live preview.
+- [landmines](https://www.reviewramble.com/github-repos/landmines) (3.7/5): Oxlint rules that fail the shortcuts coding agents take to turn tests green: mocking the subject, fixed sleeps, retries and raised timeouts.
+- [Lore](https://www.reviewramble.com/github-repos/lore) (3.7/5): Epic Games' MIT-licensed version control for code plus huge binary files: a credible Perforce rival, still pre-1.0 and not for production.
+- [nanolize](https://www.reviewramble.com/github-repos/nanolize) (3.7/5): NVIDIA Research's plugin that has your coding agent rewrite a repo from scratch at about half the size, checked against frozen tests.
+- [OpenBoard](https://www.reviewramble.com/github-repos/openboard) (3.7/5): A native desktop board for one person, with a CLI and stdio MCP server that lets coding agents claim and move your work items.
+- [Pullboard](https://www.reviewramble.com/github-repos/pullboard) (3.7/5): A work board, spec and git hooks inside your repo, so coding agents claim tasks and nothing merges until a second agent verifies it.
+- [Socket Firewall Free](https://www.reviewramble.com/github-repos/socket-firewall-free) (3.7/5): Put sfw in front of npm, pip or cargo and known malware is stopped before it installs. Brand-new packages still get through.
+- [TokenTV](https://www.reviewramble.com/github-repos/tokentv) (3.7/5): Draws your Claude and Codex usage limits on a cheap GeekMagic Wi-Fi desk clock by uploading pictures to its stock photo album.
+- [treg](https://www.reviewramble.com/github-repos/treg) (3.7/5): A pay-per-call tool registry for agents: one token reaches 4,300+ third-party API tools, with keys held on the server.
+- [Anneal](https://www.reviewramble.com/github-repos/anneal) (3.6/5): Google's alpha formal verifier for Rust, unsafe code included: proofs in Lean 4, written with agent skills, checked by Lean's kernel.
+- [Blood](https://www.reviewramble.com/github-repos/blood) (3.6/5): A new programming language from the OpenCode team, built so AI agents can write code that is quick to check. Very early.
+- [Caprock](https://www.reviewramble.com/github-repos/caprock) (3.6/5): Local desktop app that tracks Claude Code, Codex and OpenCode sessions in one window, with estimated spend per repo and plan-limit alerts.
+- [Caveman](https://www.reviewramble.com/github-repos/caveman) (3.6/5): Skill and local proxy that make coding agents answer tersely and read compressed logs; real savings are far below the headline.
+- [Clarity Agent](https://www.reviewramble.com/github-repos/clarity-agent) (3.6/5): Microsoft's open-source thinking partner that questions a problem, lists failure modes and writes the plan as files before any code.
+- [Claudia](https://www.reviewramble.com/github-repos/claudia) (3.6/5): A local memory for Claude Code and Codex that tracks people and the promises you make them; free for noncommercial use only.
+- [context-mode](https://www.reviewramble.com/github-repos/context-mode) (3.6/5): Keeps bulky tool output out of a coding agent's context and rebuilds the working state when a long session compacts.
+- [Craft Anything](https://www.reviewramble.com/github-repos/craft-anything) (3.6/5): A Rust engine that studies a website, app or game, has your coding agent rebuild it, and compares the result with the original.
+- [Goose (programming language)](https://www.reviewramble.com/github-repos/goose-language) (3.6/5): A systems language with no heap, designed by a person and written almost entirely by Claude. Fast in its own tests, and very new.
+- [h5i](https://www.reviewramble.com/github-repos/h5i) (3.6/5): Rust framework for Axum apps and Embassy firmware whose decision logic is translated to Lean 4, with an agent skill to help prove it.
+- [inshellisense](https://www.reviewramble.com/github-repos/inshellisense) (3.6/5): Microsoft's IDE-style autocomplete for the terminal: a pop-up of subcommands, flags and descriptions for 600-plus CLIs in eight shells.
+- [magpie](https://www.reviewramble.com/github-repos/magpie) (3.6/5): Local gateway that pools your AI plans and keys across 102 coding agents, with failover and secret masking; every prompt passes through it.
+- [MemPalace](https://www.reviewramble.com/github-repos/mempalace) (3.6/5): Local memory for coding agents that keeps transcripts word for word; its benchmark headline measures search, not answers.
+- [mindwalk](https://www.reviewramble.com/github-repos/mindwalk) (3.6/5): Local Go tool that replays Claude Code, Codex and pi sessions as light moving across a 3D map of your repository.
+- [Pinky](https://www.reviewramble.com/github-repos/pinky) (3.6/5): Desktop app and MCP gateway that lets agents operate a real iPhone or Android phone, holding risky taps until you approve them.
+- [Sculta](https://www.reviewramble.com/github-repos/sculta) (3.6/5): A tiny Rust modelling kernel that lets AI agents build watertight 3D parts through a pipe language, a CLI or four MCP tools.
+- [secfoo](https://www.reviewramble.com/github-repos/secfoo) (3.6/5): A CLI that hands your coding agent a fixed security-review brief, checks the report it writes, and exports SARIF for CI.
+- [Agent Standup](https://www.reviewramble.com/github-repos/agent-standup) (3.5/5): Replays local Claude Code, Codex and Mistral Vibe session files as an animated team call and status board, sending nothing by default.
+- [claude-handoff-revive](https://www.reviewramble.com/github-repos/claude-handoff-revive) (3.5/5): Claude Code plugin that saves a 1,000 to 3,000 token handoff file so a fresh session resumes work without replaying the transcript.
+- [Droidline](https://www.reviewramble.com/github-repos/droidline) (3.5/5): Drives real Android phones from Python, Node.js, the shell, HTTP or an MCP server, through an on-phone app instead of ADB, USB or root.
+- [lossless-claude (lcm)](https://www.reviewramble.com/github-repos/lossless-claude) (3.5/5): A small memory runtime for Claude Code that keeps every message in SQLite and compacts old turns into expandable summaries.
+- [mcpfs](https://www.reviewramble.com/github-repos/mcpfs) (3.5/5): OpenAI's demo that mounts MCP servers as a read-only Linux filesystem, so agents call tools as shell scripts and read resources as files.
+- [nano-onto](https://www.reviewramble.com/github-repos/nano-ontology) (3.5/5): A small Palantir-style ontology for AI agents: business rules and approvals in one YAML file, enforced outside the prompt.
+- [Songe](https://www.reviewramble.com/github-repos/songe) (3.5/5): A local proxy that learns from your corrections to a local coding model, trains it while idle and keeps only versions a judge finds better.
+- [Taskmaster (claude-task-master)](https://www.reviewramble.com/github-repos/claude-task-master) (3.5/5): CLI and MCP server that turns a PRD into a dependency-ordered task list your coding agent works through; quiet since April 2026.
+- [Tern (Ternimal)](https://www.reviewramble.com/github-repos/tern) (3.5/5): A free remote terminal, similar to SSH, that lets an AI agent check and manage your servers under rules you set.
+- [billion-context](https://www.reviewramble.com/github-repos/billion-context) (3.4/5): Local proxy that lets a coding agent fold old turns into summaries it can reopen, with heavy access to your traffic.
+- [phone-harness](https://www.reviewramble.com/github-repos/phone-harness) (3.4/5): A Python CLI and agent skill that lets Claude Code or Codex tap, type and read a real iPhone, an Android or a rented cloud phone.
+- [reinwatch](https://www.reviewramble.com/github-repos/reinwatch) (3.4/5): Claude Code mod that counts tokens and active time per subagent, warns about runaway or stuck agents and can stop just one.
+- [rtk (Rust Token Killer)](https://www.reviewramble.com/github-repos/rtk) (3.4/5): Rust CLI proxy whose hook rewrites agent shell commands to compress their output; a JetBrains benchmark found no bill savings.
+- [sleepytoken](https://www.reviewramble.com/github-repos/sleepytoken) (3.4/5): Rust CLI that mines your notes for unfinished ideas and has your coding agents build them overnight on your subscriptions.
+- [Truss](https://www.reviewramble.com/github-repos/truss) (3.4/5): Bret Taylor's prototype language for agent-written software: every package carries contracts and machine-checked proofs.
+- [BLA (Blind LLM Agents)](https://www.reviewramble.com/github-repos/bla) (3.3/5): BLA (Blind LLM Agents) is a free GitHub repo that pads and booby-traps your release builds so AI reverse-engineering agents chase decoys.
+- [gws (Google Workspace CLI)](https://www.reviewramble.com/github-repos/google-workspace-cli) (3.3/5): Community Rust CLI that builds commands for every Workspace API at runtime. Google now points agent users to its official gwscli instead.
+- [Hoprig](https://www.reviewramble.com/github-repos/hoprig) (3.3/5): One install line sets up Claude Code and OpenCode on any computer, with a phone-ready dashboard and provider switching at limits.
+- [Mantic.sh](https://www.reviewramble.com/github-repos/mantic) (3.3/5): Local CLI and MCP server that ranks a repository's files by path and name structure, so an agent knows which files to open first.
+- [memU](https://www.reviewramble.com/github-repos/memu) (3.3/5): Shared memory for Codex, Claude Code, Cursor and four other agents, kept as Markdown in SQLite or in memU's own cloud.
+- [Pirate Context Protocol (PCP)](https://www.reviewramble.com/github-repos/pirate-context-protocol) (3.3/5): Lets ChatGPT, Claude and other web chatbots read or change your app's data through a link you paste into the chat.
+- [REM (Reverse Engineer Marketing)](https://www.reviewramble.com/github-repos/reverse-engineer-marketing) (3.3/5): CLI, MCP server and local web app that gathers a company's public ads, pixels, sitemaps and posts into a cited marketing teardown.
+- [Skyphone](https://www.reviewramble.com/github-repos/skyphone) (3.3/5): A free app that lets ChatGPT see and control your Android phone while you tell it what to do by voice.
+- [TencentDB Agent Memory](https://www.reviewramble.com/github-repos/tencentdb-agent-memory) (3.3/5): Tencent's free memory server for coding agents. A team can share chats, skills, documents and code maps, but the default setup is open.
+- [Agent Reach](https://www.reviewramble.com/github-repos/agent-reach) (3.2/5): CLI and agent skill that lets coding agents read X, Reddit, YouTube, Bilibili and XiaoHongShu through your logins, not paid APIs.
+- [armada](https://www.reviewramble.com/github-repos/armada) (3.2/5): Eight permission-limited opencode agents that build, test and review a feature in a loop until a pull request opens.
+- [social-auto-upload](https://www.reviewramble.com/github-repos/social-auto-upload) (3.2/5): CLI and 18 agent skills that post videos and articles to Douyin, Xiaohongshu, YouTube, TikTok and 12 more via a logged-in browser.
+- [NiubiGEO](https://www.reviewramble.com/github-repos/niubigeo) (3.0/5): Command-line client for a paid service that checks how nine AI assistants describe your brand and finds sales leads
+- [Claude Code Security Review (GitHub Action)](https://www.reviewramble.com/github-repos/claude-code-security-review) (2.8/5): Anthropic's GitHub Action that has Claude check pull requests for security flaws. Idle since February 2026, with a retired default model.
+- [TestGen](https://www.reviewramble.com/github-repos/testgen) (2.8/5): A Go engine, packaged as a skill and MCP server, that has your agent draft unit tests in your repo's runner and style as a dry-run patch.
+- [Vek-Sync](https://www.reviewramble.com/github-repos/vek-sync) (2.8/5): CLI that writes one .mcp.json out to Claude Desktop, Cursor, VS Code and eight other MCP clients, with a diff before it does.
+- [Muse4AI](https://www.reviewramble.com/github-repos/muse4ai) (2.6/5): Unofficial desktop app that turns your Meta Muse accounts into named "employees" for AI agents. Automating Muse breaks Meta's terms.
+
+## Learning resources
+
+- [LLMs from Scratch](https://www.reviewramble.com/github-repos/llms-from-scratch) (4.7/5): Code for Sebastian Raschka's book on building a GPT-style LLM in PyTorch, step by step.
+- [MiniMind](https://www.reviewramble.com/github-repos/minimind) (4.4/5): Train a tiny language model from scratch on one consumer GPU in about two hours, with every stage written in plain PyTorch to read.
+- [Breakscale](https://www.reviewramble.com/github-repos/breakscale) (4.2/5): System design simulator: wire up 33 components, raise traffic until something fails, and see measured latency, queues and retry storms.
+- [Generative AI for Beginners](https://www.reviewramble.com/github-repos/generative-ai-for-beginners) (4.2/5): Microsoft's free 21-lesson course on building generative AI apps, with Python and TypeScript samples that lean on Azure.
+- [LLM Course](https://www.reviewramble.com/github-repos/llm-course) (4.2/5): Maxime Labonne's free roadmap for learning LLMs, from fundamentals to fine-tuning and deployment, with Colab notebooks.
+- [AI Agents for Beginners](https://www.reviewramble.com/github-repos/ai-agents-for-beginners) (4.1/5): Microsoft's free 18-lesson course on building AI agents, taught entirely through Microsoft Agent Framework and Azure's Foundry.
+- [AI Engineering from Scratch](https://www.reviewramble.com/github-repos/ai-engineering-from-scratch) (4.1/5): A free MIT course of 542 lessons that builds AI from raw maths up to agents, with tutor skills for Claude Code and Codex.
+- [Learn Harness Engineering](https://www.reviewramble.com/github-repos/learn-harness-engineering) (4.1/5): A free project-based course on the files, checks and loops around a coding agent that make it reliable, in 15 languages.
+- [Prompt Engineering Guide](https://www.reviewramble.com/github-repos/prompt-engineering-guide) (4.0/5): DAIR.AI's guide to prompt engineering, context engineering, RAG and agents, also published as a website.
+- [AI Engineering Hub](https://www.reviewramble.com/github-repos/ai-engineering-hub) (3.9/5): Over 90 hands-on projects on LLMs, RAG and AI agents, sorted by difficulty, from the Daily Dose of Data Science team.
+- [Anthropic formal-math](https://www.reviewramble.com/github-repos/formal-math) (3.9/5): Anthropic's Lean 4 proofs, including Claude-written claims that ETH is false and VP differs from VNP, not yet checked by people.
+- [MCP reference servers](https://www.reviewramble.com/github-repos/mcp-reference-servers) (3.9/5): The MCP steering group's monorepo of seven reference servers, from Filesystem to Time, meant as teaching code rather than production tools.
+- [Awesome LLM Apps](https://www.reviewramble.com/github-repos/awesome-llm-apps) (3.7/5): A large, Apache-licensed collection of runnable agent, RAG and MCP demo apps in Python, each a folder you clone and start.
+- [Game-Anything](https://www.reviewramble.com/github-repos/game-anything) (3.7/5): A harness that has your coding agent turn a topic into a browser game, then checks the subject's rules actually decide who wins.
+- [BodyVista](https://www.reviewramble.com/github-repos/bodyvista) (3.6/5): A free 3D anatomy atlas in the browser from FreedomIntelligence, with 2,900 structures, physiology animations and quizzes.
+- [Generative AI Atlas](https://www.reviewramble.com/github-repos/generative-ai-atlas) (3.5/5): AWS Labs' free handbook on RAG, fine-tuning, agents and evaluation, with an MCP server for your editor.
+- [Greg (high-five-robot)](https://www.reviewramble.com/github-repos/high-five-robot) (3.5/5): A five-servo, 3D-printed arm that spots your open palm with MediaPipe and gives you a high five, with every file needed to build one.
+- [layaVsArtex](https://www.reviewramble.com/github-repos/layavsartex) (3.5/5): Browser demo that turns ARTEX's planner-and-graph loop to defence, with every containment a typed decision a validator can refuse.
+- [PyBot](https://www.reviewramble.com/github-repos/pybot) (3.4/5): Hugging Face's rule-based chatbot in about 640,000 lines of plain Python, written by a swarm of over 1,000 agents.
+- [BarkLM](https://www.reviewramble.com/github-repos/barklm) (3.0/5): A hobby project that puts a Raspberry Pi on a dog's harness, listens for barks and guesses what they mean
+- [Eval-Driven Development](https://www.reviewramble.com/github-repos/eval-driven-development) (3.0/5): A worked example of a Pydantic AI agent whose prompt, model and eval rules sit in one versioned file, graded against stored traces.
+- [Automate Faceless Content](https://www.reviewramble.com/github-repos/automate-faceless-content) (1.6/5): A Markdown course on faceless video channels built around one paid SaaS, with affiliate links, no code and no licence.
+
+[Suggest a listing](https://www.reviewramble.com/submit-tool) · [Contributing guidelines](../CONTRIBUTING.md) · [License (CC BY 4.0)](../LICENSE)
